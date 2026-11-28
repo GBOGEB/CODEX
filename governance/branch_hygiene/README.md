@@ -141,5 +141,5 @@ with `list` set to the queue file, first as a dry run, then with `execute` on.
 The script runs the lists as one job with every guard per row, the receipt
 names the list each row came from, and the job summary gives counts per list.
 A queue entry must be a `.tsv` file name in this folder, and a branch may
-appear only once across the queue. `W4_ARCHIVE_NEVER_LANDED_20261011.tsv` is
-not queued while the owner hold stands. A dry run of the queue: 20/20 lossless.
+appear only once across the queue. `W4_ARCHIVE_NEVER_LANDED_20261011.tsv` was added
+to the queue on 2026-11-28, on the owner's decision. A dry run of the queue: 20/20 lossless.
