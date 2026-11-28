@@ -7,27 +7,27 @@ authority_transfer: false
 maturity: CANDIDATE
 sources:
   GBOGEB/ABACUS:
-    head: 4390fb9e633d8fcd9dc0186d6013d002ebeae17a
+    head: 7d32024f51d8eed8a4803eb9062915092697f25c
     files: 4676
     visibility: public
     lineage_unresolved: 0
     claims_file: true
   GBOGEB/CODEX:
-    head: d77bb7a0bd1d644403c20c3c330153f30fe430b8
+    head: 71868c213d10e183bb082b5102f2e7f56bef1dda
     files: 2950
     visibility: public
     lineage_unresolved: 0
     claims_file: true
     global_waves_file: true
   GBOGEB/DOCX_RTM_Automation:
-    head: 2da1fd0467e990d06899c2e13a7c61b01f4be759
+    head: 52d12290ab51e1bc81a0bb712086c7e8765918ec
     files: 982
     visibility: public
     lineage_unresolved: 0
     claims_file: true
   GBOGEB/cryoplant-project:
-    head: 56ce4ff347181dde2dc8eb089cefaa73025a8855
-    files: 8779
+    head: f3dd37857bf12ee4d6e07b9a95a048b6462a84b7
+    files: 8741
     visibility: private
     lineage_unresolved: 1
     claims_file: true
@@ -38,13 +38,13 @@ sources:
     lineage_unresolved: 0
     claims_file: true
   GBOGEB/pipeline-automation-hub:
-    head: 26277220f16cf213250eb9b42d1909fa66961aff
+    head: f383f4b3fd08067d168427dd8f9a54538cadaf52
     files: 3359
     visibility: public
     lineage_unresolved: 0
     claims_file: true
 stats:
-  entries: 413
+  entries: 410
   by_namespace:
     BOOT: 11
     COV: 16
@@ -52,15 +52,15 @@ stats:
     HYG: 7
     JADE: 9
     LEG: 17
-    QPS: 343
+    QPS: 340
     ULTRA: 3
   multi_repo_entries: 171
-  single_repo_entries: 242
+  single_repo_entries: 239
   qps_exact_range:
   - 10
-  - 389
-  qps_exact_count: 333
-  qps_gap_count: 47
+  - 383
+  qps_exact_count: 330
+  qps_gap_count: 44
 current_pointers:
   GBOGEB/ABACUS:
     .mesh/MESH_DOCK.yaml#current_focus: QPS:W113
@@ -144,22 +144,22 @@ dedup:
   global_waves_file: federation/waves/GLOBAL_WAVES.yaml
   census:
     claims_files: 6
-    claimed_keys: 55
-    observed_keys: 380
-    unclaimed_observed: 325
+    claimed_keys: 69
+    observed_keys: 377
+    unclaimed_observed: 308
     claimed_unobserved: 0
     multi_repo_observed: 155
-    undeclared_participants: 36
+    undeclared_participants: 0
     owners:
-      FEDERATION: 52
+      FEDERATION: 66
       GBOGEB/CODEX: 2
       GBOGEB/cryoplant-project: 1
     contested_keys: 0
     elevated_keys:
-      total: 52
+      total: 66
       by_maturity:
-        CONVERGED: 21
-        DEVELOPING: 31
+        CONVERGED: 32
+        DEVELOPING: 34
     elevation_candidates:
       min_reach: 3
       unowned:
@@ -188,40 +188,24 @@ dedup:
       - QPS:W035
       - QPS:W036
       - QPS:W040
-      - QPS:W041
-      - QPS:W043
       - QPS:W049
       - QPS:W050
       - QPS:W051
-      - QPS:W052
-      - QPS:W053
-      - QPS:W056
       - QPS:W057
-      - QPS:W059
       - QPS:W069
       - QPS:W070
-      - QPS:W072
       - QPS:W073
-      - QPS:W090
-      - QPS:W098
-      - QPS:W100
-      - QPS:W103
-      - QPS:W106
-      - QPS:W111
       - QPS:W169
       - QPS:W275
       - QPS:W276
-      - QPS:W286
       locally_owned:
       - QPS:W113
     next_free:
-      QPS: W390
+      QPS: W384
     violations:
       error: 0
-      warning: 57
-      by_code:
-        G4_ORIGIN_ROLE: 21
-        O1_UNDECLARED_PARTICIPANT: 36
+      warning: 0
+      by_code: {}
   reserved:
   - sha256: 0f8fa7a28af6a17bc416bf79cf38cb04242f72ae8f93a382eed8fd07fec67d17
     kind: name
@@ -241,9 +225,15 @@ dedup:
   - sha256: 6ba0a66c80974f93222d9b52bd11fc0f705fce2370e1040489691fad4c111bb1
     kind: name
     key: QPS:W033
+  - sha256: 0a8f364c454d1b87d2dcf803cc55bbc997a8da9de0aa1965c975cc87fef2efd9
+    kind: name
+    key: QPS:W041
   - sha256: 4a129d0e7f29b2261558d4996bfaa86077be62e292b42bf5007dee79c9037543
     kind: name
     key: QPS:W042
+  - sha256: ceacc162d1ba5b4c208ff9758956efd5530e44b9f9e84e8c4a7fe6873593d94c
+    kind: name
+    key: QPS:W043
   - sha256: 0ebb3fb6745bc7451c945bc04d253df8eaa027b5e76aa3ad6f82559e0d99a469
     kind: name
     key: QPS:W044
@@ -259,15 +249,27 @@ dedup:
   - sha256: 84b14ea36e5b0fdc6776cabda7aea6f68540d690f2dd3f7935e201c636769b52
     kind: name
     key: QPS:W048
+  - sha256: 7068d840977ae47275333c805a3d2444e897f9a0ecc68592ec6e64dcb3706586
+    kind: name
+    key: QPS:W052
+  - sha256: 2ce8053d4e2f2dc402ab167bf898123605a958f5685d9ad81aa7a716c7343e9c
+    kind: name
+    key: QPS:W053
   - sha256: f90ab4ebf1a932cd9635a2bd3fd9523bd0a027d2d326ec9d9ef659f877230e85
     kind: name
     key: QPS:W054
   - sha256: 68cf481f6f2e045ecdb66162b07e64d549ed36646fcd71169843d6682dd5e65b
     kind: name
     key: QPS:W055
+  - sha256: 601ce0ea99e0911f7476c7be4d4e4f495ea29674563f41e89d4766da2b8a286f
+    kind: name
+    key: QPS:W056
   - sha256: a896279b48e8cc0e6dbf898ca426ab893b7a153dbeef52b68d3182d26a8db61a
     kind: name
     key: QPS:W058
+  - sha256: abb6b5a58c2ce9623cbf5b5831e4acb5e32c49b37d6ca4ec164eb6dfe6e00fa3
+    kind: name
+    key: QPS:W059
   - sha256: 19fb3b71ca0ce8f00a58bd881ae0805a036f2f81f6c63b5809e3dbaffa3c0489
     kind: alias
     key: QPS:W060
@@ -295,6 +297,9 @@ dedup:
   - sha256: 4a626b6a616f93dc7f1dbffd204853ffcb3cc1fd26e87df5e2a07b16f2ddfebf
     kind: name
     key: QPS:W071
+  - sha256: 679a862b7d1d8a68cd55b63351642d587634d629098f9fdae145a36c82120ca3
+    kind: name
+    key: QPS:W072
   - sha256: d7a11bae3b19748ef95b65690e7ff3a210d1fcd917f69244eb283ec1c9081c95
     kind: name
     key: QPS:W084
@@ -304,6 +309,9 @@ dedup:
   - sha256: 5d7aad93a529c93bf6e55c3a8825f667d3a60183bdc4a11f914b6e337823eee9
     kind: name
     key: QPS:W089
+  - sha256: 6b8afb17c3aed20226bf36d1f452b9a49f621053446dae45dbbaba3e05857937
+    kind: name
+    key: QPS:W090
   - sha256: e349b4173dcb7f69ef88632ee5a15fc17aa6de42f67cf57d1867a238ef575c77
     kind: name
     key: QPS:W091
@@ -319,24 +327,39 @@ dedup:
   - sha256: f112ead38cd5621fece0f8b5a89c7ef521b757150516100541ba930e46332b48
     kind: name
     key: QPS:W097
+  - sha256: 81b664c3cb131dabf91156cc5c0029c8fa1368f956a304dcab354296ddb97e51
+    kind: name
+    key: QPS:W098
+  - sha256: 54083d6bab220902d94145c8f7c39111f63b7219d410dac6b532859cd39a1cb4
+    kind: name
+    key: QPS:W100
   - sha256: 1f196be94f59aadd93d110ab57aba8d5511ae337c7d9a207bcd1925ac75019f9
     kind: name
     key: QPS:W101
   - sha256: b1f3c950de05bcea16dcd71dcf2b8e494b00ccbaee478d7ef0032c051fdac214
     kind: name
     key: QPS:W102
+  - sha256: 2c804b032f949070581d5e464b32e7f7d1cace54cece6738f6bffecc2a435a76
+    kind: name
+    key: QPS:W103
   - sha256: 4b0a6e40994a4a10b43252502d70b5fda6b7665ebb42130fe400a6ec19c4d4ea
     kind: name
     key: QPS:W104
   - sha256: e80fbc1c9298f7171c59801e5f3db40cb1f848f99af187c72e1ca5eb7102b178
     kind: name
     key: QPS:W105
+  - sha256: 70d5c31a7ca99bbdbdc56c3e2a32377401c0f7f6234519973dfa894405deb2c3
+    kind: name
+    key: QPS:W106
   - sha256: c8c64ed1ca4bf45ef788797ce6e194872d35b009b90a32ffad21b443322ca2aa
     kind: name
     key: QPS:W107
   - sha256: a5a270491697000d3edeb209c7fc33cd035f9b0c6e1e4fb4cc67686bb680029f
     kind: name
     key: QPS:W110
+  - sha256: 9dbb8a3792d7c7dba355865add0122b7abf0067d96b95b777438d5ff3d572f44
+    kind: name
+    key: QPS:W111
   - sha256: 76b602056ec50ff4a63a235f9a81b1b341f0513425382c439c85dfdc29cae734
     kind: alias
     key: QPS:W112
@@ -403,6 +426,9 @@ dedup:
   - sha256: 5379b4e56d8fd73d2ba5e0ca0b015e50528f7f3a104fa178a1d153208a9015a7
     kind: name
     key: QPS:W285
+  - sha256: 31bef0c3f4d8d46a0997007cc8fee11fc2a6f43a774c748cce44691cf7a7427d
+    kind: name
+    key: QPS:W286
   - sha256: 2b9391ab23991100c31d33ebfcfb3aa12675903ab2f205d8d511f1594a1af74f
     kind: name
     key: QPS:W306
@@ -419,349 +445,7 @@ dedup:
     kind: name
     key: QPS:W334
   claimed_unobserved: {}
-  violations:
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W045
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W047
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W065
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W066
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W071
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W084
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W105
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W142
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W145
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W147
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W189
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W190
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W232
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W233
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W259
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W266
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W273
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W274
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W285
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W306
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: G4_ORIGIN_ROLE
-    severity: warning
-    key: QPS:W329
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: the origin repo does not declare role producer
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W028
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W042
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W044
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W045
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W047
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W054
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W055
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W058
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W061
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W062
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W063
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W065
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W066
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W071
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W084
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W088
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W104
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W105
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W107
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W110
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W116
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W126
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W142
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W145
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W147
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W189
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W190
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W232
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W233
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W259
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W266
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W273
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W274
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W285
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W306
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
-  - code: O1_UNDECLARED_PARTICIPANT
-    severity: warning
-    key: QPS:W329
-    repos:
-    - GBOGEB/cryoplant-project
-    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  violations: []
 waves:
 - key: CP:W1.C1.I0.S0
   namespace: CP
@@ -2010,7 +1694,7 @@ waves:
       - .github/workflows/qps-w05-bidder-eval-keb.yml
       - .github/workflows/w05-product-zero-delta-harness.yml
     GBOGEB/cryoplant-project:
-      paths: 22
+      paths: 17
       anchor: ocd-adr/40_implementation/contract_corrigendum/w05
     GBOGEB/pipeline-automation-hub:
       paths: 12
@@ -2189,7 +1873,7 @@ waves:
       evidence:
       - governance/branch_hygiene/W12_ARCHIVE_SUPERSEDED_20261116.tsv
     GBOGEB/cryoplant-project:
-      paths: 11
+      paths: 10
       anchor: ocd-adr/40_implementation
 - key: QPS:W013
   namespace: QPS
@@ -2205,7 +1889,7 @@ waves:
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/W13_BROWSER_QA.json
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/W13_NEURAL_SPINE_DATA.json
     GBOGEB/cryoplant-project:
-      paths: 23
+      paths: 22
       anchor: ocd-adr/40_implementation
 - key: QPS:W014
   namespace: QPS
@@ -2214,8 +1898,8 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/cryoplant-project:
-      paths: 4
-      anchor: governance/branch_hygiene
+      paths: 2
+      anchor: docs
 - key: QPS:W015
   namespace: QPS
   id: W015
@@ -2440,6 +2124,7 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W029
   namespace: QPS
   id: W029
@@ -2713,7 +2398,7 @@ waves:
   namespace: QPS
   id: W041
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 5
@@ -2732,6 +2417,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 42
       anchor: ocd-adr/40_implementation
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W041_NFS_BUILDINGS_UTILITIES_REVIEW
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W042
   namespace: QPS
   id: W042
@@ -2765,11 +2461,12 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W043
   namespace: QPS
   id: W043
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 8
@@ -2788,6 +2485,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 28
       anchor: ocd-adr/40_implementation
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W043_EXECUTION_P01_TRIAGE
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W044
   namespace: QPS
   id: W044
@@ -2821,6 +2529,7 @@ waves:
     participants:
       GBOGEB/ABACUS: producer
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W045
   namespace: QPS
   id: W045
@@ -2854,6 +2563,7 @@ waves:
     participants:
       GBOGEB/ABACUS: producer
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W046
   namespace: QPS
   id: W046
@@ -2899,6 +2609,7 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: reviewer
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W048
   namespace: QPS
   id: W048
@@ -3010,7 +2721,7 @@ waves:
   namespace: QPS
   id: W052
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 28
@@ -3028,11 +2739,22 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 48
       anchor: ocd-adr/40_implementation
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W052_REPO_COVERAGE
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/CODEX
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W053
   namespace: QPS
   id: W053
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 17
@@ -3051,6 +2773,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 69
       anchor: ocd-adr/40_implementation
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W053_P05_VLP_LOW_T_ANALYSIS
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W054
   namespace: QPS
   id: W054
@@ -3084,6 +2817,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W055
   namespace: QPS
   id: W055
@@ -3117,11 +2851,12 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W056
   namespace: QPS
   id: W056
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 6
@@ -3140,6 +2875,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 39
       anchor: controls
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W056_GATE_HASH_RECEIPT
+    scope: global
+    maturity: DEVELOPING
+    origin: GBOGEB/cryoplant-project
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W057
   namespace: QPS
   id: W057
@@ -3202,11 +2948,12 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W059
   namespace: QPS
   id: W059
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 3
@@ -3225,6 +2972,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 16
       anchor: architecture/w59
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W059_3P3_REVERSE_PRESSURE_METHOD
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W060
   namespace: QPS
   id: W060
@@ -3294,6 +3052,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W062
   namespace: QPS
   id: W062
@@ -3327,6 +3086,7 @@ waves:
     participants:
       GBOGEB/ABACUS: producer
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W063
   namespace: QPS
   id: W063
@@ -3360,6 +3120,7 @@ waves:
     participants:
       GBOGEB/ABACUS: producer
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W064
   namespace: QPS
   id: W064
@@ -3407,6 +3168,7 @@ waves:
     participants:
       GBOGEB/ABACUS: executor
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W066
   namespace: QPS
   id: W066
@@ -3439,6 +3201,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: reviewer
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W067
   namespace: QPS
   id: W067
@@ -3567,11 +3330,12 @@ waves:
     participants:
       GBOGEB/ABACUS: executor
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W072
   namespace: QPS
   id: W072
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 20
@@ -3588,6 +3352,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 13
       anchor: triage/upgrade/w72
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W072_ROOT_WATCH_BURNDOWN
+    scope: global
+    maturity: DEVELOPING
+    origin: GBOGEB/CODEX
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W073
   namespace: QPS
   id: W073
@@ -3793,6 +3568,7 @@ waves:
     participants:
       GBOGEB/ABACUS: executor
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W085
   namespace: QPS
   id: W085
@@ -3866,6 +3642,7 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W089
   namespace: QPS
   id: W089
@@ -3900,7 +3677,7 @@ waves:
   namespace: QPS
   id: W090
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 1
@@ -3915,6 +3692,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 2
       anchor: controls
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W090_SSOT_ROLE_REGISTRY
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+    participants:
+      GBOGEB/ABACUS: reviewer
+      GBOGEB/CODEX: reviewer
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W091
   namespace: QPS
   id: W091
@@ -4049,7 +3837,7 @@ waves:
   namespace: QPS
   id: W098
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 3
@@ -4068,6 +3856,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 8
       anchor: ocd-adr/40_implementation
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W098_QPS_GLOSSARY_3PC_3PR
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/CODEX
+    participants:
+      GBOGEB/ABACUS: executor
+      GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W099
   namespace: QPS
   id: W099
@@ -4087,7 +3886,7 @@ waves:
   namespace: QPS
   id: W100
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 1
@@ -4109,6 +3908,18 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 1
       anchor: controls
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W100_STRUCTURAL_RECONCILIATION
+    scope: global
+    maturity: DEVELOPING
+    origin: GBOGEB/CODEX
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: producer
+      GBOGEB/DOCX_RTM_Automation: executor
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W101
   namespace: QPS
   id: W101
@@ -4183,7 +3994,7 @@ waves:
   namespace: QPS
   id: W103
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 4
@@ -4202,6 +4013,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 7
       anchor: triage/w103
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W103_WHM_COST_RECONCILIATION
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W104
   namespace: QPS
   id: W104
@@ -4235,6 +4057,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W105
   namespace: QPS
   id: W105
@@ -4268,11 +4091,12 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W106
   namespace: QPS
   id: W106
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 2
@@ -4288,6 +4112,17 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 4
       anchor: ocd-adr/40_implementation
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W106_RFI_CONTROLS_RECEIPT
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W107
   namespace: QPS
   id: W107
@@ -4324,6 +4159,7 @@ waves:
     participants:
       GBOGEB/ABACUS: producer
       GBOGEB/DOCX_RTM_Automation: receiver
+      GBOGEB/cryoplant-project: receiver
       GBOGEB/document-organization-system: receiver
 - key: QPS:W108
   namespace: QPS
@@ -4381,11 +4217,12 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: reviewer
 - key: QPS:W111
   namespace: QPS
   id: W111
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 4
@@ -4411,6 +4248,18 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 20
       anchor: triage/w111
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W111_CIS_POWER_UTILITY_BRIDGE
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: receiver
+      GBOGEB/DOCX_RTM_Automation: executor
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W112
   namespace: QPS
   id: W112
@@ -4535,6 +4384,7 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: receiver
 - key: QPS:W117
   namespace: QPS
   id: W117
@@ -4652,6 +4502,7 @@ waves:
     participants:
       GBOGEB/ABACUS: executor
       GBOGEB/CODEX: producer
+      GBOGEB/cryoplant-project: reviewer
 - key: QPS:W127
   namespace: QPS
   id: W127
@@ -4802,6 +4653,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: reviewer
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W143
   namespace: QPS
   id: W143
@@ -4849,6 +4701,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W146
   namespace: QPS
   id: W146
@@ -4887,6 +4740,7 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: reviewer
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W148
   namespace: QPS
   id: W148
@@ -5279,6 +5133,7 @@ waves:
     origin: GBOGEB/cryoplant-project
     participants:
       GBOGEB/ABACUS: executor
+      GBOGEB/cryoplant-project: producer
       GBOGEB/pipeline-automation-hub: receiver
 - key: QPS:W190
   namespace: QPS
@@ -5313,6 +5168,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W191
   namespace: QPS
   id: W191
@@ -5639,6 +5495,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W233
   namespace: QPS
   id: W233
@@ -5668,6 +5525,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W234
   namespace: QPS
   id: W234
@@ -5920,6 +5778,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W260
   namespace: QPS
   id: W260
@@ -6025,6 +5884,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W267
   namespace: QPS
   id: W267
@@ -6099,6 +5959,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W274
   namespace: QPS
   id: W274
@@ -6129,6 +5990,7 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/DOCX_RTM_Automation: executor
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W275
   namespace: QPS
   id: W275
@@ -6349,12 +6211,13 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: reviewer
+      GBOGEB/cryoplant-project: producer
       GBOGEB/pipeline-automation-hub: executor
 - key: QPS:W286
   namespace: QPS
   id: W286
   confidence: exact
-  status: OBSERVED
+  status: HOLD
   repos:
     GBOGEB/ABACUS:
       paths: 9
@@ -6386,6 +6249,19 @@ waves:
       evidence:
       - handover/session/SC_2026-09-18_W286_IDE_MCP_JUPYTER_PARENT_RECEIPT_v1.md
       - handover/session/SC_2026-09-18_W286_W287_IDE_MCP_JUPYTER_PROOF_CLOSURE_v1.md
+  claim:
+    owner: FEDERATION
+    status: HOLD
+    name: W286_GLOOB_PANDOC_PROVE
+    scope: global
+    maturity: CONVERGED
+    origin: GBOGEB/CODEX
+    participants:
+      GBOGEB/ABACUS: receiver
+      GBOGEB/CODEX: producer
+      GBOGEB/DOCX_RTM_Automation: executor
+      GBOGEB/cryoplant-project: receiver
+      GBOGEB/pipeline-automation-hub: receiver
 - key: QPS:W287
   namespace: QPS
   id: W287
@@ -6568,6 +6444,7 @@ waves:
     origin: GBOGEB/cryoplant-project
     participants:
       GBOGEB/ABACUS: executor
+      GBOGEB/cryoplant-project: producer
       GBOGEB/document-organization-system: reviewer
 - key: QPS:W307
   namespace: QPS
@@ -6678,6 +6555,7 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
+      GBOGEB/cryoplant-project: producer
 - key: QPS:W330
   namespace: QPS
   id: W330
@@ -6961,7 +6839,7 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/cryoplant-project:
-      paths: 105
+      paths: 104
       anchor: triage/w364
 - key: QPS:W365
   namespace: QPS
@@ -7164,30 +7042,3 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 8
       anchor: triage/w364
-- key: QPS:W384
-  namespace: QPS
-  id: W384
-  confidence: exact
-  status: OBSERVED
-  repos:
-    GBOGEB/cryoplant-project:
-      paths: 11
-      anchor: triage/w384
-- key: QPS:W385
-  namespace: QPS
-  id: W385
-  confidence: exact
-  status: OBSERVED
-  repos:
-    GBOGEB/cryoplant-project:
-      paths: 2
-      anchor: triage/w384
-- key: QPS:W389
-  namespace: QPS
-  id: W389
-  confidence: exact
-  status: OBSERVED
-  repos:
-    GBOGEB/cryoplant-project:
-      paths: 1
-      anchor: triage/w384
