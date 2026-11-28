@@ -361,3 +361,53 @@ def test_a_record_with_several_dangling_parents_counts_once(wave_repo):
     # the record's in-register edge stays; the record itself counts once, not once per dangling parent
     assert set(kept) == {("QPS:W211", "QPS:W210"), ("QPS:W212", "QPS:W211")}
     assert dropped == {"O/r": 1}
+
+
+@pytest.mark.parametrize(
+    ("path", "expected"),
+    [
+        ("tests/coverage_waves/lane_a/test_l1_w10_binder.py", [("COV", "W10", "exact")]),
+        ("tests/coverage_waves/lane_b/test_l12_w7_x.py", [("COV", "W7", "exact")]),
+        ("tests/coverage_waves/test_w10_links.py", [("COV", "W10", "exact")]),
+        ("tests/coverage/test_maturity_tracker_wave6.py", [("COV", "W6", "exact")]),
+        # A QPS id elsewhere in a coverage file name stays QPS: the test consumes it.
+        ("tests/coverage_waves/test_cw_validate_w286.py", [("QPS", "W286", "exact")]),
+        ("tests/coverage/test_w80_observed_outcome_lane3.py", [("QPS", "W080", "exact")]),
+        ("tests/coverage/test_build_global_spine_w10_lane2.py", [("QPS", "W010", "exact")]),
+        ("tests/test_w10_links.py", [("QPS", "W010", "exact")]),
+        # Pre-QPS legacy modules (May 2026 imports).
+        ("src/reconstruction/svg_engine/wave10_svg_abstraction_engine.py", [("LEG", "W10", "exact")]),
+        ("engineering_tools/hbhs_ep/source/json/thermo_exergy_wave4.json", [("LEG", "W4", "exact")]),
+        ("docs/ci/W25_REPEAT_AWARE_TEST_COVERAGE.md", [("QPS", "W025", "exact")]),
+    ],
+)
+def test_series_hygiene_namespaces(path, expected):
+    assert build_wave_register.classify(path, build_wave_register.load_rules()) == expected
+
+
+def test_mixed_coverage_name_splits_cov_and_qps():
+    hits = build_wave_register.classify(
+        "tests/coverage_waves/lane_ab_next/test_abn_w5_qps_w189_pca.py", build_wave_register.load_rules()
+    )
+    assert set(hits) == {("COV", "W5", "exact"), ("QPS", "W189", "exact")}
+
+
+def test_repo_local_namespaces_are_indexed_but_never_rolled_up():
+    rules = build_wave_register.load_rules()
+    local = {r["key"] for r in rules if r.get("scope") == "repo_local"}
+    assert {"COV", "LEG"} <= local
+    entries = [
+        {"key": "COV:W10", "namespace": "COV", "repos": {"A/a": {}, "B/b": {}, "C/c": {}}},
+        {"key": "LEG:W10", "namespace": "LEG", "repos": {"A/a": {}, "B/b": {}, "C/c": {}}},
+        {"key": "QPS:W010", "namespace": "QPS", "repos": {"A/a": {}, "B/b": {}}},
+    ]
+    assert build_wave_register.federated_observed(entries, rules) == {"QPS:W010": {"A/a", "B/b"}}
+
+
+def test_committed_register_keeps_repo_local_out_of_the_roll_up():
+    reg = yaml.safe_load((ROOT / "federation" / "waves" / "WAVE_REGISTER.yaml").read_text(encoding="utf-8"))
+    local = [e for e in reg["waves"] if e["namespace"] in ("COV", "LEG")]
+    assert local, "coverage and legacy waves are indexed"
+    assert all("claim" not in e for e in local)
+    queue = reg["dedup"]["census"]["elevation_candidates"]
+    assert not any(k.startswith(("COV:", "LEG:")) for k in queue["unowned"] + queue["locally_owned"])

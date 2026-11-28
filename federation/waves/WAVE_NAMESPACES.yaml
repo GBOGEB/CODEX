@@ -54,6 +54,40 @@ namespaces:
     normalization: pulse
     path_context: mission-control/jade_temple/
     home: GBOGEB/pipeline-automation-hub
+  - key: COV
+    name: Test-coverage waves (per repo and lane; tests/coverage_waves/, tests/coverage/)
+    form: test_[<lane>_]w<n>_<slug>.py (lane lN | abn | cw), or test_<slug>_wave<n>.py
+    path_context: tests/coverage
+    # Only the coverage-wave token is a COV id: the lane-wave token right after
+    # test_[<lane>_] (bare test_w<n>_ only directly in coverage_waves/), or a
+    # trailing _wave<n>.py. A QPS id elsewhere in the name
+    # (test_abn_w5_qps_w189_..., test_build_global_spine_w10_lane2.py) stays
+    # QPS: the test consumes that QPS wave.
+    id_regex: '(?:(?<=coverage_waves/test_)|(?<=/test_l\d_)|(?<=/test_l\d\d_)|(?<=/test_abn_)|(?<=/test_cw_))[Ww](\d{1,3})(?=_)|(?<=_)wave(\d{1,3})(?=\.py$)'
+    normalization: numeric
+    id_format: 'W{number}'
+    min_id: 0
+    max_id: 999
+    # Coverage waves are numbered per repo and lane (each lane keeps its own
+    # WAVE_LEDGER.jsonl), so COV:W10 in two repos is two unrelated waves. A
+    # repo_local namespace is indexed but never rolled up: no claims, no
+    # elevation candidates, no participation warnings.
+    scope: repo_local
+    home: each member's tests/coverage_waves/ and tests/coverage/
+  - key: LEG
+    name: Pre-QPS legacy module waves (May 2026 imports into CODEX and ABACUS)
+    form: wave<n>_<slug>.py|md at the start of a file name, or <slug>_wave<n>.json
+    # Every live file in this form was first committed 2026-05-21..23, three
+    # months before the QPS sequence started (QPS W010, 2026-09-01). The QPS
+    # rule accepts a `wave` prefix, so without this rule these files were
+    # indexed as QPS W004..W034 and showed as cross-repo collisions.
+    id_regex: '(?:(?<=/)|^)wave(\d{1,3})(?=_)|(?<=_)wave(\d{1,3})(?=\.json$)'
+    normalization: numeric
+    id_format: 'W{number}'
+    min_id: 0
+    max_id: 999
+    scope: repo_local
+    home: CODEX src/, engineering_tools/hbhs_ep/; ABACUS analytics/runtime_convergence/
   - key: QPS
     name: Federation QPS / mesh wave sequence (W10..W999)
     form: W<nnn>

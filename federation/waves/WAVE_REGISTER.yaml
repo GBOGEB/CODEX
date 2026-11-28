@@ -7,58 +7,60 @@ authority_transfer: false
 maturity: CANDIDATE
 sources:
   GBOGEB/ABACUS:
-    head: 1a3c11c47b624bf24f2299f954ea1b22443a7e8e
-    files: 4657
+    head: 4390fb9e633d8fcd9dc0186d6013d002ebeae17a
+    files: 4676
     visibility: public
     lineage_unresolved: 0
     claims_file: true
   GBOGEB/CODEX:
-    head: 045d99e4981c79396c83ea16a341270c22785e78
-    files: 2928
+    head: d77bb7a0bd1d644403c20c3c330153f30fe430b8
+    files: 2950
     visibility: public
     lineage_unresolved: 0
     claims_file: true
     global_waves_file: true
   GBOGEB/DOCX_RTM_Automation:
-    head: 51875fbdba22dac33c203586e8474c3f2a80f009
-    files: 974
+    head: 2da1fd0467e990d06899c2e13a7c61b01f4be759
+    files: 982
     visibility: public
     lineage_unresolved: 0
     claims_file: true
   GBOGEB/cryoplant-project:
-    head: 097aea043acec09ceb44cdab137bbfafe0e712ce
-    files: 8741
+    head: 56ce4ff347181dde2dc8eb089cefaa73025a8855
+    files: 8779
     visibility: private
     lineage_unresolved: 1
     claims_file: true
   GBOGEB/document-organization-system:
-    head: add163fafaf0acc171ba5cc24f4cbe08ef8c6be2
-    files: 301
+    head: c9fe7b785bc811041a24c9db04729e62188ba364
+    files: 338
     visibility: public
     lineage_unresolved: 0
     claims_file: true
   GBOGEB/pipeline-automation-hub:
-    head: a24a48535e208a849bd3a35c6e8f68599e0c1895
-    files: 3207
+    head: 26277220f16cf213250eb9b42d1909fa66961aff
+    files: 3359
     visibility: public
     lineage_unresolved: 0
     claims_file: true
 stats:
-  entries: 376
+  entries: 413
   by_namespace:
     BOOT: 11
+    COV: 16
     CP: 7
     HYG: 7
-    JADE: 8
-    QPS: 340
+    JADE: 9
+    LEG: 17
+    QPS: 343
     ULTRA: 3
-  multi_repo_entries: 159
-  single_repo_entries: 217
+  multi_repo_entries: 171
+  single_repo_entries: 242
   qps_exact_range:
   - 10
-  - 383
-  qps_exact_count: 330
-  qps_gap_count: 44
+  - 389
+  qps_exact_count: 333
+  qps_gap_count: 47
 current_pointers:
   GBOGEB/ABACUS:
     .mesh/MESH_DOCK.yaml#current_focus: QPS:W113
@@ -143,11 +145,11 @@ dedup:
   census:
     claims_files: 6
     claimed_keys: 55
-    observed_keys: 376
-    unclaimed_observed: 321
+    observed_keys: 380
+    unclaimed_observed: 325
     claimed_unobserved: 0
-    multi_repo_observed: 159
-    undeclared_participants: 0
+    multi_repo_observed: 155
+    undeclared_participants: 36
     owners:
       FEDERATION: 52
       GBOGEB/CODEX: 2
@@ -174,17 +176,9 @@ dedup:
       - QPS:W006
       - QPS:W007
       - QPS:W008
-      - QPS:W009
       - QPS:W010
       - QPS:W011
       - QPS:W012
-      - QPS:W013
-      - QPS:W014
-      - QPS:W015
-      - QPS:W016
-      - QPS:W017
-      - QPS:W018
-      - QPS:W019
       - QPS:W022
       - QPS:W026
       - QPS:W030
@@ -221,11 +215,13 @@ dedup:
       locally_owned:
       - QPS:W113
     next_free:
-      QPS: W384
+      QPS: W390
     violations:
       error: 0
-      warning: 0
-      by_code: {}
+      warning: 57
+      by_code:
+        G4_ORIGIN_ROLE: 21
+        O1_UNDECLARED_PARTICIPANT: 36
   reserved:
   - sha256: 0f8fa7a28af6a17bc416bf79cf38cb04242f72ae8f93a382eed8fd07fec67d17
     kind: name
@@ -423,7 +419,349 @@ dedup:
     kind: name
     key: QPS:W334
   claimed_unobserved: {}
-  violations: []
+  violations:
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W045
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W047
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W065
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W066
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W071
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W084
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W105
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W142
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W145
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W147
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W189
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W190
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W232
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W233
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W259
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W266
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W273
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W274
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W285
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W306
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: G4_ORIGIN_ROLE
+    severity: warning
+    key: QPS:W329
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: the origin repo does not declare role producer
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W028
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W042
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W044
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W045
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W047
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W054
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W055
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W058
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W061
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W062
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W063
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W065
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W066
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W071
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W084
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W088
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W104
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W105
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W107
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W110
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W116
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W126
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W142
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W145
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W147
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W189
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W190
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W232
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W233
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W259
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W266
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W273
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W274
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W285
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W306
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
+  - code: O1_UNDECLARED_PARTICIPANT
+    severity: warning
+    key: QPS:W329
+    repos:
+    - GBOGEB/cryoplant-project
+    detail: observed in GBOGEB/cryoplant-project but GBOGEB/cryoplant-project declares no role
 waves:
 - key: CP:W1.C1.I0.S0
   namespace: CP
@@ -977,6 +1315,537 @@ waves:
       anchor: mission-control/jade_temple/devops
       evidence:
       - mission-control/jade_temple/devops/DEVOPS_CENSUS_N11_READING.md
+- key: JADE:N+12
+  namespace: JADE
+  id: N+12
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/pipeline-automation-hub:
+      paths: 1
+      anchor: mission-control/jade_temple/devops
+      evidence:
+      - mission-control/jade_temple/devops/DEVOPS_CENSUS_N12_READING.md
+- key: COV:W1
+  namespace: COV
+  id: W1
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 9
+      anchor: tests/coverage_waves/lane_ab_next
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w1_mesh_and_h2.py
+      - tests/coverage_waves/lane_a/test_l1_w1_ssot_resolver.py
+      - tests/coverage_waves/lane_ab_next/test_abn_w1_abacus_v21_comprehensive_roadmap.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w1_runtime_engine.py
+    GBOGEB/cryoplant-project:
+      paths: 6
+      anchor: tests/coverage_waves
+- key: COV:W2
+  namespace: COV
+  id: W2
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 11
+      anchor: tests/coverage_waves/lane_ab_next
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w2_change_detector.py
+      - tests/coverage_waves/lane_a/test_l1_w2_iterative_controller.py
+      - tests/coverage_waves/lane_ab_next/test_abn_w2_abacus_v21_deployment_execution.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w2_edcp_wave_runtimes.py
+    GBOGEB/cryoplant-project:
+      paths: 12
+      anchor: tests/coverage_waves
+- key: COV:W3
+  namespace: COV
+  id: W3
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 22
+      anchor: tests/coverage_waves/lane_ab_next
+      evidence:
+      - tests/coverage/test_debug_pipeline_wave3.py
+      - tests/coverage/test_phase1_define_wave3.py
+      - tests/coverage/test_phase8_todo_management_wave3.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w3_bridges_reliability.py
+    GBOGEB/cryoplant-project:
+      paths: 3
+      anchor: tests/coverage_waves
+    GBOGEB/pipeline-automation-hub:
+      paths: 2
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_cw_w3_11_math_consumer.py
+      - tests/coverage_waves/test_cw_w3_14_measured_pca.py
+- key: COV:W4
+  namespace: COV
+  id: W4
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 31
+      anchor: tests/coverage_waves/lane_ab_next
+      evidence:
+      - tests/coverage/test_full_pipeline_orchestrator_wave4.py
+      - tests/coverage/test_temporal_metadata_engine_wave4.py
+      - tests/coverage/test_version_manager_wave4.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w4_substrate_graph_visuals.py
+    GBOGEB/cryoplant-project:
+      paths: 16
+      anchor: tests/coverage_waves
+- key: COV:W5
+  namespace: COV
+  id: W5
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 41
+      anchor: tests/coverage_waves/lane_ab_next
+      evidence:
+      - tests/coverage/test_github_quality_check_wave5.py
+      - tests/coverage/test_ranking_engine_wave5.py
+      - tests/coverage/test_stability_monitor_wave5.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w5_checkers_and_lints.py
+    GBOGEB/cryoplant-project:
+      paths: 25
+      anchor: tests/coverage_waves
+- key: COV:W6
+  namespace: COV
+  id: W6
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 44
+      anchor: tests/coverage_waves/lane_ab_next
+      evidence:
+      - tests/coverage/test_canonical_index_wave6.py
+      - tests/coverage/test_maturity_tracker_wave6.py
+      - tests/coverage/test_self_improvement_agent_wave6.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w6_schedulers_resolvers.py
+    GBOGEB/cryoplant-project:
+      paths: 56
+      anchor: tests/coverage_waves
+- key: COV:W7
+  namespace: COV
+  id: W7
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 54
+      anchor: tests/coverage_waves/lane_ab_next
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w7_agent_orchestrator.py
+      - tests/coverage_waves/lane_a/test_l1_w7_analysis_smoke_test.py
+      - tests/coverage_waves/lane_a/test_l1_w7_artifact_analyzer.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w7_gistau_exports_registry.py
+    GBOGEB/cryoplant-project:
+      paths: 48
+      anchor: tests/coverage_waves
+- key: COV:W8
+  namespace: COV
+  id: W8
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 12
+      anchor: tests/coverage_waves/lane_a
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w8__legacy_phase0_setup.py
+      - tests/coverage_waves/lane_a/test_l1_w8_docker_manager.py
+      - tests/coverage_waves/lane_a/test_l1_w8_elastic_wave_governor.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w8_block_and_gate_validators.py
+    GBOGEB/cryoplant-project:
+      paths: 27
+      anchor: tests/coverage_waves
+- key: COV:W9
+  namespace: COV
+  id: W9
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 14
+      anchor: tests/coverage_waves/lane_b
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w9_artifact_ranking_system.py
+      - tests/coverage_waves/lane_a/test_l1_w9_execute_full_dmaic_phases_0_to_8.py
+      - tests/coverage_waves/lane_a/test_l1_w9_execute_full_dmaic_phases_0_to_9_v033.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w9_semantic_runtime_v1_family.py
+    GBOGEB/cryoplant-project:
+      paths: 29
+      anchor: tests/coverage_waves
+    GBOGEB/pipeline-automation-hub:
+      paths: 12
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_cw_w9_ggmath_bridge.py
+      - tests/coverage_waves/test_cw_w9_harness.py
+      - tests/coverage_waves/test_cw_w9_hv02_fidelity_sidecar.py
+- key: COV:W10
+  namespace: COV
+  id: W10
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 14
+      anchor: tests/coverage_waves/lane_b
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w10_binder.py
+      - tests/coverage_waves/lane_a/test_l1_w10_render_global.py
+      - tests/coverage_waves/lane_a/test_l1_w10_run_direct_improvements.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w10_evidence_inventory_links.py
+    GBOGEB/pipeline-automation-hub:
+      paths: 9
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_cw_w10_build_live_lossless.py
+      - tests/coverage_waves/test_cw_w10_cp_close.py
+      - tests/coverage_waves/test_cw_w10_evidence_binding.py
+- key: COV:W11
+  namespace: COV
+  id: W11
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 14
+      anchor: tests/coverage_waves/lane_b
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w11_bounded_sensitivity.py
+      - tests/coverage_waves/lane_a/test_l1_w11_property_bound_execution.py
+      - tests/coverage_waves/lane_a/test_l1_w11_property_receipt.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w11_phase_map_governance_perpetual.py
+- key: COV:W12
+  namespace: COV
+  id: W12
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 37
+      anchor: tests/coverage_waves/lane_a
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w12___main__.py
+      - tests/coverage_waves/lane_a/test_l1_w12_adapter.py
+      - tests/coverage_waves/lane_a/test_l1_w12_canonical_refactoring.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w12_slides_and_receipt_gates.py
+- key: COV:W13
+  namespace: COV
+  id: W13
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 26
+      anchor: tests/coverage_waves/lane_a
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w13___main__.py
+      - tests/coverage_waves/lane_a/test_l1_w13_artifact_bundle.py
+      - tests/coverage_waves/lane_a/test_l1_w13_config.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w13_repo_validators.py
+- key: COV:W14
+  namespace: COV
+  id: W14
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 23
+      anchor: tests/coverage_waves/lane_a
+      evidence:
+      - tests/coverage_waves/lane_a/test_l1_w14_agent_health_monitor.py
+      - tests/coverage_waves/lane_a/test_l1_w14_analyze_recent_files.py
+      - tests/coverage_waves/lane_a/test_l1_w14_backbone.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w14_bt_pca_scaffolds.py
+- key: COV:W15
+  namespace: COV
+  id: W15
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 1
+      anchor: tests/coverage_waves/lane_b
+      evidence:
+      - tests/coverage_waves/lane_b/test_l2_w15_qplant_misc.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w15_qps_semantic_manifests.py
+- key: COV:W16
+  namespace: COV
+  id: W16
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 2
+      anchor: tests/coverage_waves/lane_b
+      evidence:
+      - tests/coverage_waves/lane_b/test_l2_w16_handover_build.py
+      - tests/coverage_waves/lane_b/test_l2_w16_handover_visuals.py
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: tests/coverage_waves
+      evidence:
+      - tests/coverage_waves/test_w16_qcell_and_debug_binding.py
+- key: LEG:W4
+  namespace: LEG
+  id: W4
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: engineering_tools/hbhs_ep/source/json
+      evidence:
+      - engineering_tools/hbhs_ep/source/json/thermo_exergy_wave4.json
+- key: LEG:W5
+  namespace: LEG
+  id: W5
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: engineering_tools/hbhs_ep/source/json
+      evidence:
+      - engineering_tools/hbhs_ep/source/json/control_reliability_wave5.json
+- key: LEG:W6
+  namespace: LEG
+  id: W6
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: engineering_tools/hbhs_ep/source/json
+      evidence:
+      - engineering_tools/hbhs_ep/source/json/governance_release_wave6.json
+- key: LEG:W10
+  namespace: LEG
+  id: W10
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/reconstruction/svg_engine
+      evidence:
+      - src/reconstruction/svg_engine/wave10_svg_abstraction_engine.py
+- key: LEG:W11
+  namespace: LEG
+  id: W11
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/governance/runtime_validation
+      evidence:
+      - src/governance/runtime_validation/wave11_recursive_runtime_audit.py
+- key: LEG:W12
+  namespace: LEG
+  id: W12
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/runtime/orchestration
+      evidence:
+      - src/runtime/orchestration/wave12_multi_deck_runtime_orchestrator.py
+- key: LEG:W13
+  namespace: LEG
+  id: W13
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/runtime/interactive
+      evidence:
+      - src/runtime/interactive/wave13_interactive_runtime_layer.py
+- key: LEG:W14
+  namespace: LEG
+  id: W14
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/runtime/layout
+      evidence:
+      - src/runtime/layout/wave14_adaptive_semantic_layout_engine.py
+- key: LEG:W15
+  namespace: LEG
+  id: W15
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/intelligence/graph
+      evidence:
+      - src/intelligence/graph/wave15_engineering_graph_intelligence.py
+- key: LEG:W16
+  namespace: LEG
+  id: W16
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 2
+      anchor: engineering_tools/hbhs_ep/source/json
+      evidence:
+      - engineering_tools/hbhs_ep/source/json/evidence_proof_wave16.json
+      - src/intelligence/query/wave16_semantic_runtime_query_engine.py
+- key: LEG:W17
+  namespace: LEG
+  id: W17
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/orchestration/autonomous
+      evidence:
+      - src/orchestration/autonomous/wave17_autonomous_semantic_orchestrator.py
+- key: LEG:W18
+  namespace: LEG
+  id: W18
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/intelligence/inference
+      evidence:
+      - src/intelligence/inference/wave18_ai_semantic_inference_layer.py
+- key: LEG:W19
+  namespace: LEG
+  id: W19
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/autonomy/self_healing
+      evidence:
+      - src/autonomy/self_healing/wave19_recursive_semantic_self_healing.py
+- key: LEG:W20
+  namespace: LEG
+  id: W20
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/agents/semantic
+      evidence:
+      - src/agents/semantic/wave20_autonomous_engineering_agents.py
+- key: LEG:W30
+  namespace: LEG
+  id: W30
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/CODEX:
+      paths: 1
+      anchor: src/visual_runtime/html
+      evidence:
+      - src/visual_runtime/html/wave30_html_runtime_core.py
+- key: LEG:W34
+  namespace: LEG
+  id: W34
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 1
+      anchor: analytics/runtime_convergence
+      evidence:
+      - analytics/runtime_convergence/wave34_convergence_interpretation_framework.md
+- key: LEG:W36
+  namespace: LEG
+  id: W36
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/ABACUS:
+      paths: 1
+      anchor: analytics/runtime_convergence
+      evidence:
+      - analytics/runtime_convergence/wave36_six_sigma_certification_gate.md
 - key: QPS:W000
   namespace: QPS
   id: W000
@@ -1002,8 +1871,8 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 23
-      anchor: tests/coverage_waves/lane_ab_next
+      paths: 14
+      anchor: .github/workflows
       evidence:
       - .github/workflows/bd-w1-three-pulse-regression.yml
       - .github/workflows/dow-w1-coverage-contract-qa.yml
@@ -1021,7 +1890,7 @@ waves:
       evidence:
       - triage/SELF_REPO_ANALYSIS_W01.md
     GBOGEB/cryoplant-project:
-      paths: 35
+      paths: 29
       anchor: mission_control/svg_engine/w1
     GBOGEB/pipeline-automation-hub:
       paths: 39
@@ -1037,21 +1906,21 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 18
-      anchor: tests/coverage_waves/lane_ab_next
+      paths: 7
+      anchor: docs/ci
       evidence:
       - .github/workflows/w2-ariana-isolated-xml-qa.yml
       - .github/workflows/w2-dmaic-phase-cache-qa.yml
       - docs/ci/CBD_W2_ACTION_LEDGER_20261017.md
     GBOGEB/CODEX:
-      paths: 4
+      paths: 3
       anchor: .github/workflows
       evidence:
       - .github/workflows/qps-keb-wave02-full-exchange.yml
       - federation/qps/wave-02/knowledge_exchange_request.json
       - ssot/release/W02_3P3_SELF_EVAL.yaml
     GBOGEB/cryoplant-project:
-      paths: 44
+      paths: 32
       anchor: mission_control/svg_engine/w2
     GBOGEB/pipeline-automation-hub:
       paths: 9
@@ -1067,24 +1936,24 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 31
-      anchor: tests/coverage_waves/lane_ab_next
+      paths: 9
+      anchor: tests
       evidence:
       - docs/ci/CBD_W3_NATIVE_LOG_SUPPLEMENT_20261017.json
       - governance/qps_triage/challenges/H4_QPS_TRIAGE_W3_P2_DOW_OFFER11.json
       - governance/qps_triage/inputs/H4_QPS_TRIAGE_W3_P2_KEB_OFFER11.json
     GBOGEB/CODEX:
-      paths: 5
+      paths: 4
       anchor: architecture
       evidence:
       - architecture/CODEX_2_0_W03_CENSUS_CLASSIFICATION_METHOD.yaml
       - governance/qps_triage/receipts/H4_QPS_TRIAGE_W3_P1_KEB_OFFER11.json
       - ssot/bridge_rows/H4_QPS_TRIAGE_W3_P1_KEB_OFFER11_COMPONENT_ANALYTICS_v1.yaml
     GBOGEB/cryoplant-project:
-      paths: 33
+      paths: 30
       anchor: ocd-adr/40_implementation/contract_corrigendum/w03
     GBOGEB/pipeline-automation-hub:
-      paths: 25
+      paths: 23
       anchor: mission-control/qps-triage-ultra
       evidence:
       - .github/workflows/qps-triage-w3-analytics.yml
@@ -1097,21 +1966,21 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 46
-      anchor: tests/coverage_waves/lane_ab_next
+      paths: 15
+      anchor: handover/code_purple_20261018
       evidence:
       - .github/workflows/qps-w04-dow-receipt.yml
       - .github/workflows/w4-dashboard-publication-qa.yml
       - federation/qps/QPS_FED_W04_DOW_REQUEST.yaml
     GBOGEB/CODEX:
-      paths: 28
+      paths: 26
       anchor: ssot/release
       evidence:
       - .github/workflows/qps-w04-keb-receipt.yml
       - PIPELINE/qps_w04_keb_qa_actions.yaml
       - architecture/CODEX_2_0_W04_LOGICAL_ID_CONSUMER_BURNDOWN.yaml
     GBOGEB/cryoplant-project:
-      paths: 51
+      paths: 35
       anchor: ocd-adr/40_implementation/contract_corrigendum/w04
     GBOGEB/pipeline-automation-hub:
       paths: 41
@@ -1127,22 +1996,22 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 55
-      anchor: tests/coverage_waves/lane_ab_next
+      paths: 14
+      anchor: federation/qps
       evidence:
       - .github/workflows/qps-w05-supplier-eval-dow.yml
       - docs/ci/W05_STABILITY_TRIAGE_v0.1.yaml
       - docs/ci/W05_STABILIZATION_TRIAGE.yaml
     GBOGEB/CODEX:
-      paths: 37
+      paths: 35
       anchor: ssot/release
       evidence:
       - .github/workflows/qps-w05-bidder-eval-keb-receipt.yml
       - .github/workflows/qps-w05-bidder-eval-keb.yml
       - .github/workflows/w05-product-zero-delta-harness.yml
     GBOGEB/cryoplant-project:
-      paths: 42
-      anchor: tests/coverage_waves
+      paths: 22
+      anchor: ocd-adr/40_implementation/contract_corrigendum/w05
     GBOGEB/pipeline-automation-hub:
       paths: 12
       anchor: mission-control/v2/handoff/w5
@@ -1157,22 +2026,22 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 49
-      anchor: tests/coverage_waves/lane_ab_next
+      paths: 5
+      anchor: federation/qps
       evidence:
       - federation/qps/QPS_FED_W06_COST_FRONTIER_DOW_FEEDBACK_RECEIPT.yaml
       - federation/qps/QPS_FED_W06_COST_FRONTIER_DOW_REQUEST.yaml
       - federation/qps/QPS_FED_W06_COST_FRONTIER_DOW_RETURN.yaml
     GBOGEB/CODEX:
-      paths: 5
+      paths: 3
       anchor: federation/qps
       evidence:
-      - engineering_tools/hbhs_ep/source/json/governance_release_wave6.json
       - federation/qps/QPS_FED_W06_COST_FRONTIER_KEB_FEEDBACK_RECEIPT.yaml
       - federation/qps/QPS_FED_W06_COST_FRONTIER_KEB_REQUEST.yaml
+      - federation/qps/QPS_FED_W06_COST_FRONTIER_KEB_RETURN.yaml
     GBOGEB/cryoplant-project:
-      paths: 73
-      anchor: tests/coverage_waves
+      paths: 17
+      anchor: ocd-adr/40_implementation/contract_corrigendum/w06
     GBOGEB/pipeline-automation-hub:
       paths: 10
       anchor: tools/metric-atlas/docs
@@ -1187,22 +2056,22 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 59
-      anchor: tests/coverage_waves/lane_ab_next
+      paths: 5
+      anchor: MIP/G3CS_CONVERGENCE_V2
       evidence:
       - MIP/G3CS_CONVERGENCE_V2/W7_POSTMERGE_HANDOVER.md
       - docs/qps/QPS_W07_QUANTITY_COST_DOW_REQUEST_v0.1.yaml
       - federation/qps/QPS_FED_W07_COST_BINDING_DOW_REQUEST.yaml
     GBOGEB/CODEX:
-      paths: 5
+      paths: 4
       anchor: docs/qps
       evidence:
       - docs/qps/QPS_W07_QUANTITY_COST_KEB_REQUEST_v0.1.yaml
       - federation/qps/QPS_FED_W07_COST_BINDING_KEB_REQUEST.yaml
       - feedback/qps_w07_quantitative_pulse_feedback.yaml
     GBOGEB/cryoplant-project:
-      paths: 62
-      anchor: tests/coverage_waves
+      paths: 14
+      anchor: triage/w367
     GBOGEB/pipeline-automation-hub:
       paths: 5
       anchor: tools/metric-atlas/tests
@@ -1217,50 +2086,31 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 17
-      anchor: tests/coverage_waves/lane_a
+      paths: 5
+      anchor: feedback
       evidence:
       - dashboards/qps_w08_coverage_graph_view.yaml
       - feedback/qps_w08_lifecycle_coverage_graph_request.yaml
       - feedback/qps_w08_pr_head_aht_control_snapshot.yaml
     GBOGEB/CODEX:
-      paths: 7
+      paths: 6
       anchor: feedback
       evidence:
       - feedback/qps_w08_keb_candidate_return_receipt.yaml
       - feedback/qps_w08_lifecycle_coverage_semantic_request.yaml
       - feedback/qps_w08_pr_head_aht_control_snapshot.yaml
     GBOGEB/cryoplant-project:
-      paths: 47
-      anchor: tests/coverage_waves
+      paths: 20
+      anchor: ocd-adr/20_canonical/program
 - key: QPS:W009
   namespace: QPS
   id: W009
   confidence: inferred
   status: OBSERVED
   repos:
-    GBOGEB/ABACUS:
-      paths: 14
-      anchor: tests/coverage_waves/lane_b
-      evidence:
-      - tests/coverage_waves/lane_a/test_l1_w9_artifact_ranking_system.py
-      - tests/coverage_waves/lane_a/test_l1_w9_execute_full_dmaic_phases_0_to_8.py
-      - tests/coverage_waves/lane_a/test_l1_w9_execute_full_dmaic_phases_0_to_9_v033.py
-    GBOGEB/CODEX:
-      paths: 1
-      anchor: tests/coverage_waves
-      evidence:
-      - tests/coverage_waves/test_w9_semantic_runtime_v1_family.py
     GBOGEB/cryoplant-project:
-      paths: 31
-      anchor: tests/coverage_waves
-    GBOGEB/pipeline-automation-hub:
-      paths: 12
-      anchor: tests/coverage_waves
-      evidence:
-      - tests/coverage_waves/test_cw_w9_ggmath_bridge.py
-      - tests/coverage_waves/test_cw_w9_harness.py
-      - tests/coverage_waves/test_cw_w9_hv02_fidelity_sidecar.py
+      paths: 2
+      anchor: ocd-adr/20_canonical/analysis
 - key: QPS:W010
   namespace: QPS
   id: W010
@@ -1268,14 +2118,14 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 51
+      paths: 37
       anchor: MIP/G3CS_CONVERGENCE_V2/observatory/w10
       evidence:
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/CODE_PURPLE_W10_REPO_SPINE.mmd
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/CODE_PURPLE_W10_REPO_SPINE.svg
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/DRIFT_AT_PUBLICATION.md
     GBOGEB/CODEX:
-      paths: 5
+      paths: 3
       anchor: handover/receivers
       evidence:
       - handover/receivers/CP_W10_MYCELIUM_CODEX_20261018.json
@@ -1285,7 +2135,7 @@ waves:
       paths: 9
       anchor: ocd-adr/40_implementation
     GBOGEB/pipeline-automation-hub:
-      paths: 27
+      paths: 18
       anchor: mission-control/v2/handoff/closeout/records/CP-W10-MYCELIUM-FEDERATION-20261018
       evidence:
       - .github/workflows/cp-w10-federation-handover.yml
@@ -1298,19 +2148,18 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 26
-      anchor: tests/coverage_waves/lane_b
+      paths: 12
+      anchor: MIP/G3CS_CONVERGENCE_V2/observatory/w10
       evidence:
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/SPINE_CONTRACT_W11.json
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/SPINE_DAG_W11.json
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/SPINE_SIPOC_W11.json
     GBOGEB/CODEX:
-      paths: 4
+      paths: 2
       anchor: schemas
       evidence:
       - schemas/qps_w11_offer_evidence.schema.json
-      - src/governance/runtime_validation/wave11_recursive_runtime_audit.py
-      - tests/coverage_waves/test_w11_phase_map_governance_perpetual.py
+      - tests/test_qps_w11_offer_evidence_schema.py
     GBOGEB/cryoplant-project:
       paths: 10
       anchor: ocd-adr/40_implementation
@@ -1328,20 +2177,19 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 42
-      anchor: tests/coverage_waves/lane_a
+      paths: 5
+      anchor: MIP/G3CS_CONVERGENCE_V2/observatory/w10
       evidence:
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/SPINE_STATS_W12.json
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/W12_LOCAL_QA_RECEIPT.json
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/W12_NPLUSI_HANDOVER.md
     GBOGEB/CODEX:
-      paths: 2
-      anchor: src/runtime/orchestration
+      paths: 1
+      anchor: governance/branch_hygiene
       evidence:
-      - src/runtime/orchestration/wave12_multi_deck_runtime_orchestrator.py
-      - tests/coverage_waves/test_w12_slides_and_receipt_gates.py
+      - governance/branch_hygiene/W12_ARCHIVE_SUPERSEDED_20261116.tsv
     GBOGEB/cryoplant-project:
-      paths: 10
+      paths: 11
       anchor: ocd-adr/40_implementation
 - key: QPS:W013
   namespace: QPS
@@ -1350,20 +2198,14 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 34
-      anchor: tests/coverage_waves/lane_a
+      paths: 8
+      anchor: MIP/G3CS_CONVERGENCE_V2/observatory/w10
       evidence:
       - .github/workflows/w13-neural-spine.yml
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/W13_BROWSER_QA.json
       - MIP/G3CS_CONVERGENCE_V2/observatory/w10/W13_NEURAL_SPINE_DATA.json
-    GBOGEB/CODEX:
-      paths: 2
-      anchor: src/runtime/interactive
-      evidence:
-      - src/runtime/interactive/wave13_interactive_runtime_layer.py
-      - tests/coverage_waves/test_w13_repo_validators.py
     GBOGEB/cryoplant-project:
-      paths: 22
+      paths: 23
       anchor: ocd-adr/40_implementation
 - key: QPS:W014
   namespace: QPS
@@ -1371,39 +2213,15 @@ waves:
   confidence: exact
   status: OBSERVED
   repos:
-    GBOGEB/ABACUS:
-      paths: 23
-      anchor: tests/coverage_waves/lane_a
-      evidence:
-      - tests/coverage_waves/lane_a/test_l1_w14_agent_health_monitor.py
-      - tests/coverage_waves/lane_a/test_l1_w14_analyze_recent_files.py
-      - tests/coverage_waves/lane_a/test_l1_w14_backbone.py
-    GBOGEB/CODEX:
-      paths: 2
-      anchor: src/runtime/layout
-      evidence:
-      - src/runtime/layout/wave14_adaptive_semantic_layout_engine.py
-      - tests/coverage_waves/test_w14_bt_pca_scaffolds.py
     GBOGEB/cryoplant-project:
-      paths: 2
-      anchor: docs
+      paths: 4
+      anchor: governance/branch_hygiene
 - key: QPS:W015
   namespace: QPS
   id: W015
   confidence: exact
   status: OBSERVED
   repos:
-    GBOGEB/ABACUS:
-      paths: 1
-      anchor: tests/coverage_waves/lane_b
-      evidence:
-      - tests/coverage_waves/lane_b/test_l2_w15_qplant_misc.py
-    GBOGEB/CODEX:
-      paths: 2
-      anchor: src/intelligence/graph
-      evidence:
-      - src/intelligence/graph/wave15_engineering_graph_intelligence.py
-      - tests/coverage_waves/test_w15_qps_semantic_manifests.py
     GBOGEB/cryoplant-project:
       paths: 3
       anchor: docs
@@ -1414,19 +2232,12 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 10
+      paths: 8
       anchor: tests
       evidence:
       - MIP/W16_BOUNDED_KPI_CHARTER.md
       - MIP/statistics/g3a_w16_epoch.json
       - MIP/statistics/g3a_w16_kpi.py
-    GBOGEB/CODEX:
-      paths: 3
-      anchor: engineering_tools/hbhs_ep/source/json
-      evidence:
-      - engineering_tools/hbhs_ep/source/json/evidence_proof_wave16.json
-      - src/intelligence/query/wave16_semantic_runtime_query_engine.py
-      - tests/coverage_waves/test_w16_qcell_and_debug_binding.py
     GBOGEB/cryoplant-project:
       paths: 6
       anchor: ocd-adr/40_implementation
@@ -1436,11 +2247,6 @@ waves:
   confidence: exact
   status: OBSERVED
   repos:
-    GBOGEB/CODEX:
-      paths: 1
-      anchor: src/orchestration/autonomous
-      evidence:
-      - src/orchestration/autonomous/wave17_autonomous_semantic_orchestrator.py
     GBOGEB/cryoplant-project:
       paths: 6
       anchor: handover/qps_recursive
@@ -1455,11 +2261,6 @@ waves:
   confidence: exact
   status: OBSERVED
   repos:
-    GBOGEB/CODEX:
-      paths: 1
-      anchor: src/intelligence/inference
-      evidence:
-      - src/intelligence/inference/wave18_ai_semantic_inference_layer.py
     GBOGEB/cryoplant-project:
       paths: 5
       anchor: docs
@@ -1476,11 +2277,6 @@ waves:
   confidence: exact
   status: OBSERVED
   repos:
-    GBOGEB/CODEX:
-      paths: 1
-      anchor: src/autonomy/self_healing
-      evidence:
-      - src/autonomy/self_healing/wave19_recursive_semantic_self_healing.py
     GBOGEB/cryoplant-project:
       paths: 11
       anchor: docs/lkt_w19
@@ -1497,11 +2293,6 @@ waves:
   confidence: exact
   status: OBSERVED
   repos:
-    GBOGEB/CODEX:
-      paths: 1
-      anchor: src/agents/semantic
-      evidence:
-      - src/agents/semantic/wave20_autonomous_engineering_agents.py
     GBOGEB/cryoplant-project:
       paths: 5
       anchor: docs
@@ -1649,7 +2440,6 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W029
   namespace: QPS
   id: W029
@@ -1680,7 +2470,7 @@ waves:
       - tests/test_w30_g3cs_skip_marker_contract.py
       - tests/test_w30_temporal_module_entrypoint.py
     GBOGEB/CODEX:
-      paths: 6
+      paths: 5
       anchor: mission_control/mycelium/five_axis
       evidence:
       - .github/workflows/five-axis-spine-w30.yml
@@ -1785,12 +2575,12 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 15
+      paths: 14
       anchor: handover/code_purple_w34_20261018
       evidence:
-      - analytics/runtime_convergence/wave34_convergence_interpretation_framework.md
       - handover/code_purple_w34_20261018/DAG.mmd
       - handover/code_purple_w34_20261018/DROPIN.md
+      - handover/code_purple_w34_20261018/EVIDENCE_GRAPH.json
     GBOGEB/CODEX:
       paths: 3
       anchor: .github/workflows
@@ -1834,11 +2624,10 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/ABACUS:
-      paths: 3
+      paths: 2
       anchor: .github/workflows
       evidence:
       - .github/workflows/w36-g3cs-skip-contract.yml
-      - analytics/runtime_convergence/wave36_six_sigma_certification_gate.md
       - tests/test_w36_g3cs_skip_invariant.py
     GBOGEB/CODEX:
       paths: 6
@@ -1950,12 +2739,12 @@ waves:
   status: HOLD
   repos:
     GBOGEB/ABACUS:
-      paths: 6
+      paths: 8
       anchor: feedback
       evidence:
       - .github/workflows/code-purple-w42-remaining-arcs.yml
-      - federation/returns/qps_w42_binary_dow_return.json
-      - feedback/QPS_W42_TRI_REPO_DOW_TRIAGE_REQUEST_v0.1.yaml
+      - ci/contracts/qps_binary_bridge_w42_v2.json
+      - docs/qps/W42_SOURCE_BOUND_SUCCESSOR.md
     GBOGEB/CODEX:
       paths: 4
       anchor: feedback
@@ -1976,7 +2765,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W043
   namespace: QPS
   id: W043
@@ -2033,7 +2821,6 @@ waves:
     participants:
       GBOGEB/ABACUS: producer
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W045
   namespace: QPS
   id: W045
@@ -2065,9 +2852,8 @@ waves:
     maturity: DEVELOPING
     origin: GBOGEB/cryoplant-project
     participants:
-      GBOGEB/ABACUS: receiver
+      GBOGEB/ABACUS: producer
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W046
   namespace: QPS
   id: W046
@@ -2113,7 +2899,6 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: reviewer
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W048
   namespace: QPS
   id: W048
@@ -2299,7 +3084,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W055
   namespace: QPS
   id: W055
@@ -2333,7 +3117,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W056
   namespace: QPS
   id: W056
@@ -2419,7 +3202,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W059
   namespace: QPS
   id: W059
@@ -2512,7 +3294,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W062
   namespace: QPS
   id: W062
@@ -2546,7 +3327,6 @@ waves:
     participants:
       GBOGEB/ABACUS: producer
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W063
   namespace: QPS
   id: W063
@@ -2580,7 +3360,6 @@ waves:
     participants:
       GBOGEB/ABACUS: producer
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W064
   namespace: QPS
   id: W064
@@ -2628,7 +3407,6 @@ waves:
     participants:
       GBOGEB/ABACUS: executor
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W066
   namespace: QPS
   id: W066
@@ -2661,7 +3439,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: reviewer
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W067
   namespace: QPS
   id: W067
@@ -2790,7 +3567,6 @@ waves:
     participants:
       GBOGEB/ABACUS: executor
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W072
   namespace: QPS
   id: W072
@@ -3017,7 +3793,6 @@ waves:
     participants:
       GBOGEB/ABACUS: executor
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W085
   namespace: QPS
   id: W085
@@ -3091,7 +3866,6 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W089
   namespace: QPS
   id: W089
@@ -3461,7 +4235,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W105
   namespace: QPS
   id: W105
@@ -3495,7 +4268,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W106
   namespace: QPS
   id: W106
@@ -3552,7 +4324,6 @@ waves:
     participants:
       GBOGEB/ABACUS: producer
       GBOGEB/DOCX_RTM_Automation: receiver
-      GBOGEB/cryoplant-project: receiver
       GBOGEB/document-organization-system: receiver
 - key: QPS:W108
   namespace: QPS
@@ -3610,7 +4381,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: reviewer
 - key: QPS:W111
   namespace: QPS
   id: W111
@@ -3765,7 +4535,6 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: receiver
 - key: QPS:W117
   namespace: QPS
   id: W117
@@ -3881,9 +4650,8 @@ waves:
     maturity: CONVERGED
     origin: GBOGEB/CODEX
     participants:
-      GBOGEB/ABACUS: receiver
+      GBOGEB/ABACUS: executor
       GBOGEB/CODEX: producer
-      GBOGEB/cryoplant-project: reviewer
 - key: QPS:W127
   namespace: QPS
   id: W127
@@ -4034,7 +4802,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: reviewer
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W143
   namespace: QPS
   id: W143
@@ -4082,7 +4849,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W146
   namespace: QPS
   id: W146
@@ -4121,7 +4887,6 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/CODEX: reviewer
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W148
   namespace: QPS
   id: W148
@@ -4513,8 +5278,7 @@ waves:
     maturity: CONVERGED
     origin: GBOGEB/cryoplant-project
     participants:
-      GBOGEB/ABACUS: reviewer
-      GBOGEB/cryoplant-project: producer
+      GBOGEB/ABACUS: executor
       GBOGEB/pipeline-automation-hub: receiver
 - key: QPS:W190
   namespace: QPS
@@ -4549,7 +5313,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W191
   namespace: QPS
   id: W191
@@ -4876,7 +5639,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W233
   namespace: QPS
   id: W233
@@ -4904,9 +5666,8 @@ waves:
     maturity: CONVERGED
     origin: GBOGEB/cryoplant-project
     participants:
-      GBOGEB/ABACUS: reviewer
+      GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W234
   namespace: QPS
   id: W234
@@ -5159,7 +5920,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W260
   namespace: QPS
   id: W260
@@ -5265,7 +6025,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W267
   namespace: QPS
   id: W267
@@ -5340,7 +6099,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W274
   namespace: QPS
   id: W274
@@ -5371,7 +6129,6 @@ waves:
     participants:
       GBOGEB/ABACUS: reviewer
       GBOGEB/DOCX_RTM_Automation: executor
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W275
   namespace: QPS
   id: W275
@@ -5592,7 +6349,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: reviewer
-      GBOGEB/cryoplant-project: producer
       GBOGEB/pipeline-automation-hub: executor
 - key: QPS:W286
   namespace: QPS
@@ -5812,7 +6568,6 @@ waves:
     origin: GBOGEB/cryoplant-project
     participants:
       GBOGEB/ABACUS: executor
-      GBOGEB/cryoplant-project: producer
       GBOGEB/document-organization-system: reviewer
 - key: QPS:W307
   namespace: QPS
@@ -5923,7 +6678,6 @@ waves:
     participants:
       GBOGEB/ABACUS: receiver
       GBOGEB/CODEX: receiver
-      GBOGEB/cryoplant-project: producer
 - key: QPS:W330
   namespace: QPS
   id: W330
@@ -6207,7 +6961,7 @@ waves:
   status: OBSERVED
   repos:
     GBOGEB/cryoplant-project:
-      paths: 104
+      paths: 105
       anchor: triage/w364
 - key: QPS:W365
   namespace: QPS
@@ -6410,3 +7164,30 @@ waves:
     GBOGEB/cryoplant-project:
       paths: 8
       anchor: triage/w364
+- key: QPS:W384
+  namespace: QPS
+  id: W384
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/cryoplant-project:
+      paths: 11
+      anchor: triage/w384
+- key: QPS:W385
+  namespace: QPS
+  id: W385
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/cryoplant-project:
+      paths: 2
+      anchor: triage/w384
+- key: QPS:W389
+  namespace: QPS
+  id: W389
+  confidence: exact
+  status: OBSERVED
+  repos:
+    GBOGEB/cryoplant-project:
+      paths: 1
+      anchor: triage/w384
