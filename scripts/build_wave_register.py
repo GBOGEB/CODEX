@@ -99,6 +99,17 @@ def classify(path: str, rules: list[dict] | None = None, *,
     return hits
 
 
+def federated_observed(entries: list[dict], rules: list[dict]) -> dict[str, set[str]]:
+    """Observed repos per key, for the claims roll-up.
+
+    A namespace with scope repo_local (COV, LEG: each repo numbers its own)
+    is indexed in the register but never rolled up, so equal local ids in two
+    repos are not an ownership tie or an elevation candidate.
+    """
+    local = {r["key"] for r in rules if r.get("scope") == "repo_local"}
+    return {e["key"]: set(e["repos"]) for e in entries if e["namespace"] not in local}
+
+
 def read_pointers(repo: Path, head: str, files: list[str], rules: list[dict]) -> tuple[dict, dict]:
     """Current-wave claims a repo makes about itself (agent entry pointers)."""
     out = {}
@@ -410,7 +421,7 @@ def main() -> int:
         })
 
     naming = wave_claims.load_naming_rules()
-    observed = {e["key"]: set(e["repos"]) for e in entries}
+    observed = federated_observed(entries, rules)
     # Retired names and aliases stay reserved: carry the previous register's index forward.
     previous: list[dict] = []
     if Path(a.out).is_file():

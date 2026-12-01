@@ -6,7 +6,7 @@ with the owning repo (`authority: index_only`, `authority_transfer: false`).
 
 | File | Role |
 |---|---|
-| `WAVE_NAMESPACES.yaml` | Hand-maintained SSOT: namespaces (QPS, HYG, ULTRA, BOOT, CP, JADE), matching rules, status enum |
+| `WAVE_NAMESPACES.yaml` | Hand-maintained SSOT: namespaces (QPS, HYG, ULTRA, BOOT, CP, JADE, and the repo-local COV and LEG), matching rules, status enum |
 | `WAVE_REGISTER.yaml` | Generated. Do not edit. Every entry is `<NS>:<id>` with per-repo path counts and an anchor directory |
 | `../../scripts/build_wave_register.py` | Generator (stdlib + PyYAML, deterministic, SHA-anchored) |
 | `../../tests/test_wave_register.py` | Contract: ASCII, unique keys, known namespaces, no private file names, SHA anchors |
@@ -32,6 +32,15 @@ CODEX is public.
 - **The QPS exact range is W10..W381, with 44 gaps.** Gaps are unused numbers. They are not missing work.
 - **The current-wave declarations agree on `QPS:W113`.** CODEX declares it in `GLOB.yaml` (`wave: W113`), and ABACUS in `.mesh/MESH_DOCK.yaml#current_focus`. Correction to the seed note: CODEX `handover/CURRENT.json` (`Wave-0`) is not a stale pointer. `scripts/validate_all.py` pins it as the open Wave-0 bootstrap HOLD record, so the register gives it the role `bootstrap_record` and leaves it out of `current_wave_consensus`. The residual risk is only for agents that follow `AGENT_ENTRYPOINT -> handover/CURRENT.json` as a current-wave pointer; that is an owner decision and is out of scope here.
 - **Single-digit ids outside a namespace context are tagged `QPS` with `confidence: inferred`.** These are QPS:W000..W009. They are collision candidates, so owners should either rename them or claim them into a namespace.
+
+## Repo-local series (COV, LEG)
+
+Some files carry a wave-shaped id that belongs to a numbering series of their own repo, not to the federation:
+
+- **COV** is the test-coverage waves in `tests/coverage_waves/` and `tests/coverage/`. Each lane keeps its own `WAVE_LEDGER.jsonl`.
+- **LEG** is the pre-QPS `wave<n>_*` modules from the May 2026 imports into CODEX and ABACUS.
+
+The QPS rule also accepts these forms, so before COV and LEG existed they were indexed as QPS ids and showed up as cross-repo collisions. The namespaces carry `scope: repo_local`: they are indexed, but `build_wave_register.federated_observed` keeps them out of the claims roll-up, so they never produce claims, elevation candidates or participation warnings. A QPS id elsewhere in the same file name (`test_abn_w5_qps_w189_...`) stays QPS.
 
 ## Naming, claims and de-duplication (rules: `WAVE_NAMING_RULES.yaml`, must obey)
 
