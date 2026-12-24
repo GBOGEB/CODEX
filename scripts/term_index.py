@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """One place to look up a CODEX term, and a guard against defining it twice.
 
   python scripts/term_index.py find DoV     who owns a term and what it means
