@@ -1,0 +1,76 @@
+schema: gbogeb-term-decisions/1.0
+status: CANDIDATE_OWNER_REVIEW
+owner: GBOGEB/CODEX
+issue: GBOGEB/CODEX#1283
+purpose: >-
+  Says which glossary owns a term when more than one file knows it. It defines no
+  terms itself. scripts/term_index.py reads it, builds docs/reference/TERMS.md and
+  fails when a term has two definitions that nobody decided on.
+
+# Highest authority first. The first file that defines a term owns it.
+sources:
+  - path: federation/mesh/GLOBAL_GLOSSARY_v1.yaml
+    role: federation vocabulary
+  - path: PIPELINE/GLOSSARY.yaml
+    role: CODEX semantics and rendering
+  - path: PIPELINE/GLOSSARY_EXTENSIONS.yaml
+    role: CODEX semantic_* extensions
+  - path: docs/reference/glossary.yaml
+    role: operating language
+    plain_sections: [BASIC_verbs, repeated_phrases]
+  - path: docs/wave_packages/A49/glossary.yaml
+    role: wave report metrics
+  - path: docs/wave_packages/glossary/runtime_federation_glossary.yaml
+    role: runtime federation
+  - path: MANIFEST/FEDERATION_GLOSSARY.yaml
+    role: bridge manifest
+  - path: KEB/governance/GLOSSARY.yml
+    role: KEB client data
+  - path: glossary/yaml_glossary.yaml
+    role: bridge metadata
+  - path: federation/mesh/GLOBAL_GLOSSARY_ACTION_CODES_v1.yaml
+    role: action codes
+    kind: action
+
+# One spelling, two real meanings. Both stay; write the qualified name when it matters.
+two_meanings:
+  covariance:
+    docs/reference/glossary.yaml: operational covariance (one area influencing another; no statistic)
+    docs/wave_packages/A49/glossary.yaml: covariance (the statistic)
+  semantic_root:
+    federation/mesh/GLOBAL_GLOSSARY_v1.yaml: semantic root of a file family (lossless collapse of copies and versions)
+    PIPELINE/GLOSSARY_EXTENSIONS.yaml: semantic root of a review (the one deficiency under challenge)
+
+# Files read by code that needs the text in place. The text must equal the owner's.
+mirrors:
+  KEB/governance/GLOSSARY.yml: [KEB, CONVERGENCE]
+
+# The repositories disagree. The recommendation is not in force until the owner accepts it.
+needs_owner_decision:
+  DoV:
+    seen_as:
+      - Definition of Victory (this glossary, DOV)
+      - Definition of Verification (hub and ABACUS documents)
+    recommend: Definition of Verification
+    why: it is what the hub records mean, and it pairs with Definition of Done
+  DOW:
+    seen_as:
+      - Data Orchestration Workflow, and Data-Orchestrated Workflow
+      - Devour of Words
+      - Design of Work, and Day of Work
+      - Deployment, Digital or Dynamic Orchestration Workflow
+      - Day of Week (calendar code)
+    recommend: Data Orchestration Workflow
+    why: it is the most common expansion in ABACUS, which owns the term
+  3P*:
+    seen_as:
+      - three consecutive measured pulses (hub, 3PSTAR)
+      - three method stages, explicitly not pulses (ABACUS, GCA-3)
+    recommend: stop writing 3P* in new text; write G3P for three pulses, and 3PR or 3PC for method stages
+    why: both existing meanings keep a name that is already defined
+  REX:
+    seen_as:
+      - Return of Experience (CODEX taxonomy)
+      - execution-return receipt (ABACUS, Char_BD)
+    recommend: Return of Experience; call the other one a receipt
+    why: CODEX owns the REX taxonomy and ledger

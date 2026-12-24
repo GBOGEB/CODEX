@@ -7,7 +7,7 @@ glossary:
     introduced_by: src/topology/semantic_flow_runtime_v1.py
     first_use_case: keep the named topology runtime documented in the governed semantic vocabulary without elevating its geometry-derived edges into design authority.
   semantic_readiness:
-    definition: Scheduler-facing readiness state indicating whether schemas, contracts, terminology, identifiers and expectations are aligned enough for a bounded execution attempt; semantic readiness does not prove execution, quality, receipt, or child engineering acceptance.
+    see: PIPELINE/GLOSSARY.yaml#semantic_readiness
     introduced_by: governance/mesh/MESH_STATUS_CONTRACT_v1.yaml
     status_key: SR
     first_use_case: distinguish meaning/schema compatibility from repository/dependency readiness before orchestration executes a mesh transition.

@@ -7,16 +7,15 @@ meta:
 terms:
   KEB:
     definition: >-
-      Knowledge Exchange Bridge. Centralized structural directory routing shared
-      global governance metadata.
+      Knowledge Exchange Bridge. typed semantic/provenance exchange path
+      implemented primarily in CODEX
   DRIFT:
     definition: >-
       The geometric distance representing divergence between target human
       semantic models and deployed physical assets.
   CONVERGENCE:
     definition: >-
-      The statistical evolution of structural code layers toward verifiable 1.00
-      completeness parameters.
+      Alignment with federation and topology goals.
   EVIDENCE_GAP:
     definition: >-
       The delta metric tracking structural assertions made within documentation
