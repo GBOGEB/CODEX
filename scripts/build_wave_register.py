@@ -81,6 +81,9 @@ def classify(path: str, rules: list[dict] | None = None, *,
     for rule in rules:
         if rule.get("path_context", "").lower() not in low:
             continue
+        prefixes = rule.get("path_prefixes")
+        if prefixes and not low.startswith(tuple(p.lower() for p in prefixes)):
+            continue
         if content and not low.endswith(tuple(s.lower() for s in rule.get("content_sources", []))):
             continue
         for m in rule["regex"].finditer(path):
@@ -97,6 +100,17 @@ def classify(path: str, rules: list[dict] | None = None, *,
             if not any(a < m.end() and m.start() < b for a, b in claimed):
                 hits.append(("QPS", f"W{int(m.group(1)):03d}", "inferred"))
     return hits
+
+
+def federated_observed(entries: list[dict], rules: list[dict]) -> dict[str, set[str]]:
+    """Observed repos per key, for the claims roll-up.
+
+    A namespace with scope repo_local (COV, LEG: each repo numbers its own)
+    is indexed in the register but never rolled up, so equal local ids in two
+    repos are not an ownership tie or an elevation candidate.
+    """
+    local = {r["key"] for r in rules if r.get("scope") == "repo_local"}
+    return {e["key"]: set(e["repos"]) for e in entries if e["namespace"] not in local}
 
 
 def read_pointers(repo: Path, head: str, files: list[str], rules: list[dict]) -> tuple[dict, dict]:
@@ -410,7 +424,7 @@ def main() -> int:
         })
 
     naming = wave_claims.load_naming_rules()
-    observed = {e["key"]: set(e["repos"]) for e in entries}
+    observed = federated_observed(entries, rules)
     # Retired names and aliases stay reserved: carry the previous register's index forward.
     previous: list[dict] = []
     if Path(a.out).is_file():

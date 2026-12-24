@@ -286,3 +286,75 @@ waves:
     status: HOLD
     maturity: CONVERGED
     origin: GBOGEB/cryoplant-project
+  # slice 3 (2026-11-28): queue re-scored on clean evidence (COV/LEG removed,
+  # full-history first commits); fan-out <= 1 h or same-day, one meaning
+  - key: QPS:W041
+    name: W041_NFS_BUILDINGS_UTILITIES_REVIEW
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+  - key: QPS:W043
+    name: W043_EXECUTION_P01_TRIAGE
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+  - key: QPS:W052
+    name: W052_REPO_COVERAGE
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/CODEX
+  - key: QPS:W053
+    name: W053_P05_VLP_LOW_T_ANALYSIS
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+  - key: QPS:W056
+    name: W056_GATE_HASH_RECEIPT
+    status: HOLD
+    maturity: DEVELOPING
+    origin: GBOGEB/cryoplant-project
+  - key: QPS:W059
+    name: W059_3P3_REVERSE_PRESSURE_METHOD
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+  - key: QPS:W072
+    name: W072_ROOT_WATCH_BURNDOWN
+    status: HOLD
+    maturity: DEVELOPING
+    origin: GBOGEB/CODEX
+  - key: QPS:W090
+    name: W090_SSOT_ROLE_REGISTRY
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+  - key: QPS:W098
+    name: W098_QPS_GLOSSARY_3PC_3PR
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/CODEX
+  - key: QPS:W100
+    name: W100_STRUCTURAL_RECONCILIATION
+    status: HOLD
+    maturity: DEVELOPING
+    origin: GBOGEB/CODEX
+  - key: QPS:W103
+    name: W103_WHM_COST_RECONCILIATION
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+  - key: QPS:W106
+    name: W106_RFI_CONTROLS_RECEIPT
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+  - key: QPS:W111
+    name: W111_CIS_POWER_UTILITY_BRIDGE
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/cryoplant-project
+  - key: QPS:W286
+    name: W286_GLOOB_PANDOC_PROVE
+    status: HOLD
+    maturity: CONVERGED
+    origin: GBOGEB/CODEX
