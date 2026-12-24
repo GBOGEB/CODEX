@@ -88,8 +88,8 @@
       "binding_errors": 0,
       "measurement_coverage_pct": 100.0,
       "bands": {
-        "GREEN": 10,
-        "AMBER": 9,
+        "GREEN": 11,
+        "AMBER": 8,
         "RED": 9,
         "INFO": 10
       }
@@ -102,8 +102,8 @@
         "binding_errors": 0,
         "measurement_coverage_pct": 100.0,
         "bands": {
-          "GREEN": 2,
-          "AMBER": 2,
+          "GREEN": 3,
+          "AMBER": 1,
           "RED": 3,
           "INFO": 3
         }
@@ -268,10 +268,10 @@
       "target": 0,
       "dmaic_phase": "IMPROVE",
       "status": "MEASURED",
-      "value": 1,
-      "band": "AMBER",
+      "value": 0,
+      "band": "GREEN",
       "inputs": {
-        "numerator": 1
+        "numerator": 0
       },
       "unlock": "Bind each unregistered tested orphan to an executable workflow step, or register it as library-only."
     },
@@ -284,10 +284,10 @@
       "target": null,
       "dmaic_phase": "ANALYZE",
       "status": "MEASURED",
-      "value": 41.25,
+      "value": 41.42,
       "band": "INFO",
       "inputs": {
-        "numerator": 238,
+        "numerator": 239,
         "denominator": 577
       }
     },
