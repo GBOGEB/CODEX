@@ -98,7 +98,8 @@ sections:
       expansion: Knowledge Exchange Bridge
       definition: typed semantic/provenance exchange path implemented primarily in CODEX
     DOW:
-      definition: ABACUS parent consumption/challenge/disposition path, used for classification, recursive processing, convergence, knowledge extraction, ranking and validation; exact expansion is domain-defined and context-qualified
+      expansion: Data Orchestration Workflow
+      definition: ABACUS parent consumption/challenge/disposition path, used for classification, recursive processing, convergence, knowledge extraction, ranking and validation
     FEDERATION:
       definition: governed exchange of typed information among autonomous repos while preserving local authority
     ORCHESTRATION:
@@ -140,8 +141,11 @@ sections:
       expansion: Bradley-Terry
       definition: pairwise comparison/ranking model; requires a sufficiently connected observed comparison graph
     DOV:
-      expansion: Definition of Victory
+      expansion: Definition of Verification
       definition: evidence-based condition proving the intended gate/outcome was achieved
+    REX:
+      expansion: Return of Experience
+      definition: recorded lesson from completed work with its evidence; types and scoring are owned by federation/rex/GLOBAL_REX_TAXONOMY_v1.yaml. Not an execution-return receipt
     DOD:
       expansion: Definition of Done
       definition: completion condition for the current bounded task/session/deliverable, distinct from global project victory
@@ -481,6 +485,8 @@ sections:
 namespace_rules:
   G3P:
     rule: Governed Three-Pulse Wave denotes one wave containing PULSE-1, PULSE-2 and PULSE-3, never a new 3P method profile or authority.
+  3P*:
+    rule: Retired for new text. Write G3P for three pulses, and 3PR or 3PC for method stages. Older records keep it with their own meaning.
   P1_P2_P3:
     rule: Unqualified bare P1/P2/P3 represent priorities where the field is priority; pulse identities require a fully qualified PULSE-<id> namespace.
   3PR_3PC:

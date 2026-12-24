@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import copy
+import subprocess
 import sys
 from pathlib import Path
 
@@ -82,10 +83,36 @@ def test_unneeded_decision_is_rejected(loaded):
     [
         ("knowledge exchange bridge", "KEB [term]"),
         ("FPC", "FIRST_PASS_CLOSURE [term]"),
-        ("dov", "DoV: NOT AGREED YET"),
+        ("dov", "Definition of Verification"),
+        ("DOW", "Data Orchestration Workflow"),
+        ("3P*", "Retired for new text"),
+        ("REX", "Return of Experience"),
         ("CI", "Confidence Interval"),
         ("no such word", "No term"),
     ],
 )
 def test_find(loaded, word, expected):
     assert expected in "\n".join(term_index.find(word, *loaded))
+
+
+def test_open_question_is_shown_as_not_agreed(loaded):
+    decisions, entries = copy.deepcopy(loaded)
+    decisions["needs_owner_decision"] = {
+        "ZZZ": {"seen_as": ["one", "two"], "recommend": "one", "why": "x"}
+    }
+    assert "ZZZ: NOT AGREED YET" in term_index.find("zzz", decisions, entries)
+    assert "## Not agreed yet" in term_index.render(decisions, entries)
+
+
+def test_retired_expansion_is_found_and_a_similar_phrase_is_not(tmp_path):
+    subprocess.run(["git", "init", "-q", str(tmp_path)], check=True)
+    (tmp_path / "bad.md").write_text("DOW (devour of words)\n", encoding="utf-8")
+    (tmp_path / "good.md").write_text(
+        "The design of workflows. DOW (Data Orchestration Workflow)\n", encoding="utf-8"
+    )
+    subprocess.run(["git", "-C", str(tmp_path), "add", "."], check=True)
+    decisions, _ = term_index.load()
+    found = term_index.retired_in_use(decisions, tmp_path)
+    assert len(found) == 1 and found[0].startswith(
+        "bad.md: 'Devour of Words' is retired"
+    )

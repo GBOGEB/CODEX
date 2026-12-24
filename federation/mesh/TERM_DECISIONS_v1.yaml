@@ -1,5 +1,5 @@
 schema: gbogeb-term-decisions/1.0
-status: CANDIDATE_OWNER_REVIEW
+status: ACTIVE
 owner: GBOGEB/CODEX
 issue: GBOGEB/CODEX#1283
 purpose: >-
@@ -45,32 +45,39 @@ two_meanings:
 mirrors:
   KEB/governance/GLOSSARY.yml: [KEB, CONVERGENCE]
 
-# The repositories disagree. The recommendation is not in force until the owner accepts it.
-needs_owner_decision:
+# Terms the repositories disagree on. The recommendation is not in force until the owner accepts it.
+needs_owner_decision: {}
+
+# Settled by the owner. The meaning itself is in the owning glossary; this keeps what it replaced.
+# "retired" phrases fail the check when they come back in a CODEX text file.
+owner_decisions:
   DoV:
-    seen_as:
-      - Definition of Victory (this glossary, DOV)
-      - Definition of Verification (hub and ABACUS documents)
-    recommend: Definition of Verification
-    why: it is what the hub records mean, and it pairs with Definition of Done
+    accepted: 2026-12-24
+    means: Definition of Verification
+    replaces: [Definition of Victory]
+    retired: [Definition of Victory]
   DOW:
-    seen_as:
-      - Data Orchestration Workflow, and Data-Orchestrated Workflow
+    accepted: 2026-12-24
+    means: Data Orchestration Workflow
+    replaces:
       - Devour of Words
-      - Design of Work, and Day of Work
+      - Design of Work
+      - Day of Work
       - Deployment, Digital or Dynamic Orchestration Workflow
-      - Day of Week (calendar code)
-    recommend: Data Orchestration Workflow
-    why: it is the most common expansion in ABACUS, which owns the term
+    retired:
+      - Devour of Words
+      - Design of Work
+      - Day of Work
+      - Deployment Orchestration Workflow
+      - Digital Orchestration Workflow
+      - Dynamic Orchestration Workflow
   3P*:
-    seen_as:
+    accepted: 2026-12-24
+    means: retired; write G3P for three pulses, 3PR or 3PC for method stages
+    replaces:
       - three consecutive measured pulses (hub, 3PSTAR)
-      - three method stages, explicitly not pulses (ABACUS, GCA-3)
-    recommend: stop writing 3P* in new text; write G3P for three pulses, and 3PR or 3PC for method stages
-    why: both existing meanings keep a name that is already defined
+      - three method stages (ABACUS, GCA-3)
   REX:
-    seen_as:
-      - Return of Experience (CODEX taxonomy)
-      - execution-return receipt (ABACUS, Char_BD)
-    recommend: Return of Experience; call the other one a receipt
-    why: CODEX owns the REX taxonomy and ledger
+    accepted: 2026-12-24
+    means: Return of Experience
+    replaces: [execution-return receipt (now written in full)]

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import subprocess
 import sys
 from collections import defaultdict
 from collections.abc import Iterator
@@ -138,6 +139,29 @@ def problems(decisions: dict[str, Any], entries: list[Entry]) -> list[str]:
     return found
 
 
+def retired_in_use(decisions: dict[str, Any], root: Path = ROOT) -> list[str]:
+    """Retired expansions in tracked text files. The decision file and the page list them on purpose."""
+    found: list[str] = []
+    for name, item in (decisions.get("owner_decisions") or {}).items():
+        for phrase in item.get("retired") or ():
+            hits = subprocess.run(
+                ["git", "grep", "-ilwF", phrase, "--", "*.md", "*.yaml", "*.yml"],
+                cwd=root,
+                check=False,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+            )
+            if hits.returncode > 1:
+                raise RuntimeError(f"git grep failed: {hits.stderr.strip()}")
+            for path in hits.stdout.splitlines():
+                if path not in (DECISIONS, PAGE):
+                    found.append(
+                        f"{path}: '{phrase}' is retired; {name} means {item['means']}"
+                    )
+    return found
+
+
 def _rules(root: Path) -> dict[str, str]:
     data = yaml.safe_load((root / GLOBAL).read_text(encoding="utf-8"))
     return {k: v["rule"] for k, v in (data.get("namespace_rules") or {}).items()}
@@ -167,13 +191,24 @@ def render(decisions: dict[str, Any], entries: list[Entry], root: Path = ROOT) -
         "Look up a word here, or run `python scripts/term_index.py find <word>`.",
         "Each term has one owner file; follow the link for the full entry.",
         "",
-        "## Not agreed yet",
+        "## Settled by the owner",
         "",
-        "The repositories use these differently. The advice is a proposal until the owner accepts it.",
-        "",
-        "| Term | Seen as | Proposed |",
+        "| Term | Means | Do not write |",
         "|---|---|---|",
     ]
+    for name, item in decisions["owner_decisions"].items():
+        old = "<br>".join(_cell(s) for s in item["replaces"])
+        out.append(f"| {name} | {_cell(item['means'])} | {old} |")
+    if decisions["needs_owner_decision"]:
+        out += [
+            "",
+            "## Not agreed yet",
+            "",
+            "The repositories use these differently. The advice is a proposal until the owner accepts it.",
+            "",
+            "| Term | Seen as | Proposed |",
+            "|---|---|---|",
+        ]
     for name, item in decisions["needs_owner_decision"].items():
         seen = "<br>".join(_cell(s) for s in item["seen_as"])
         out.append(f"| {name} | {seen} | {_cell(item['recommend'])} |")
@@ -259,7 +294,7 @@ def main(argv: list[str] | None = None) -> int:
         lines = find(" ".join(args.word), decisions, entries)
         print("\n".join(lines).encode("ascii", "replace").decode())
         return int(lines[0].startswith("No term"))
-    bad = problems(decisions, entries)
+    bad = problems(decisions, entries) + retired_in_use(decisions)
     page = ROOT / PAGE
     if args.command == "build" and not bad:
         page.write_text(render(decisions, entries), encoding="utf-8", newline="\n")
