@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-20T18:06:14+01:00",
-  "module_count": 143,
+  "generated_at": "2026-12-24T11:34:17+01:00",
+  "module_count": 144,
   "modules": {
     "src/__init__.py": {
       "docstring": "CODEX GitHub Interface Package\n\nThis package provides unified GitHub interface management and authentication\nthat works seamlessly with both GitHub.com and GitHub Enterprise Server.\n\nKey principle: NO DUPLICATION NEEDED between standard and enterprise setups.\nAll differences are handled through conf",
@@ -1048,16 +1048,36 @@
           "name": "OCREvidenceRuntime"
         },
         {
+          "doc": "Validate the executor's actual format; exit code zero is insufficient.\n\nA custom tessdata directory may lack the named 'tsv' config file.\nTesseract can then return plain text despite an otherwise succ",
+          "name": "parse_tesseract_tsv"
+        },
+        {
           "doc": "",
           "name": "decide_ocr"
         },
         {
-          "doc": "",
+          "doc": "Compatibility gate: OCR confidence never confers source authority.\n\nA source-bound transcription review may validate selected fields in a\nseparate governed workflow. It cannot make this policy runtime",
           "name": "may_promote_ocr"
         },
         {
           "doc": "",
           "name": "build_lineage"
+        },
+        {
+          "doc": "Fail closed on absent language models; key every OCR-affecting input.\n\nPixel-identical source occurrences may share an OCR result. Their source\nhash and physical page remain separate in record_executi",
+          "name": "execution_fingerprint"
+        },
+        {
+          "doc": "Bind an executed result to verified source and raster bytes.\n\nThis records an executor's result; it does not run OCR or attest that\nthe caller's engine parameters were actually used. That provenance\nr",
+          "name": "record_execution"
+        },
+        {
+          "doc": "Reject partial or internally inconsistent receipts before lineage use.",
+          "name": "_validate_execution"
+        },
+        {
+          "doc": "",
+          "name": "_digest_path"
         },
         {
           "doc": "",
@@ -1066,6 +1086,55 @@
         {
           "doc": "",
           "name": "to_json"
+        }
+      ]
+    },
+    "src/evidence/ocr_field_review_v1.py": {
+      "docstring": "Source-bound regions and explicit field review for subordinate OCR evidence.\n\nThis module neither runs OCR nor grants document or engineering authority.\nIt binds a replayable crop to a source occurrence and compares actual OCR\ntext with an explicitly attributed transcription. Configuration agreement",
+      "members": [
+        {
+          "doc": "",
+          "name": "_hash"
+        },
+        {
+          "doc": "",
+          "name": "_canonical"
+        },
+        {
+          "doc": "",
+          "name": "_digest"
+        },
+        {
+          "doc": "",
+          "name": "_integer"
+        },
+        {
+          "doc": "A physical occurrence, never a document ID inferred from an OCR string.\n\nParent raster to PDF association still requires a source-render replay by\nthe executor. Equal image pixels do not collapse dist",
+          "name": "make_region"
+        },
+        {
+          "doc": "",
+          "name": "validate_region"
+        },
+        {
+          "doc": "Derive, hash and describe a bounded crop without modifying its parent.\n\nOnly original pixels or deterministic grayscale autocontrast are supported.\nNo text replacement, expected-answer whitelist, shar",
+          "name": "crop_region"
+        },
+        {
+          "doc": "Only NFC and whitespace; never repair digits, dates or diacritics.",
+          "name": "normalize_transcription"
+        },
+        {
+          "doc": "",
+          "name": "make_reference"
+        },
+        {
+          "doc": "Bind an existing runtime execution receipt to a crop and field region.\n\nStructural binding and the existing runtime fingerprint are checked here;\nexecutor authenticity remains outside a caller-created",
+          "name": "bind_observation"
+        },
+        {
+          "doc": "Report disagreement and per-configuration equality, without voting.\n\nA match is equality of the complete transcribed region after NFC/whitespace\nnormalization. A longer number containing a desired sub",
+          "name": "qualify_field"
         }
       ]
     },
@@ -4974,5 +5043,5 @@
       ]
     }
   },
-  "source_sha": "43b031a97c86ef0a52e551de21f702466c22dbe3"
+  "source_sha": "204f1fd6091c30f50b45fe766ddc896019d4e70e"
 }
