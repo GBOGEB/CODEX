@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:34:17+01:00",
+  "generated_at": "2026-12-24T21:57:13+01:00",
   "module_count": 144,
   "modules": {
     "src/__init__.py": {
@@ -5043,5 +5043,5 @@
       ]
     }
   },
-  "source_sha": "204f1fd6091c30f50b45fe766ddc896019d4e70e"
+  "source_sha": "cca1cb6e47169646694a7c53411ebe7bda197afc"
 }
