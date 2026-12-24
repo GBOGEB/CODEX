@@ -34,6 +34,10 @@ jobs:
         run: |
           python semantic_substrate/validators/validate_semantic_substrate.py
 
+      - name: Check that every glossary term has one owner
+        run: |
+          python scripts/term_index.py check
+
       - name: Run orchestration loop
         run: |
           python semantic_substrate/runtime/orchestration_loop.py
