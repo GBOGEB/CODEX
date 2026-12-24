@@ -616,6 +616,17 @@ def rollup(
     for d, keys in sorted(name_index.items()):
         for k in sorted(keys):
             if history_names.get(k) and d not in history_names[k]:
+                # elevation.maturity_enum: a DEVELOPING global name is a working
+                # title and may be renamed once while the wave is on HOLD. Both
+                # names are then reserved, so a second rename is refused below.
+                rec = claims[k]
+                if (
+                    k in elevated
+                    and rec.get("maturity") == "DEVELOPING"
+                    and rec.get("status") == "HOLD"
+                    and len(history_names[k]) == 1
+                ):
+                    continue
                 renamed.add((d, k))
                 violations.append(
                     violation(

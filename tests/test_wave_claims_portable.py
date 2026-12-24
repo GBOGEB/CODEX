@@ -748,6 +748,33 @@ class ReviewFindingsKit136(unittest.TestCase):
         names = [r for r in census["reserved"] if r["kind"] == "name" and r["key"] == "QPS:W300"]
         self.assertEqual(len(names), 1, "the second name must not be reserved alongside the first")
 
+    def rename_global(self, reserved, slug, **extra):
+        doc_ = gdoc(gwave(slug=slug, **{"maturity": "DEVELOPING", **extra}))
+        observed = {"QPS:W060": {"ORG/origin"}}
+        _, found, census = wc.rollup(
+            {}, observed, set(), RULES, reserved=reserved, global_doc=doc_
+        )
+        return codes(found), census["reserved"]
+
+    def test_a_developing_title_may_be_renamed_once_while_on_hold(self):
+        """Kit 1.3.8: elevation.maturity_enum allows one rename before HOLD ends."""
+        got, first = self.rename_global(None, "WORKING")
+        self.assertNotIn("D2_NAME_REUSE", got)
+        got, second = self.rename_global(first, "SETTLED_NAME")
+        self.assertNotIn("D2_NAME_REUSE", got)
+        names = [r for r in second if r["kind"] == "name"]
+        self.assertEqual({r["key"] for r in names}, {"QPS:W060"})
+        self.assertEqual(len(names), 2, "both names stay reserved to the key")
+        got, _ = self.rename_global(second, "THIRD_NAME")
+        self.assertIn("D2_NAME_REUSE", got)
+
+    def test_a_settled_or_converged_title_cannot_be_renamed(self):
+        for extra in ({"status": "ACTIVE"}, {"maturity": "CONVERGED"}):
+            with self.subTest(extra=extra):
+                _, first = self.rename_global(None, "WORKING")
+                got, _ = self.rename_global(first, "OTHER_NAME", **extra)
+                self.assertIn("D2_NAME_REUSE", got)
+
 
 class Cli(unittest.TestCase):
     def test_validate_and_propose_commands(self):
