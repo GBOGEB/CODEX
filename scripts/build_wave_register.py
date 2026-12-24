@@ -81,6 +81,9 @@ def classify(path: str, rules: list[dict] | None = None, *,
     for rule in rules:
         if rule.get("path_context", "").lower() not in low:
             continue
+        prefixes = rule.get("path_prefixes")
+        if prefixes and not low.startswith(tuple(p.lower() for p in prefixes)):
+            continue
         if content and not low.endswith(tuple(s.lower() for s in rule.get("content_sources", []))):
             continue
         for m in rule["regex"].finditer(path):

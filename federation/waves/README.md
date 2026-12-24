@@ -38,7 +38,7 @@ CODEX is public.
 Some files carry a wave-shaped id that belongs to a numbering series of their own repo, not to the federation:
 
 - **COV** is the test-coverage waves in `tests/coverage_waves/` and `tests/coverage/`. Each lane keeps its own `WAVE_LEDGER.jsonl`.
-- **LEG** is the pre-QPS `wave<n>_*` modules from the May 2026 imports into CODEX and ABACUS.
+- **LEG** is the pre-QPS `wave<n>_*` modules (W4 to W36) from the May 2026 imports into CODEX and ABACUS. It matches only the legacy homes listed under `path_prefixes`; the same file form anywhere else stays QPS.
 
 The QPS rule also accepts these forms, so before COV and LEG existed they were indexed as QPS ids and showed up as cross-repo collisions. The namespaces carry `scope: repo_local`: they are indexed, but `build_wave_register.federated_observed` keeps them out of the claims roll-up, so they never produce claims, elevation candidates or participation warnings. A QPS id elsewhere in the same file name (`test_abn_w5_qps_w189_...`) stays QPS.
 

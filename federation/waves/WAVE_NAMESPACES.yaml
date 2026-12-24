@@ -81,11 +81,17 @@ namespaces:
     # months before the QPS sequence started (QPS W010, 2026-09-01). The QPS
     # rule accepts a `wave` prefix, so without this rule these files were
     # indexed as QPS W004..W034 and showed as cross-repo collisions.
+    # Closed set: only the legacy homes, and only up to the last legacy id
+    # (W36). A new wave<n>_ file anywhere else, or above W36, stays QPS.
+    path_prefixes:
+      - src/
+      - engineering_tools/hbhs_ep/
+      - analytics/runtime_convergence/
     id_regex: '(?:(?<=/)|^)wave(\d{1,3})(?=_)|(?<=_)wave(\d{1,3})(?=\.json$)'
     normalization: numeric
     id_format: 'W{number}'
     min_id: 0
-    max_id: 999
+    max_id: 36
     scope: repo_local
     home: CODEX src/, engineering_tools/hbhs_ep/; ABACUS analytics/runtime_convergence/
   - key: QPS

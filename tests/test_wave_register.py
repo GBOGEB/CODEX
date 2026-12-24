@@ -379,6 +379,10 @@ def test_a_record_with_several_dangling_parents_counts_once(wave_repo):
         ("src/reconstruction/svg_engine/wave10_svg_abstraction_engine.py", [("LEG", "W10", "exact")]),
         ("engineering_tools/hbhs_ep/source/json/thermo_exergy_wave4.json", [("LEG", "W4", "exact")]),
         ("docs/ci/W25_REPEAT_AWARE_TEST_COVERAGE.md", [("QPS", "W025", "exact")]),
+        # The same form outside the legacy homes, or above W36, is a QPS wave.
+        ("qps/wave390_feature.py", [("QPS", "W390", "exact")]),
+        ("triage/thermo_wave30.json", [("QPS", "W030", "exact")]),
+        ("src/wave390_feature.py", [("QPS", "W390", "exact")]),
     ],
 )
 def test_series_hygiene_namespaces(path, expected):
