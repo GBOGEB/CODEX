@@ -118,7 +118,7 @@ Local indexing        →    Export/import       →    Governance telemetry
 
 ### ABACUS Governance Equivalent
 - Tuple validation framework
-- DOW (Deployment Orchestration Workflow) governance
+- DOW (Data Orchestration Workflow) governance
 - KEB (Knowledge Execution Backbone) validation
 
 ## Export and Portability

@@ -5,21 +5,20 @@
 Look up a word here, or run `python scripts/term_index.py find <word>`.
 Each term has one owner file; follow the link for the full entry.
 
-## Not agreed yet
+## Settled by the owner
 
-The repositories use these differently. The advice is a proposal until the owner accepts it.
-
-| Term | Seen as | Proposed |
+| Term | Means | Do not write |
 |---|---|---|
-| DoV | Definition of Victory (this glossary, DOV)<br>Definition of Verification (hub and ABACUS documents) | Definition of Verification |
-| DOW | Data Orchestration Workflow, and Data-Orchestrated Workflow<br>Devour of Words<br>Design of Work, and Day of Work<br>Deployment, Digital or Dynamic Orchestration Workflow<br>Day of Week (calendar code) | Data Orchestration Workflow |
-| 3P* | three consecutive measured pulses (hub, 3PSTAR)<br>three method stages, explicitly not pulses (ABACUS, GCA-3) | stop writing 3P* in new text; write G3P for three pulses, and 3PR or 3PC for method stages |
-| REX | Return of Experience (CODEX taxonomy)<br>execution-return receipt (ABACUS, Char_BD) | Return of Experience; call the other one a receipt |
+| DoV | Definition of Verification | Definition of Victory |
+| DOW | Data Orchestration Workflow | Devour of Words<br>Design of Work<br>Day of Work<br>Deployment, Digital or Dynamic Orchestration Workflow |
+| 3P* | retired; write G3P for three pulses, 3PR or 3PC for method stages | three consecutive measured pulses (hub, 3PSTAR)<br>three method stages (ABACUS, GCA-3) |
+| REX | Return of Experience | execution-return receipt (now written in full) |
 
 ## Say which one you mean
 
 | Term | Rule |
 |---|---|
+| 3P* | Retired for new text. Write G3P for three pulses, and 3PR or 3PC for method stages. Older records keep it with their own meaning. |
 | 3PR_3PC | Reserved Mission Control method phase profiles; do not use these to mean a count of feedback iterations. |
 | CANARY | RED_CANARY is the governance test; upstream package "canary" releases are unrelated |
 | CI | qualify when ambiguity exists between Continuous Integration and Confidence Interval |
@@ -93,8 +92,8 @@ The repositories use these differently. The advice is a proposal until the owner
 | DOCKER | container runtime/build surface used for reproducibility and execution isolation | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
 | DOD | Definition of Done. completion condition for the current bounded task/session/deliverable, distinct from global project victory | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
 | DOMAIN_GLOSSARY | glossary extension owned by a bounded technical or operational domain | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
-| DOV | Definition of Victory. evidence-based condition proving the intended gate/outcome was achieved | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
-| DOW | ABACUS parent consumption/challenge/disposition path, used for classification, recursive processing, convergence, knowledge extraction, ranking and validation; exact expansion is domain-defined and context-qualified | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
+| DOV | Definition of Verification. evidence-based condition proving the intended gate/outcome was achieved | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
+| DOW | Data Orchestration Workflow. ABACUS parent consumption/challenge/disposition path, used for classification, recursive processing, convergence, knowledge extraction, ranking and validation | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
 | DRIFT | The geometric distance representing divergence between target human semantic models and deployed physical assets. | [GLOSSARY.yml](../../KEB/governance/GLOSSARY.yml) |
 | drift_learning | Learning process that tracks runtime evolution and operational drift across federation history. | [runtime_federation_glossary.yaml](../../docs/wave_packages/glossary/runtime_federation_glossary.yaml) |
 | DTM | document/decision traceability matrix in the DOCX/RTM bridge context; use domain definition when more specific | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
@@ -210,6 +209,7 @@ The repositories use these differently. The advice is a proposal until the owner
 | renderer_lint_engine | Executable governance engine validating manifest structure and renderer governance rules. | [GLOSSARY.yaml](../../PIPELINE/GLOSSARY.yaml) |
 | replay_engine | Runtime component responsible for reconstructing semantic state from repository artifacts. | [GLOSSARY.yaml](../../PIPELINE/GLOSSARY.yaml) |
 | replay_federation | Federation of historical telemetry, KPI, deployment and covariance runtime replay into a continuous operational timeline. | [runtime_federation_glossary.yaml](../../docs/wave_packages/glossary/runtime_federation_glossary.yaml) |
+| REX | Return of Experience. recorded lesson from completed work with its evidence; types and scoring are owned by federation/rex/GLOBAL_REX_TAXONOMY_v1.yaml. Not an execution-return receipt | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
 | RING | coarse mesh tier grouping nodes by authority and operational role, not by importance alone | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
 | ROLLING5 | always-five window over the TOP21 repos; rotation admits the next repo by rank and leaves a slot empty rather than back-filling<br>Also: rolling-5, rolling-five | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |
 | ROOT_RED | candidate root of a red run, i.e. the earliest failed step that explains the downstream failures, accounted per pulse next to FIRST_RED; colour class ranked below CODE_PURPLE and above EVERRED<br>Also: RootRED, root_red | [GLOBAL_GLOSSARY_v1.yaml](../../federation/mesh/GLOBAL_GLOSSARY_v1.yaml) |

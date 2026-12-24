@@ -29,7 +29,7 @@ canonical kernels rather than promoted:
 1. Prefer importing / vendoring `gg_MATH/kernels/` over maintaining a parallel
    implementation.
 2. Where a parallel copy is unavoidable, publish a **parity record** against the
-   canonical kernels (same pattern as the QPS slide-reviewer parity contract).
+   canonical kernels (same pattern as the slide-reviewer parity contract).
 3. Honour the fail-closed DEFER semantics; do not silently regularize an
    ill-posed MLE into a ranking.
 

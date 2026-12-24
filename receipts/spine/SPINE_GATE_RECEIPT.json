@@ -1,16 +1,16 @@
 {
   "gate": "SPINE_GATE",
   "adr": "ADR-0002",
-  "generated_utc": "2026-10-20T05:44:46Z",
+  "generated_utc": "2026-12-24T20:21:31Z",
   "manifest_sha256": "768db9a6e0f8a6e39f31dd57f231753a8a239b747302026a412afb4a2d8b9c89",
   "verdict": "PASS",
   "counts": {
-    "admitted": 69,
-    "clean": 69,
+    "admitted": 76,
+    "clean": 76,
     "blocked": 0
   },
   "missing_include_patterns": [],
-  "admitted_tree_sha256": "0296ad9ef6163c35db520921d8a4e62b5d68a52fc07d4d4e43c4d02d953194e7",
+  "admitted_tree_sha256": "4b12311112e0889bd0f1c4ccb71e7e7fed387565db2d990347bc337c8358bb5f",
   "files": [
     {
       "path": "federation_runtime/engines/build_manifest.py",
@@ -94,8 +94,8 @@
     },
     {
       "path": "orchestration_ts/MERGE_READINESS.md",
-      "sha256": "4e74de50ae998b4aa12d9e9caa97317813d93d2820717b9361110e857558d9c3",
-      "bytes": 4061,
+      "sha256": "06e2ac2d7b5043ba25246859940c2a9c92ca26218a767cfe6b0d61d0df9411fe",
+      "bytes": 4071,
       "status": "CLEAN"
     },
     {
@@ -124,8 +124,8 @@
     },
     {
       "path": "orchestration_ts/src/routes/federation.ts",
-      "sha256": "203673804b51841bb81d1ea079bb15168946f81d255ecaa14d096f58ae2431aa",
-      "bytes": 178,
+      "sha256": "ab263e8042af634d5e74eee0056ce214f259c93a44b86d7abba96a2925134e61",
+      "bytes": 1268,
       "status": "CLEAN"
     },
     {
@@ -150,6 +150,24 @@
       "path": "orchestration_ts/tsconfig.json",
       "sha256": "292333e4f561d623eed5b85c159477452b7f9ea2381a7db74735043c9e939829",
       "bytes": 313,
+      "status": "CLEAN"
+    },
+    {
+      "path": "pca_engine/CANONICAL_API.md",
+      "sha256": "6b320ac4fcf6a630ee523b8540570950700e5f1646b662cc2ab6780181e52080",
+      "bytes": 4061,
+      "status": "CLEAN"
+    },
+    {
+      "path": "pca_engine/CONSUMER_AUTHORITY_CONTRACT.md",
+      "sha256": "9026be63f31121f7da03466fb457fc43a98672454c4ec238e635bdfa1654e9af",
+      "bytes": 1789,
+      "status": "CLEAN"
+    },
+    {
+      "path": "pca_engine/MATH_SSOT_BINDING.md",
+      "sha256": "a36755d0a1b2c744927771342d13c2c91545530b9dbe7e01f457d37becd27adc",
+      "bytes": 1806,
       "status": "CLEAN"
     },
     {
@@ -229,6 +247,12 @@
       "path": "pca_engine/src/pca_engine/control_analytics.py",
       "sha256": "d31f35a9f72dc0afabe726c910e8b28f4d852e09e49169140bb1bdecf7a1ecc1",
       "bytes": 18120,
+      "status": "CLEAN"
+    },
+    {
+      "path": "pca_engine/src/pca_engine/decision_admission.py",
+      "sha256": "3e145bebf01a8e3df67c9b501c7caa89aca79f259166150d7b446c1f0a0462f0",
+      "bytes": 3738,
       "status": "CLEAN"
     },
     {
@@ -316,6 +340,18 @@
       "status": "CLEAN"
     },
     {
+      "path": "pca_engine/tests/test_decision_admission.py",
+      "sha256": "e1a3412261e92552881346d56432ced1f224104ca53026531400c108552c2d88",
+      "bytes": 2069,
+      "status": "CLEAN"
+    },
+    {
+      "path": "pca_engine/tests/test_decision_admission_n6.py",
+      "sha256": "546091d0f2642f59cea33166e0f17cc9938ebe9c0c0037da4e40b1ee4deb2b19",
+      "bytes": 4069,
+      "status": "CLEAN"
+    },
+    {
       "path": "pca_engine/tests/test_decision_analytics.py",
       "sha256": "00ad971ae1f49a3a0bc73ebb88333ad2e81adb7257fae3db59bb67a4978bcbc0",
       "bytes": 2381,
@@ -331,6 +367,12 @@
       "path": "pca_engine/tests/test_metrics.py",
       "sha256": "d9f2b6771ce81c88ab573709f28a2db6150bcb33b08d80ee65d12a34c7f1f10d",
       "bytes": 469,
+      "status": "CLEAN"
+    },
+    {
+      "path": "pca_engine/tests/test_parity_spoke_stats.py",
+      "sha256": "d5c0f4f847e1262a2c9030d78b101739447c1ac4e282d1f0825bc04d56bfabdd",
+      "bytes": 8015,
       "status": "CLEAN"
     },
     {

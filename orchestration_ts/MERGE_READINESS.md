@@ -14,7 +14,7 @@ A secret-free orchestration scaffold exposes `GET /jobs` and `POST /federation/e
 - **Out of scope:** live GitHub Contents API mutation from this blocked environment, production persistence, authentication, queue backends, deployment, and real `.env` files.
 - **Boundary rule:** if follow-up work requires credentials, remote writes, or production behavior beyond the bootstrap routes, stop and emit a blocker instead of expanding this PR.
 
-## 4. Definition of Victory
+## 4. Definition of Verification
 
 The PR is ready for human review only when every item below is true at the same time.
 
@@ -36,7 +36,7 @@ The PR is ready for human review only when every item below is true at the same 
 
 ## 5. Work-Until Stop Condition
 
-Work stops when the Definition of Victory is met or an explicit blocker is hit. This PR is currently stopped at environment blockers for npm registry access and GitHub remote verification.
+Work stops when the Definition of Verification is met or an explicit blocker is hit. This PR is currently stopped at environment blockers for npm registry access and GitHub remote verification.
 
 ## 6. Review Milestones and Hold Points
 
