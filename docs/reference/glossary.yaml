@@ -19,23 +19,23 @@ glossary:
   architecture:
     SSOT:
       type: noun
-      definition: Single Source of Truth. Canonical structured representation from which outputs are deterministically generated.
+      see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#SSOT
       aliases: [master_yaml, canonical_model]
     topology:
       type: noun
       definition: Structural interaction map of repositories, waves, runtime systems, telemetry, and governance layers.
     federation:
       type: noun
-      definition: Operationally synchronized specialized repositories exchanging telemetry, lineage, and runtime contracts.
+      see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#FEDERATION
     bridge:
       type: noun
-      definition: Cross-repository continuity layer enabling telemetry, contracts, deployment lineage, and survivability exchange.
+      see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#BRIDGE
     covariance:
       type: noun
       definition: Nonlinear operational influence between waves, systems, repositories, telemetry, or governance structures.
     lineage:
       type: noun
-      definition: Traceable historical and dependency path of artifacts, waves, decisions, telemetry, and outputs.
+      see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#LINEAGE
 
   governance:
     survivability:
@@ -88,7 +88,7 @@ glossary:
   MCP:
     MCP:
       type: noun
-      definition: Model Context Protocol. Structured interoperability layer for models, runtime systems, agents, and external tools.
+      see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#MCP
     MCP_server:
       type: noun
       definition: Runtime endpoint exposing governed capabilities, telemetry, or tools through MCP interfaces.

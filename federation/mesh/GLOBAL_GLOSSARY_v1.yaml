@@ -98,7 +98,7 @@ sections:
       expansion: Knowledge Exchange Bridge
       definition: typed semantic/provenance exchange path implemented primarily in CODEX
     DOW:
-      definition: ABACUS parent consumption/challenge/disposition path; exact expansion is domain-defined and context-qualified
+      definition: ABACUS parent consumption/challenge/disposition path, used for classification, recursive processing, convergence, knowledge extraction, ranking and validation; exact expansion is domain-defined and context-qualified
     FEDERATION:
       definition: governed exchange of typed information among autonomous repos while preserving local authority
     ORCHESTRATION:

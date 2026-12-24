@@ -47,7 +47,7 @@ terms:
     equation: "convergence = aligned_domains / total_domains"
 
   survivability:
-    definition: "Continuity under deployment, rollback, or drift."
+    see: docs/reference/glossary.yaml#survivability
     equation: "survivability = resilient_paths / total_paths"
 
   propagation_gain:
@@ -65,7 +65,7 @@ terms:
 
   PCA:
     abbr: "Principal Component Analysis"
-    definition: "Dimensionality reduction technique for identifying dominant variance patterns in multi-domain KPI data."
+    see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#PCA
 
   covariance:
     definition: "Statistical measure of how two variables change together, used for trust-weighted arbitration between backend sources."

@@ -5,7 +5,7 @@ system:
 
 glossary:
   semantic_authority:
-    definition: Governed declaration of which repository or control plane may define, validate, route, or disposition a semantic object; semantic authority never transfers QPS engineering acceptance authority.
+    see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#SEMANTIC_AUTHORITY
   semantic_conversion:
     definition: Governed transformation between meaning-bearing document or data representations while preserving declared provenance, authority, and fidelity class.
   semantic_depth:
@@ -23,9 +23,9 @@ glossary:
   semantic_atom:
     definition: Singular governed meaning-bearing unit used to compose typed semantic relations and contracts.
   semantic_atoms:
-    definition: Collection of the smallest governed meaning-bearing units used to construct typed relations, findings, and federation payloads.
+    see: PIPELINE/GLOSSARY.yaml#semantic_atom
   semantic_contracts:
-    definition: Collection of machine-readable agreements governing meaning, provenance, authority, and validation across exchanges.
+    see: PIPELINE/GLOSSARY.yaml#semantic_contract
   semantic_delta_zero_and_receipts_stable:
     definition: Zero-delta reproducibility condition requiring unchanged normalized semantics and stable bound receipts across an equivalent rerun.
   semantic_normalize:
@@ -162,17 +162,17 @@ glossary:
     definition: Governed plan describing the intended sequence, scope, and victory conditions of a semantic repair or validation wave.
   dow:
     canonical_term: DOW
-    definition: Parent-owned Document/Domain/Decision-oriented workflow integration path in ABACUS used for classification, recursive processing, convergence, knowledge extraction, self-ranking, and validation.
+    see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#DOW
     authority_note: DOW findings are advisory/derived until accepted by the consuming child domain under its own authority model.
   keb:
     canonical_term: KEB
     expansion: Knowledge Exchange Bridge
-    definition: Typed bidirectional federation bridge for governed knowledge exchange, semantic alignment, lineage, findings, hashes, telemetry, and child-owned disposition.
+    see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#KEB
     prohibited_meaning: Scheduling or calendar semantics.
   knowledge_exchange_bridge:
     canonical_term: Knowledge Exchange Bridge
     abbreviation: KEB
-    definition: Full-form governed synonym for KEB; used for parent-child exchange of typed findings and version-bound lineage without granting upstream self-approval of child engineering decisions.
+    see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#KEB
   tuple:
     definition: Atomic semantic continuity unit containing intent, lineage, and runtime meaning.
   replay_engine:
@@ -194,7 +194,7 @@ glossary:
   semantic_colors_transform_by_theme:
     definition: Renderer invariant requiring semantic colors to adapt meaningfully to dark/light themes instead of naive inversion.
   ssot:
-    definition: Single source of truth YAML model used to deterministically generate outputs.
+    see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#SSOT
   master_slide_registry:
     definition: Canonical registry mapping stable slide identifiers to source lineage and render outputs.
   master_figure_registry:

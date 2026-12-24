@@ -26,4 +26,4 @@ federation:
     - term: wave_tracking
       definition: Statistical tracking using PCA, DMAIC, and ANOVA covariance checks.
     - term: mcp_protocols
-      definition: Agent message and tool protocol layer used for orchestration visibility.
+      see: federation/mesh/GLOBAL_GLOSSARY_v1.yaml#MCP
