@@ -5,8 +5,8 @@ role: POINT_RELEASE_READINESS_PROBE
 candidate_version: 1.4.1          # VERSION.json / pyproject.toml stay at 1.4.0 until release execution
 base_main_sha: 5c0ff34820b4471b95d5be1c60cc1369f623224a
 evaluated_on: 2026-10-25
-status: NOT_READY_BLOCKERS_OPEN
-updated_on: 2026-11-01
+status: BLOCKERS_CLEARED_AWAITING_OWNER_SCOPE_AND_RELEASE_EXECUTION
+updated_on: 2026-12-25
 method: >-
   Same structure as release/W126_POINT_RELEASE_CANDIDATE.yaml: release gates K1-K4
   evaluated on this PR's exact head (the K1-K3 workflows run on pull_request only),
@@ -69,6 +69,25 @@ pr_head_evaluation:
        CI: 40184461859 success, MissionControl Mycelium CI: not triggered by this path set (main red, B2)}
   result: K1 K2 K3 PASS; K4 PASS except Mycelium on main (B2); K5 blocked (B1); K6 PASS on main
 
+pr_head_evaluation_2026_12_24:
+  pr: 1349
+  head_sha: c6a18742b9f193e981a61fc0159a439fc66be3fd
+  merged_as: cca1cb6e47169646694a7c53411ebe7bda197afc
+  note: >-
+    Latest complete evaluation, on a documentation PR. It shows that the gates pass on
+    current code; it is not the evaluation of the release PR, which must repeat K1-K4.
+  K1: {CODEX Release Smoke Aggregate: 51660722987 success, CODEX Release Burndown Aggregate: 51660723070 success}
+  K2: {CODEX RC Manifest Generate: 51660723188 success, CODEX Determinism Execution: 51660722932 success}
+  K3: {W69 QPS Zero-Delta Execution: 51660722906 success, Validate Federation: 51660722878 success,
+       Runtime Federation CI: 51660723133 success}
+  K4: {CODEX Semantic Runtime CI: 51660723145 success, W003 Governance Gate: 51660723130 success,
+       CI: 51660723100 success, MissionControl Mycelium CI: 51660723187 success}
+  K5_main_cca1cb6: {Site HTML QA: 51665711308 success,
+                    Deploy GitHub Pages: "51585725326 success, for 204f1fd; cca1cb6 not deployed yet"}
+  K6_main_cca1cb6: {OSV-Scanner: 51665711738 success, CodeQL Advanced: 51665711266 success,
+                    Bandit: 51665711224 success, Security Scan: 51665711328 success}
+  result: K1 K2 K3 K4 K6 PASS; K5 PASS except the Pages deploy of the release commit
+
 jade5_federation_readiness:
   method: >-
     JADE FOCUS5 H01-H12 point-release matrix (authority GBOGEB/pipeline-automation-hub
@@ -88,6 +107,12 @@ jade5_federation_readiness:
     - {repo: GBOGEB/gg_MATH, head: 1e2caa69fedb, pass: 5, fail: 0, unknown: 7, gates: "H01=P H02=P H03=? H04=P H05=P H06=P H07=? H08=? H09=? H10=? H11=? H12=?"}
     - {repo: GBOGEB/DOCX_RTM_Automation, head: 7c1da80f2acc, pass: 5, fail: 0, unknown: 7, gates: "H01=P H02=P H03=? H04=P H05=P H06=P H07=? H08=? H09=? H10=? H11=? H12=?"}
     - {repo: GBOGEB/yaml-grammar, head: d6988d00f0b2, pass: 5, fail: 1, unknown: 6, gates: "H01=P H02=P H03=? H04=P H05=P H06=P H07=? H08=F H09=? H10=? H11=? H12=?"}
+  observation_2026_12_25:
+    note: >-
+      Read-only run of tools/focus5_pulse.py, not committed to the hub as a pulse.
+      Totals and per-repo counts only; the P0003 rows above are kept as recorded.
+    totals: {pass: 26, fail: 0, unknown: 34, of: 60}
+    pass_per_repo: {pipeline-automation-hub: 5, cryoplant-project: 5, gg_MATH: 6, DOCX_RTM_Automation: 5, yaml-grammar: 5}
   federation_blockers:
     - "H08 FAIL: yaml-grammar master unprotected (owner: ruleset requiring PRs and its 4 checks, then a rejected RED canary)"
     - "H08 UNKNOWN: DOCX_RTM_Automation main protected without a pull request rule (owner: add the rule, then a RED canary); hub, cryoplant and gg_MATH have the rule, canary not evidenced"
@@ -161,6 +186,10 @@ blockers:
       Mycelium dispatch were skipped, so it is evidence of no drift, not branch publication.
       Owner: enable Settings -> Actions -> General -> "Allow GitHub Actions to create and
       approve pull requests" for Metrics PR creation.
+    resolved: >-
+      2026-12-24: github-actions[bot] opened metrics PR #1344 (merged as de1c191) and #1347.
+      CODEX Metrics run 51665711251 and Inventory Reconcile run 51665711285 succeeded on
+      cca1cb6.
 
 known_debt_not_blocking:
   - "Site HTML QA: ERROR baseline burned down to empty (#1219-#1222, #1237); WARNs on lang, viewport
@@ -170,6 +199,7 @@ known_debt_not_blocking:
   - Corporate PPTX of the GISTAU deck needs the SCK CEN slide master (local qps_post.py)
 
 release_execution_when_ready:
+  - owner confirms or extends the scope above; it was written on 2026-10-25 and main has moved on
   - bump VERSION.json and pyproject.toml to 1.4.1 in one PR (scripts/check_release_identity.py)
   - tag v1.4.1 on the merged commit and publish GitHub release notes from scope above
   - confirm Deploy GitHub Pages publishes that commit and Site HTML QA is green on it
