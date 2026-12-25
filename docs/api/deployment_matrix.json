@@ -389,7 +389,7 @@
     {
       "name": "metrics_chart",
       "path": "docs/rendered_outputs/metrics_chart.html",
-      "size_bytes": 3206
+      "size_bytes": 3204
     },
     {
       "name": "sample_spec_export",
@@ -409,7 +409,7 @@
     {
       "name": "index",
       "path": "docs/spine/index.html",
-      "size_bytes": 18675
+      "size_bytes": 19773
     },
     {
       "name": "traceability",
@@ -447,6 +447,6 @@
       "size_bytes": 674
     }
   ],
-  "generated_at": "2026-12-24T11:34:17+01:00",
-  "source_sha": "204f1fd6091c30f50b45fe766ddc896019d4e70e"
+  "generated_at": "2026-12-24T21:57:13+01:00",
+  "source_sha": "cca1cb6e47169646694a7c53411ebe7bda197afc"
 }
