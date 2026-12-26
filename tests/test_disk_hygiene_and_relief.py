@@ -204,7 +204,7 @@ def test_apply_rejects_changed_keeper_and_same_file(tmp_path):
 
 
 def test_apply_fails_closed_when_relative_root_git_unavailable(tmp_path, monkeypatch):
-    root, keeper, candidate = _candidate_pair(tmp_path)
+    root, _keeper, candidate = _candidate_pair(tmp_path)
     (group,) = dh.find_duplicates([root], 1, 0)
     (root / ".git").mkdir()
     sub = root / "nested"
