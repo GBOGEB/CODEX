@@ -20,9 +20,10 @@ Duplicates are files with the same SHA-256. Each group keeps one copy, chosen in
 ## Safety
 
 - **Recycle Bin only:** copies go to the Recycle Bin, never straight to deletion. Every move is written to `recycled_<stamp>.csv`, so it can be restored. Emptying the Recycle Bin stays a manual step.
-- **Re-checked before each move:** a copy is re-hashed right before it is moved. It is skipped if it changed, or if the kept copy is gone.
+- **Re-checked before each move:** both copies are re-hashed and the candidate gets a fresh Git index lookup. Skip if either copy changed, is inaccessible, is a symlink, is the same file, or if the candidate is tracked (including through a resolved path). Run `--apply` only while the trees are quiescent; this is not an atomic lock against concurrent Git/file writers.
 - **Never touched:**
   - `.git`, `node_modules`, virtualenvs and caches
+  - Git-tracked files and files inside a worktree whose index cannot be read
   - OneDrive cloud-only files, because hashing them would download them
   - files changed in the last 7 days
   - files under `--min-mb`
