@@ -1,4 +1,6 @@
 name: QPS Metric Census Receiver
+# ADR-CODEX-3: the dispatch reply has no run ID, so the hub finds the run by this title.
+run-name: QPS metric census ${{ inputs.wave }} ${{ inputs.request_id }}
 
 on:
   workflow_dispatch:
