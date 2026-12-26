@@ -158,3 +158,57 @@ def test_dry_run_lists_no_tracked_files(tmp_path):
     (report,) = out.glob("report_*.json")
     data = json.loads(report.read_text(encoding="utf-8"))
     assert data["duplicate_files"] == 0 and data["top_duplicates"] == []
+
+
+def _candidate_pair(tmp_path):
+    root = tmp_path / "clone"
+    root.mkdir()
+    keeper, candidate = root / "data.bin", root / "data (1).bin"
+    for p in (keeper, candidate):
+        p.write_bytes(b"identical payload")
+    _backdate(root)
+    return root, keeper, candidate
+
+
+@pytest.mark.skipif(shutil.which("git") is None, reason="git not installed")
+def test_apply_rechecks_index_after_discovery(tmp_path, monkeypatch):
+    root, keeper, candidate = _candidate_pair(tmp_path)
+    subprocess.run(["git", "-C", str(root), "init", "-q"], check=True)
+    original = dh.find_duplicates
+
+    def discovery(*args, **kwargs):
+        groups = original(*args, **kwargs)
+        assert any(str(candidate) in g["remove"] for g in groups)
+        # Simulate another session staging the formerly untracked duplicate.
+        subprocess.run(["git", "-C", str(root), "add", candidate.name], check=True)
+        return groups
+
+    recycled = []
+    monkeypatch.setattr(dh, "find_duplicates", discovery)
+    monkeypatch.setattr(dh, "recycle", lambda p: recycled.append(p) or True)
+    assert dh.main(["--roots", str(root), "--min-mb", "0", "--min-age-days", "0",
+                    "--apply", "--out", str(tmp_path / "out")]) == 0
+    assert recycled == []
+    assert candidate.read_bytes() == keeper.read_bytes()
+
+
+def test_apply_rejects_changed_keeper_and_same_file(tmp_path):
+    root, keeper, candidate = _candidate_pair(tmp_path)
+    (group,) = dh.find_duplicates([root], 1, 0)
+    assert dh.safe_to_recycle(group, str(candidate))
+    assert not dh.safe_to_recycle(group, str(keeper))
+    keeper.write_bytes(b"changed")
+    assert not dh.safe_to_recycle(group, str(candidate))
+    keeper.unlink()
+    assert not dh.safe_to_recycle(group, str(candidate))
+
+
+def test_apply_fails_closed_when_relative_root_git_unavailable(tmp_path, monkeypatch):
+    root, keeper, candidate = _candidate_pair(tmp_path)
+    (group,) = dh.find_duplicates([root], 1, 0)
+    (root / ".git").mkdir()
+    sub = root / "nested"
+    sub.mkdir()
+    monkeypatch.chdir(sub)
+    monkeypatch.setattr(dh.TrackedFiles, "_run", staticmethod(lambda *args: None))
+    assert not dh.safe_to_recycle(group, str(Path("..") / candidate.name))
