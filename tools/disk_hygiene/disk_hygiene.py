@@ -131,11 +131,12 @@ class TrackedFiles:
     def _run(cwd: Path, *args: str):
         try:
             return subprocess.run(["git", "-C", str(cwd), *args], capture_output=True, text=True,
-                                  encoding="utf-8", errors="replace", check=False)
-        except OSError:  # git not installed
+                                  encoding="utf-8", errors="strict", check=False)
+        except (OSError, UnicodeError):  # git missing or index output cannot be decoded safely
             return None
 
     def _toplevel(self, directory: Path) -> str | None:
+        directory = Path(os.path.abspath(directory))  # fallback must inspect every enclosing ancestor
         key = _norm(directory)
         if key not in self._top:
             res = self._run(directory, "rev-parse", "--show-toplevel")
@@ -191,6 +192,28 @@ def find_duplicates(roots: list[Path], min_bytes: int, min_age_s: float, is_trac
                     groups.append({"sha256": digest, "size": size, "keep": str(same[0][0]), "remove": remove})
     groups.sort(key=lambda g: -g["size"] * len(g["remove"]))
     return groups
+
+
+def safe_to_recycle(group: dict, path: str) -> bool:
+    """Revalidate a candidate at apply time; discovery's cached index is not authority.
+
+    This cannot lock Git or concurrent file writers. Run --apply only on quiescent
+    trees; uncertain paths and changed or inaccessible copies are skipped.
+    """
+    candidate, keeper = Path(path), Path(group["keep"])
+    try:
+        # Do not recycle aliases, symlinks or a duplicate that is now the same file.
+        if candidate.is_symlink() or keeper.is_symlink() or candidate.samefile(keeper):
+            return False
+        actual = candidate.resolve(strict=True)
+        if sha256(candidate) != group["sha256"] or sha256(keeper) != group["sha256"]:
+            return False
+        # A fresh index read for each move, after hashing. Protect both lexical and
+        # resolved locations (e.g. paths reached through a Windows junction).
+        tracked = TrackedFiles()
+        return not tracked(candidate) and (actual == candidate.absolute() or not tracked(actual))
+    except (OSError, RuntimeError, ValueError):
+        return False
 
 
 def recycle(path: str) -> bool:
@@ -278,10 +301,8 @@ def main(argv=None) -> int:
             w = csv.writer(fh)
             w.writerow(["recycled_path", "kept_identical_copy", "sha256", "bytes", "ok"])
             for g in groups:
-                if not Path(g["keep"]).exists():
-                    continue  # never remove the last copy
                 for p in g["remove"]:
-                    if sha256(Path(p)) != g["sha256"]:  # changed since the scan
+                    if not safe_to_recycle(g, p):
                         continue
                     ok = recycle(p)
                     w.writerow([p, g["keep"], g["sha256"], g["size"], ok])
