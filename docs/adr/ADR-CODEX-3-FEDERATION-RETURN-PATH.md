@@ -2,9 +2,20 @@
 
 ## Status
 
-**Proposed — owner to accept.** Nothing in this ADR changes a workflow, a
-secret or a repository setting. It records the comparison and recommends a
-default. Refs GBOGEB/CODEX#1199 (part b).
+**Accepted by the owner on 2026-12-26** (proposed 2026-10-26). Refs
+GBOGEB/CODEX#1199 (part b).
+
+State of the four steps under "Decision":
+
+1. In force: outbound `workflow_dispatch`, inbound consumer pull, and no
+   producer-to-hub write credential.
+2. Done for the CODEX receiver, whose `run-name` now carries `request_id`.
+   Other producers follow when their receiver is next touched.
+3. Operator-run today. A scheduled hub pull is optional.
+4. Open: `receive_superpipeline_dispatch.yml` moves off `repository_dispatch`
+   when it is next touched.
+
+The GitHub App (option 4 in the table) stays a separate, later owner action.
 
 ## Context
 
@@ -66,7 +77,7 @@ scheduled, never an event.
 | **Failure modes** | Artifact expired (21 days); run not yet terminal; ambiguous run correlation; download auth failure. Each maps to an existing `HOLD_*` | Comment API rate limits; 65 536-character body limit; comments edited or deleted after the fact; bot-user spoofing | Push races and non-fast-forward; branch-protection rejections; history bloat; receipts drift from the run that made them | App not installed or permission not granted; key rotation; token expiry mid-job |
 | **Audit trail** | Strong. The run, job, attempt, `head_sha` and artifact digest are platform-issued and re-read independently. Weak spot: the artifact disappears after retention, so the hub must persist the ZIP SHA-256 (postflight already emits it) | Weak. Mutable, deletable, and authored by a token rather than by the run | Strong for the file (git history), weak for proving which run wrote it | Good for outbound: actions are attributed to the App. Says nothing about result integrity by itself |
 
-## Decision (recommended)
+## Decision
 
 **Adopt option 1, consumer pull, as the return path, and keep the existing
 postflight verifier as its admission check.** Options 2 and 3 are rejected:
@@ -77,7 +88,7 @@ the *outbound* leg. It would replace the long-lived fine-grained PAT with
 App installation tokens. It does not change the return path. Creating and
 installing an App is an owner action.
 
-Concretely, if accepted:
+Concretely:
 
 1. Keep `workflow_dispatch` outbound and artifact consumer pull inbound. Do
    not add a producer-to-hub write credential.
