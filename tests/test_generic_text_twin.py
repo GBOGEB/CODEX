@@ -1,6 +1,5 @@
 """The public requirement texts are generic twins, and a twin keeps everything the engines use."""
 import json
-from pathlib import Path
 
 import pytest
 

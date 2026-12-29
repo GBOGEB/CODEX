@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Generic twins of the requirement texts: same lines and markup, none of the wording.
 
 The real texts are controlled and live in the private project repository. The files at
@@ -24,16 +23,19 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 AST, OUTLINE = "Input/Addendum_master.json", "book_md/master_outline.json"
 MARKER = "GENERIC TWIN: synthetic text, not a source document"
-WORDS = (
-    "amber angle apple arrow autumn basket beacon birch blanket border bottle branch bridge bright bronze brush "
-    "button candle canvas carpet castle cedar circle cloud clover copper corner cotton cradle crystal curtain "
-    "dahlia desert diamond eagle early ember evening fabric falcon feather fiddle flame flower forest fountain "
-    "garden gentle ginger golden granite grass guitar harbor harvest hazel hollow honey ivory jasmine kettle "
-    "ladder lantern laurel lemon lily linen lotus maple marble meadow mellow melody mirror morning mosaic nectar "
-    "olive orange orchard otter pebble pepper pigeon pillow planet pocket poppy purple quarry quiet rabbit raven "
-    "ribbon river rocket saddle saffron scarlet shadow silver simple spring stone summer sunny teapot thistle "
-    "timber tulip velvet village violet walnut willow winter wooden yellow"
-).split()
+WORDS = [
+    "amber", "angle", "apple", "arrow", "autumn", "basket", "beacon", "birch", "blanket", "border", "bottle",
+    "branch", "bridge", "bright", "bronze", "brush", "button", "candle", "canvas", "carpet", "castle", "cedar",
+    "circle", "cloud", "clover", "copper", "corner", "cotton", "cradle", "crystal", "curtain", "dahlia", "desert",
+    "diamond", "eagle", "early", "ember", "evening", "fabric", "falcon", "feather", "fiddle", "flame", "flower",
+    "forest", "fountain", "garden", "gentle", "ginger", "golden", "granite", "grass", "guitar", "harbor", "harvest",
+    "hazel", "hollow", "honey", "ivory", "jasmine", "kettle", "ladder", "lantern", "laurel", "lemon", "lily",
+    "linen", "lotus", "maple", "marble", "meadow", "mellow", "melody", "mirror", "morning", "mosaic", "nectar",
+    "olive", "orange", "orchard", "otter", "pebble", "pepper", "pigeon", "pillow", "planet", "pocket", "poppy",
+    "purple", "quarry", "quiet", "rabbit", "raven", "ribbon", "river", "rocket", "saddle", "saffron", "scarlet",
+    "shadow", "silver", "simple", "spring", "stone", "summer", "sunny", "teapot", "thistle", "timber", "tulip",
+    "velvet", "village", "violet", "walnut", "willow", "winter", "wooden", "yellow",
+]
 TRIGGERS = {"shall", "must", "required"}
 MARKUP = {"anchor", "mark", "underline", "unnumbered", "media", "generic", "png", "https", "example", "org", "x", "html"}
 
@@ -42,7 +44,8 @@ PREFIX = re.compile(r"^(\s*(?:>\s*)*(?:(?:[-*+]|\d{1,4}[.)]|\(?(?:[a-zA-Z]|[ivxI
 RULE = re.compile(r"^[-=+:|\s]*$")
 ATOM = re.compile(
     r"<!--.*?-->|\{[^{}]*#[^{}]*\}|\{\.[^{}]*\}|\{(?:width|height)=[^{}]*\}|\]\([^()\s]*(?:\([^()]*\)[^()\s]*)*\)"
-    r"|<https?://[^>]*>|https?://[^\s)>\]]+"
+    r"|<https?://[^>]*>|https?://[^\s)>\]]+",
+    re.DOTALL,
 )
 
 
