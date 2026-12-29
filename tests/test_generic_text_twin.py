@@ -97,6 +97,14 @@ def test_lines_tables_and_links_keep_their_shape():
     assert "](#id-2)" in twin[3] and "required" in "\n".join(twin) and "$x$" in "\n".join(twin)
 
 
+def test_the_marker_never_replaces_a_requirement(tmp_path):
+    path = tmp_path / "twin.md"
+    for source, line in (("1. The system shall work.\n", 1), ("| a | b |\n\n2.  It must run.\n", 3)):
+        path.write_text(gt.Twinner().markdown(source), encoding="utf-8")
+        assert gt.MARKER in path.read_text(encoding="utf-8")
+        assert [r["source_line"] for r in extract_requirements(path)] == [line]
+
+
 def test_a_missing_original_or_twin_is_reported(repo):
     originals, root = repo
     (originals / "Book_Master.md").unlink()

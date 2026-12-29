@@ -1,6 +1,6 @@
 phase: Phase 0
 cd_item: CD_Item2
-generated_at: '2026-12-29T19:49:38.666046+00:00'
+generated_at: '2026-12-29T20:08:36.992382+00:00'
 principle: Federation, not duplication
 constraints:
 - Do not overwrite locked baseline requirements
@@ -9,8 +9,8 @@ constraints:
 - Emit change deltas separately
 sources:
 - path: Book_Master.md
-  sha256: cd17cfba337d0a79c26dfeba6651e4430b653f5274aa779faa4caf88e822b098
-  size_bytes: 337077
+  sha256: eae649b8e74c6e871fa49ab1db801ba66b6e4dbc1e3c802ba93e1914ab979c9e
+  size_bytes: 337102
   requirement_count: 394
   source_class: generic_twin
 - path: VCR_Requirements.md

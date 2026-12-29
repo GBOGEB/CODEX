@@ -1,4 +1,4 @@
-## GENERIC TWIN: synthetic text, not a source document
+## orange (GENERIC TWIN: synthetic text, not a source document)
 
   --------------------------------------------------------------------------
   x x          kettle diamond fountain (amber dahlia sunny)

@@ -1,4 +1,4 @@
-6.  GENERIC TWIN: synthetic text, not a source document []{#id-96 .anchor}
+6.  []{#id-96 .anchor}fountain (GENERIC TWIN: synthetic text, not a source document)
 
 angle ivory shall saffron castle arrow (X.X). scarlet beacon
 castle ribbon fabric-pebble harbor orange gentle wooden otter gentle apple

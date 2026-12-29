@@ -1,4 +1,4 @@
-# GENERIC TWIN: synthetic text, not a source document []{#id-1}
+# pigeon pepper golden {#id-1} (GENERIC TWIN: synthetic text, not a source document)
 
 [timber.X ginger [X](#id-2)](#id-2)
 

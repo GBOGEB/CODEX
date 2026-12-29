@@ -1,4 +1,4 @@
-## GENERIC TWIN: synthetic text, not a source document
+## stone button evening (GENERIC TWIN: synthetic text, not a source document)
 
 +------------+---------------------------------------------------------+
 | simple     | x saddle harbor sunny lily harbor x                     |

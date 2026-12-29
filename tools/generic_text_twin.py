@@ -144,15 +144,14 @@ class Twinner:
         self.math = False
         lines = text.split("\n")
         twins = [self.line(line) for line in lines]
-        first = next((i for i, line in enumerate(lines) if WORD.search(line) and not RULE.match(line)), None)
-        if first is None:
-            return "\n".join(twins)
-        if first and not lines[0].strip():
+        if lines and not lines[0].strip():
             twins[0] = f"<!-- {MARKER} -->"
-        else:
-            prefix = PREFIX.match(lines[first]).group(1)
-            anchors = "".join(re.findall(r"\{[^{}]*#[^{}]*\}", twins[first]))
-            twins[first] = prefix + MARKER + (" []" + anchors if anchors else "")
+            return "\n".join(twins)
+        # Added to a line of prose, never in its place: the first line may be a requirement.
+        for i, line in enumerate(lines):
+            if WORD.search(line) and "|" not in line and not re.search(r"\S\s{2,}\S", PREFIX.match(line).group(2)):
+                twins[i] = f"{twins[i].rstrip()} ({MARKER})"
+                break
         return "\n".join(twins)
 
     def ast(self, node: Any) -> Any:

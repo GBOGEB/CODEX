@@ -1,4 +1,4 @@
-1.  GENERIC TWIN: synthetic text, not a source document []{#id-23 .anchor}
+1.  []{#id-23 .anchor}curtain granite (GENERIC TWIN: synthetic text, not a source document)
 
 <!-- -->
 
