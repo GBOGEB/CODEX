@@ -1,115 +1,115 @@
-     1.  []{#_Toc200492436 .anchor}Factory Testing
+     1.  GENERIC TWIN: synthetic text, not a source document []{#id-59 .anchor}
 
-         1.  []{#_Toc200492437 .anchor}Welding, pressure, and leak tests
+         1.  []{#id-60 .anchor}eagle, flame, eagle ginger evening
 
-402. As a minimum, the following tests shall be conducted during
-     construction of the components.
+402. simple lantern ivory, ladder amber mirror shall forest apple branch
+     lemon hollow lotus ginger.
 
--   Pressure tests shall be performed in accordance with the design and
-    construction code.
+-   amber cloud shall orange quarry spring winter winter lemon button winter
+    village pepper.
 
--   Leak test shall be performed at ambient temperature after the
-    pressure tests.
+-   mellow pocket shall branch diamond lily otter timber planet pocket
+    crystal evening.
 
--   Leak tests of specific cold components (e.g. transfer lines) shall
-    be conducted after spraying liquid nitrogen on welds.
+-   otter ember stone cradle lotus eagle (basket.birch. amber golden) shall
+    kettle maple walnut marble honey otter carpet falcon.
 
-    The Contractor, based on his own experience, shall carry out
-    additional tests as necessary to ensure specified performance and
-    quality.
+    dahlia rocket, willow winter saffron canvas feather, shall birch rocket
+    flame tulip brush timber linen garden jasmine quiet kettle
+    pillow.
 
-    1.  []{#_Toc192183302 .anchor}Tests of components
+    1.  []{#id-61 .anchor}crystal fiddle basket
 
-403. All possible functional tests at the manufacturer sites shall be
-     performed to detect any faults before delivery and confirm the
-     performances indicated in the technical specification. These tests
-     shall include at least those mentioned in following requirements.
+403. stone border thistle timber scarlet maple kettle silver shall mirror
+     morning angle mosaic velvet garden pepper melody ember guitar arrow
+     guitar bright hollow evening flower ribbon. circle ember
+     shall basket falcon branch diamond scarlet poppy autumn shadow.
 
--   All helium compressors or pumps shall be tested individually at the
-    manufacturer's premises. The measured values shall include at least
-    flow rate, pressures, temperatures, helium leak, noise level and
-    vibrations.
+-   crystal hollow desert ginger pepper shall pebble fountain flame bridge basket
+    fountain nectar. guitar linen mirror shall harvest mirror velvet
+    hollow simple, cedar, cradle, quiet ember, flame spring pebble
+    cloud.
 
--   Compressor motors shall be tested individually at the manufacturer's
-    premises. The measured values shall include at least power
-    consumption, temperatures, noise level, vibrations, efficiency, \...
+-   cradle saddle shall fiddle violet button crystal ivory lotus
+    cotton. otter thistle ember shall velvet kettle granite willow
+    velvet, violet, mosaic walnut, walnut, teapot, \...
 
--   Turbines, cold compressors, and cold circulators shall be tested at
-    the manufacturer's premise at design rotation speed at ambient
-    temperature. Measurements shall include vibrations, rotor stability
-    and noise.
+-   corner, velvet orange, morning morning rabbit shall cedar button grass
+    rocket carpet cedar basket fountain castle castle melody cedar
+    hollow. velvet shall beacon castle, eagle pillow
+    lemon grass.
 
--   All cryogenic helium valves shall be delivered with leak test
-    certificates of the body and the seat.
+-   sunny border ladder tulip shall copper early mirror clover lily
+    marble honey button walnut dahlia mosaic candle.
 
--   All safety components shall be delivered with the necessary
-    certificates.
+-   canvas willow marble shall spring silver cloud saddle lantern
+    raven.
 
-    1.  []{#_Toc200492447 .anchor}Electrical, wiring and control system
-        tests
+    1.  []{#id-62 .anchor}morning, orchard corner fabric fiddle
+        early
 
-404. After mechanical assembly and cabling of any sub-assembly, the
-     Contractor shall execute a complete electrical and wiring test. All
-     components and cabling shall conform to the international
-     electrical standards (IEC). The electrical and wiring tests shall
-     include at least:
+404. garden planet carpet lemon ribbon flame quarry clover-timber, branch
+     feather shall saffron quiet nectar hollow morning scarlet clover. early
+     rabbit poppy golden shall garden golden border canvas
+     amber purple (autumn). rocket ivory castle fiddle gentle shall
+     button violet ivory:
 
--   Visual inspection of cabling.
+-   saddle granite morning meadow.
 
--   Checking of conformity with the electrical wiring diagrams.
+-   silver olive pocket violet branch branch pebble angle.
 
--   Checking of correct labelling.
+-   ladder winter kettle button.
 
--   Checking of the grounding of all components and measuring of
-    insulation resistance for all electrical wiring and electrical
-    components.
+-   crystal walnut cradle timber birch quarry clover cloud ginger bronze
+    gentle timber purple kettle summer laurel bridge morning
+    laurel.
 
--   Performing functioning of valves with adjustment of the positioners.
+-   thistle meadow curtain cedar lily crystal autumn castle golden.
 
--   Checking of the instrumentation cabling.
+-   river carpet maple cloud desert.
 
--   Checking of the electrical cabinets (instrumentation, power supply
-    and control) with injection of inlet signals and detection of outlet
-    signals.
+-   silver cotton morning hollow gentle (desert, brush saffron
+    lotus fountain) hazel marble ember granite lantern thistle lily yellow otter
+    winter.
 
-405. For the WCS electrical tests, before the connection between the
-     motor and the compressor, the Contractor shall:
+405. sunny ember meadow mellow hazel, pocket orchard kettle pigeon mirror
+     guitar teapot kettle nectar, timber village shall:
 
--   Verify the direction of motor rotation.
+-   violet teapot border rabbit desert angle.
 
--   Check of phase rotation direction on the electrical cubicle busbar
-    before switching on 3 phases electrical motors.
+-   lily fountain kettle timber violet cradle marble olive marble timber
+    carpet corner planet X hollow scarlet spring.
 
-406. The QPLANT:CIS operation shall be tested in simulation mode before
-     shipment.
+406. autumn pocket:golden desert shall pepper cradle fiddle laurel curtain cloud
+     scarlet.
 
-     1.  []{#_Toc200492460 .anchor}Transport and Storage
+     1.  []{#id-63 .anchor}ivory blanket hazel
 
-407. The Contractor is responsible for the transport and storage of all
-     the QPLANT components from the manufacturing sites to the SCK CEN
-     final positioning. It includes the storage, transport, loading,
-     unloading and final positioning activities.
+407. saffron blanket harbor pocket apple simple olive cotton stone raven desert
+     bridge ember mirror rabbit diamond ladder spring morning shadow copper quiet
+     river scarlet. garden guitar summer pigeon, cradle, ember,
+     golden sunny mellow willow saddle.
 
-408. Prior to transportation, all process circuits of the QPLANT
-     components shall be filled with inert gas at a fixed pressure and
-     sealed during transport. Necessary caps, blind flanges and hand
-     valves shall be considered at that stage. Pressure gauges shall be
-     installed and checked at the departure from manufacturer premises
-     and at the arrival on SCK CEN site. It is recommended to provide
-     transportation boxes with appropriate accelerometers for the
-     refrigeration cold box.
+408. desert melody pebble, apple cotton teapot cedar guitar teapot
+     saddle shall curtain wooden quarry village violet fiddle bottle grass bridge carpet
+     evening bridge carpet. hollow grass, marble ginger mirror rocket
+     harbor shall poppy rocket crystal silver honey. gentle bridge shall desert
+     fabric quarry pocket early lotus wooden birch scarlet button
+     velvet purple yellow candle fabric candle morning birch. teapot maple copper saddle arrow
+     teapot golden cedar diamond cloud garden diamond
+     forest diamond laurel.
 
-409. Appropriate packaging shall protect every item during transport
-     from degrading environment, be suitable for the selected transport
-     and consider temporary storage in the open air.
+409. simple flower shall cloud lantern bottle clover eagle
+     guitar fabric marble, bottle cloud poppy arrow arrow pillow
+     rabbit forest otter flame crystal flame branch lily.
 
-410. Each package shall be clearly marked with a label stating the
-     Contractor's name, the destination, the name of the component and
-     its identification number, the weight, and a link to the
-     documentation.
+410. olive blanket shall amber gentle maple lemon forest arrow pocket harvest
+     granite simple, sunny nectar, cedar basket mirror grass walnut wooden
+     brush pepper poppy, spring flame, summer ginger birch castle orchard
+     poppy.
 
-411. Prior to transportation, the package units shall be visually
-     inspected at the manufacturer premises and a certificate about
-     proper packaging and availability of the necessary documentation
-     shall be issued. Representatives of the SCK CEN shall be invited by
-     the Contractor to witness the inspection.
+411. yellow cotton village, jasmine flame rocket shall ginger desert
+     apple summer eagle olive jasmine nectar linen beacon copper
+     garden carpet summer fabric bottle cotton clover saddle
+     shall clover autumn. olive scarlet tulip cotton lily shall violet linen hazel
+     saddle eagle village linen willow desert.

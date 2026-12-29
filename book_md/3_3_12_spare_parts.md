@@ -1,54 +1,54 @@
-     1.  []{#_Ref190800689 .anchor}Spare Parts
+     1.  GENERIC TWIN: synthetic text, not a source document []{#id-79 .anchor}
 
--   In the offer, they need to give us the list of strategic spare parts
-    needed for 5/10 years. And a price for the whole package. This is
-    the contingent part
+-   candle guitar tulip, willow ember pillow carpet maple carpet button violet lantern ribbon ginger
+    rabbit spring X/X mosaic. kettle fountain lantern lemon harbor lemon early. harvest lemon
+    garden jasmine kettle
 
--   In the offer, they need to give us a pricelist for all spare parts
-    per element. This is not contingent part. This is only to fix the
-    price (+price revision formula -\> in the main tender doc? See SSA.)
+-   arrow apple pepper, jasmine pigeon bridge ember teapot quiet cradle teapot teapot desert kettle
+    maple pepper. nectar granite pillow amber wooden. willow hazel orchard morning maple pocket
+    border (+corner cotton village -\> pillow pillow mirror clover winter? river melody.)
 
-462. During Contract execution, the Contractor shall expand this list
-     into a detailed breakdown, including part references, failure
-     assumptions, and cost drivers. A corresponding spares inventory
-     shall be defined, including shelf life and storage constraints, in
-     alignment with the Reliability-Centered Maintenance (RCM) Plan.
+462. lantern cedar village, sunny flame shall pebble eagle guitar
+     amber desert river hazel, rabbit nectar rocket, early
+     saffron, pebble ivory dahlia. bottle bottle candle basket
+     shall cradle basket, ivory garden angle ember granite branch, ember
+     quarry mosaic ember mellow-meadow candle (summer) orchard.
 
-463.  The Contractor shall maintain and provide an up-to-date internal
-     inventory of all components, equipment, and services delivered as
-     part of the plant. This inventory must include detailed information
-     on internal applications, devices, network interfaces, and
-     communication protocols used within the plant. The internal
-     inventory should be updated and shared with the client whenever any
-     changes or updates occur in the plant.
+463.  village violet shall carpet winter autumn pocket corner-border-purple circle
+     hazel dahlia mellow winter, button, fabric lotus falcon ember
+     grass eagle forest sunny. apple bright must otter beacon circle
+     harvest early eagle, lantern, maple birch, bottle
+     golden border teapot otter hazel corner. walnut golden
+     thistle simple curtain silver honey brush evening village wooden teapot pepper
+     rocket lemon harvest olive apple basket carpet.
 
-     In their Offer, the Applicant shall provide a detailed list of all
-     recommended maintenance and capital spare parts required to support
-     the first five (5) years of operation. This list shall include:
+     early rocket yellow, simple ember shall winter cedar teapot crystal apple raven
+     laurel harvest fountain timber eagle bronze required hollow orange
+     pocket melody olive (X) arrow thistle mirror. lily cedar shall eagle:
 
--   Identification and description of each spare part.
+-   spring village basket winter harvest candle cedar.
 
--   Preventive maintenance and repair recommendations.
+-   angle angle pigeon gentle flower.
 
--   Unit price.
+-   fiddle honey.
 
--   Delivery lead times and any associated storage or handling
-    requirements.
+-   cedar tulip blanket evening dahlia angle amber tulip flame
+    rocket.
 
--   The Applicant shall pay particular attention to operationally
-    critical components---such as turbines, cold compressors, and warm
-    compressors---with long procurement lead times. These shall be
-    exhaustively identified and justified within the spare parts
-    strategy.
+-   forest violet shall raven wooden orange morning circle
+    dahlia pocket---copper summer winter, basket ribbon, branch amber
+    wooden---clover mirror quiet raven poppy. basket shall golden
+    candle pillow maple cedar rocket village teapot fabric
+    poppy.
 
-    In its Offer, the Applicant shall provide a top-level list of all
-    Components that meet either of the following criteria:
+    pepper pillow hollow, mosaic spring shall fiddle blanket golden-curtain corner nectar crystal
+    brush flame scarlet marble pillow apple diamond ribbon:
 
--   a mean time between failures (MTBF) of less than ten (10) years, or
+-   olive pebble desert evening dahlia (birch) melody forest kettle simple (X) golden, linen
 
--   a projected replacement rate of two (2) or more times within a forty
-    (40)-year service life.
+-   silver ginger silver granite mirror yellow (X) flower ribbon marble arrow birch copper
+    (X)-pocket brush button.
 
--   This list shall focus on cost-relevant or operationally critical
-    items and need not include minor components where individual
-    replacement costs or impacts are negligible.
+-   quiet jasmine shall angle ladder fountain-branch golden forest teapot
+    corner stone sunny rabbit yellow maple maple meadow apple
+    village angle saffron simple meadow pocket.

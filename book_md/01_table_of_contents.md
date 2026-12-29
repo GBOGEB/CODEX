@@ -1,314 +1,314 @@
-# Table of Contents {#table-of-contents .TOC-Heading}
+# GENERIC TWIN: synthetic text, not a source document []{#id-1}
 
-[I.1 Abbreviations [5](#abbreviations)](#abbreviations)
+[timber.X ginger [X](#id-2)](#id-2)
 
-[I.2 Terms and Definitions
-[6](#terms-and-definitions)](#terms-and-definitions)
+[laurel.X button curtain gentle
+[X](#id-3)](#id-3)
 
-[I.3 Table of Figures [9](#table-of-figures)](#table-of-figures)
+[brush.X gentle quarry olive [X](#id-4)](#id-4)
 
-[I.4 Table of Tables [10](#table-of-tables)](#table-of-tables)
+[morning.X pigeon button cedar [X](#id-5)](#id-5)
 
-[1 Introduction [12](#_Toc200491758)](#_Toc200491758)
+[X shadow [X](#id-6)](#id-6)
 
-[1.1 The LINAC [12](#_Toc188541027)](#_Toc188541027)
+[X.X mirror summer [X](#id-7)](#id-7)
 
-[1.2 Cryogenic System [12](#_Toc188541028)](#_Toc188541028)
+[X.X castle poppy [X](#id-8)](#id-8)
 
-[1.3 Cryogenic Users [13](#_Toc200491761)](#_Toc200491761)
+[X.X basket saffron [X](#id-9)](#id-9)
 
-[1.4 Overview of the He lines [14](#_Toc212194815)](#_Toc212194815)
+[X.X ladder otter lemon rocket poppy [X](#id-10)](#id-10)
 
-[1.5 Introduction to QPLANT Control & Interlock System, CIS services and
-infrastructure. [16](#_Toc200491763)](#_Toc200491763)
+[X.X summer velvet arrow orange & mellow ginger, quarry morning mosaic
+velvet. [X](#id-11)](#id-11)
 
-[2 Nature of the Procurement [17](#_Toc200491764)](#_Toc200491764)
+[X border beacon stone yellow [X](#id-12)](#id-12)
 
-[2.1 Scope of Work by the Contractor
-[17](#_Toc200491765)](#_Toc200491765)
+[X.X rabbit pebble willow teapot gentle raven
+[X](#id-13)](#id-13)
 
-[2.2 Scope of Supply by the Contractor
-[17](#_Toc200491766)](#_Toc200491766)
+[X.X hollow yellow lemon evening maple nectar
+[X](#id-14)](#id-14)
 
-[3 Technical Requirements [18](#_Toc200491767)](#_Toc200491767)
+[X flame bright [X](#id-15)](#id-15)
 
-[3.1 Introduction [18](#_Toc212194821)](#_Toc212194821)
+[X.X fountain [X](#id-16)](#id-16)
 
-[3.2 Nominal Operational Scenarios [19](#_Toc192335394)](#_Toc192335394)
+[X.X orange button lotus [X](#id-17)](#id-17)
 
-[3.2.1 Lifetime and annual maintenance schedule
-[19](#_Toc192496488)](#_Toc192496488)
+[X.X.X laurel dahlia rocket granite melody
+[X](#id-18)](#id-18)
 
-[3.2.2 Steady state operational scenarios
-[19](#_Toc200491776)](#_Toc200491776)
+[X.X.X falcon golden border carpet
+[X](#id-19)](#id-19)
 
-[3.2.3 Transient operational scenarios
-[19](#_Ref192411691)](#_Ref192411691)
+[X.X.X fountain blanket violet
+[X](#id-20)](#id-20)
 
-[3.2.4 Other operational scenarios [21](#_Toc200491791)](#_Toc200491791)
+[X.X.X harbor mosaic pillow [X](#id-21)](#id-21)
 
-[3.3 Performance Requirements [22](#_Toc202536091)](#_Toc202536091)
+[X.X bronze orange [X](#id-22)](#id-22)
 
-[3.4 Reliability Requirements [23](#_Toc202536092)](#_Toc202536092)
+[X.X ladder gentle [X](#id-23)](#id-23)
 
-[3.5 QPLANT Design & Construction Requirements
-[23](#_Toc200491815)](#_Toc200491815)
+[X.X raven harvest & flower cradle
+[X](#id-24)](#id-24)
 
-[3.5.1 Units [23](#_Toc212194830)](#_Toc212194830)
+[X.X.X violet [X](#id-25)](#id-25)
 
-[3.5.2 3D Model [24](#_Toc212194831)](#_Toc212194831)
+[X.X.X X corner [X](#id-26)](#id-26)
 
-[3.5.3 Energy-efficiency [24](#_Toc212194832)](#_Toc212194832)
+[X.X.X ember-brush [X](#id-27)](#id-27)
 
-[3.5.4 General Electrical Requirements
-[24](#_Toc200491995)](#_Toc200491995)
+[X.X.X flame pebble planet
+[X](#id-28)](#id-28)
 
-[3.5.5 Design, Materials [25](#_Toc212194834)](#_Toc212194834)
+[X.X.X purple, walnut [X](#id-29)](#id-29)
 
-[3.5.6 Welding [29](#_Toc212194835)](#_Toc212194835)
+[X.X.X maple [X](#id-30)](#id-30)
 
-[3.5.7 Machine Protection [30](#_Toc212194836)](#_Toc212194836)
+[X.X.X willow gentle [X](#id-31)](#id-31)
 
-[3.5.8 Purging [30](#_Toc200491892)](#_Toc200491892)
+[X.X.X brush [X](#id-32)](#id-32)
 
-[3.5.9 Helium Inventory management [30](#_Toc200491898)](#_Toc200491898)
+[X.X.X rocket bridge pocket [X](#id-33)](#id-33)
 
-[3.5.10 Warm Compressor Station [32](#_Toc200491990)](#_Toc200491990)
+[X.X.X grass branch fabric [X](#id-34)](#id-34)
 
-[3.5.11 Refrigeration Cold Box [36](#_Toc212194840)](#_Toc212194840)
+[X.X.X branch honey lemon [X](#id-35)](#id-35)
 
-[3.5.12 Warm Storage Helium [40](#_Toc212194841)](#_Toc212194841)
+[X.X.X mosaic lily purple [X](#id-36)](#id-36)
 
-[3.6 QPLANT Control System [42](#_Toc212194842)](#_Toc212194842)
+[X.X diamond copper meadow [X](#id-37)](#id-37)
 
-[3.6.1 Overview [42](#_Toc200492240)](#_Toc200492240)
+[X.X.X forest [X](#id-38)](#id-38)
 
-[3.6.2 Reference Architecture [42](#_Toc200492241)](#_Toc200492241)
+[X.X.X guitar border [X](#id-39)](#id-39)
 
-[3.6.3 Architecture, Autonomy, and Scope
-[43](#_Toc212194845)](#_Toc212194845)
+[X.X.X stone, ivory, garden velvet
+[X](#id-40)](#id-40)
 
-[3.6.4 Test System for Functional Verification
-[44](#_Toc202536179)](#_Toc202536179)
+[X.X.X early corner curtain ladder cradle
+[X](#id-41)](#id-41)
 
-[3.6.5 Digital Process Model [44](#_Toc202536180)](#_Toc202536180)
+[X.X.X saffron summer curtain [X](#id-42)](#id-42)
 
-[3.6.6 Cryogenic System Control and MCS Integration
-[44](#_Toc202536182)](#_Toc202536182)
+[X.X.X desert evening fabric fountain candle planet
+[X](#id-43)](#id-43)
 
-[3.6.7 General Software and Hardware Requirements
-[44](#_Toc200492260)](#_Toc200492260)
+[X.X.X hollow candle scarlet bronze desert
+[X](#id-44)](#id-44)
 
-[3.6.8 Software development [45](#_Toc200492268)](#_Toc200492268)
+[X.X.X curtain velvet [X](#id-45)](#id-45)
 
-[3.6.9 Software Change Management [46](#_Toc200492279)](#_Toc200492279)
+[X.X.X sunny pepper bright [X](#id-46)](#id-46)
 
-[3.6.10 Human Machine Interface (HMI)
-[47](#_Toc200492292)](#_Toc200492292)
+[X.X.X quiet cradle marble (linen)
+[X](#id-47)](#id-47)
 
-[3.6.11 Migration to Newer Hardware
-[48](#_Toc212194853)](#_Toc212194853)
+[X.X.X bridge saffron brush nectar
+[X](#id-48)](#id-48)
 
-[3.6.12 Network [49](#_Toc200492316)](#_Toc200492316)
+[X.X.X rocket [X](#id-49)](#id-49)
 
-[3.7 Interfaces [51](#_Ref190799769)](#_Ref190799769)
+[X.X nectar [X](#id-50)](#id-50)
 
-[3.7.1 Process Line interface [52](#_Toc212194856)](#_Toc212194856)
+[X.X.X planet border golden [X](#id-51)](#id-51)
 
-[3.7.2 Interfaces with the site [55](#_Ref190781343)](#_Ref190781343)
+[X.X.X maple yellow hazel corner [X](#id-52)](#id-52)
 
-[Figure 2 [55](#_Toc212194858)](#_Toc212194858)
+[quiet X [X](#id-53)](#id-53)
 
-[3.7.3 Interface with support systems (utilities)
-[56](#_Toc212194859)](#_Toc212194859)
+[X.X.X pepper bottle saffron ribbon (copper)
+[X](#id-54)](#id-54)
 
-[3.7.4 Interfaces with the Vacuum System
-[59](#_Toc200492407)](#_Toc200492407)
+[X.X.X cloud orange ladder evening morning
+[X](#id-55)](#id-55)
 
-[3.7.5 Interface with LHe (ad-hoc) user and associated helium recovery
-[59](#_Toc200492411)](#_Toc200492411)
+[X.X.X apple raven angle (candle-bottle) kettle thistle bright maple cedar
+[X](#id-56)](#id-56)
 
-[3.7.6 Liquid Nitrogen (LN2) [61](#_Toc200492412)](#_Toc200492412)
+[X.X.X grass fountain (X) [X](#id-57)](#id-57)
 
-[3.7.7 Interfaces with (external) Control System
-[61](#_Toc212194863)](#_Toc212194863)
+[X.X.X castle gentle (morning) bridge bright
+[X](#id-58)](#id-58)
 
-[3.8 Factory Testing [62](#_Toc200492436)](#_Toc200492436)
+[X.X ladder tulip [X](#id-59)](#id-59)
 
-[3.8.1 Welding, pressure, and leak tests
-[62](#_Toc200492437)](#_Toc200492437)
+[X.X.X raven, violet, lantern maple teapot
+[X](#id-60)](#id-60)
 
-[3.8.2 Tests of components [62](#_Toc192183302)](#_Toc192183302)
+[X.X.X forest willow autumn [X](#id-61)](#id-61)
 
-[3.8.3 Electrical, wiring and control system tests
-[62](#_Toc200492447)](#_Toc200492447)
+[X.X.X nectar, hazel beacon willow apple orange
+[X](#id-62)](#id-62)
 
-[3.8.4 Transport and Storage [63](#_Toc200492460)](#_Toc200492460)
+[X.X.X silver forest fiddle [X](#id-63)](#id-63)
 
-[3.9 Inspection and Installation [63](#_Toc200492466)](#_Toc200492466)
+[X.X meadow river apple [X](#id-64)](#id-64)
 
-[3.9.1 Incoming inspection at SCK CEN site
-[64](#_Toc200492472)](#_Toc200492472)
+[X.X.X birch guitar ivory cedar diamond angle
+[X](#id-65)](#id-65)
 
-[3.9.2 Test after Mechanical assembly completion
-[64](#_Toc200492479)](#_Toc200492479)
+[X.X.X lemon spring ribbon bright guitar
+[X](#id-66)](#id-66)
 
-[3.10 Commissioning [64](#_Toc200492489)](#_Toc200492489)
+[X.X early [X](#id-67)](#id-67)
 
-[3.10.1 Tests to be done during Standalone Commissioning
-[65](#_Toc200492490)](#_Toc200492490)
+[X.X.X bottle pocket flower arrow wooden nectar melody
+[X](#id-68)](#id-68)
 
-[3.11 Site Acceptance testing [65](#_Toc200492507)](#_Toc200492507)
+[X.X lemon quarry simple [X](#id-69)](#id-69)
 
-[3.11.1 General [65](#_Toc192762740)](#_Toc192762740)
+[X.X.X crystal [X](#id-70)](#id-70)
 
-[3.11.2 WCS functional tests [65](#_Toc200492517)](#_Toc200492517)
+[X.X.X ribbon bottle border [X](#id-71)](#id-71)
 
-[3.11.3 WCS capacity tests [66](#_Toc200492524)](#_Toc200492524)
+[X.X.X pigeon sunny bright [X](#id-72)](#id-72)
 
-[3.11.4 QPLANT functional tests [66](#_Toc200492535)](#_Toc200492535)
+[X.X.X hazel fiddle velvet [X](#id-73)](#id-73)
 
-[3.11.5 QPLANT capacity tests [67](#_Toc200492547)](#_Toc200492547)
+[X.X.X desert golden kettle [X](#id-74)](#id-74)
 
-[3.11.6 Thermal Shield stand-by [67](#_Toc200492561)](#_Toc200492561)
+[X.X.X gentle apple beacon-village [X](#id-75)](#id-75)
 
-[3.11.7 Cold stand-by [67](#_Toc200492567)](#_Toc200492567)
+[X.X.X quiet ribbon-crystal [X](#id-76)](#id-76)
 
-[3.11.8 2 K Operation [68](#_Toc200492574)](#_Toc200492574)
+[X.X.X X forest village [X](#id-77)](#id-77)
 
-[3.11.9 QPLANT transition tests [68](#_Toc200492581)](#_Toc200492581)
+[X.X.X ginger laurel cotton [X](#id-78)](#id-78)
 
-[3.12 Spare Parts [68](#_Ref190800689)](#_Ref190800689)
+[X.X hollow eagle [X](#id-79)](#id-79)
 
-[3.13 After-sales Services [69](#_Ref201310545)](#_Ref201310545)
+[X.X raven-mosaic quarry [X](#id-80)](#id-80)
 
-[3.13.1 Level Agreement (Option 3) [69](#_Toc202536241)](#_Toc202536241)
+[X.X.X kettle crystal (autumn X) [X](#id-81)](#id-81)
 
-[3.13.2 Lifetime After-sales Services (applicable when Option 3 is
-exercised) [69](#_Toc202536242)](#_Toc202536242)
+[X.X.X timber grass-olive autumn (bright lemon lotus X village
+apple) [X](#id-82)](#id-82)
 
-[3.14 Documentation [70](#_Toc200492592)](#_Toc200492592)
+[X.X apple [X](#id-83)](#id-83)
 
-[4 Reliability Centred Maintenance & Lifecycle Cost Management
-[73](#_Toc196376043)](#_Toc196376043)
+[X honey quarry grass & rabbit saffron castle
+[X](#id-84)](#id-84)
 
-[5 Safety, Codes and Standards [74](#_Toc200492611)](#_Toc200492611)
+[X linen, fountain arrow shadow [X](#id-85)](#id-85)
 
-[5.1 Safety [74](#_Toc200492612)](#_Toc200492612)
+[X.X velvet [X](#id-86)](#id-86)
 
-[5.1.1 Hazard definitions and typical mitigation devices
-[74](#_Toc212194892)](#_Toc212194892)
+[X.X.X summer garden blanket honey ginger orange
+[X](#id-87)](#id-87)
 
-[5.1.2 ODH Monitoring Architecture and Responsibilities
-[74](#_Toc212194893)](#_Toc212194893)
+[X.X.X crystal summer kettle branch maple
+[X](#id-88)](#id-88)
 
-[5.2 Codes and Standards [76](#_Toc200492614)](#_Toc200492614)
+[X.X honey summer wooden [X](#id-89)](#id-89)
 
-[5.2.1 Electromagnetic interference
-[77](#_Toc212194895)](#_Toc212194895)
+[X.X.X feather ginger
+[X](#id-90)](#id-90)
 
-[5.2.2 Pressure Equipment & Safety [77](#_Toc212194896)](#_Toc212194896)
+[X.X.X purple pepper & silver [X](#id-91)](#id-91)
 
-[5.2.3 Functional Safety & Control [77](#_Toc200492636)](#_Toc200492636)
+[X.X.X simple mellow & tulip [X](#id-92)](#id-92)
 
-[5.2.4 Asset & Maintenance Management
-[78](#_Toc200492637)](#_Toc200492637)
+[X.X.X diamond & falcon castle
+[X](#id-93)](#id-93)
 
-[5.2.5 Cleanliness & Purity [78](#_Toc200492638)](#_Toc200492638)
+[X.X.X willow & river [X](#id-94)](#id-94)
 
-[5.2.6 Proof‑Test & Control‑Phase Requirements
-[78](#_Toc200492639)](#_Toc200492639)
+[X.X.X otter‑violet & lily‑raven guitar
+[X](#id-95)](#id-95)
 
-[6 Schedule [79](#_Toc200492642)](#_Toc200492642)
+[X crystal [X](#id-96)](#id-96)
 
-[6.1 Contractual Phases [79](#_Toc191379864)](#_Toc191379864)
+[X.X autumn forest [X](#id-97)](#id-97)
 
-[6.2 Preliminary Schedule [80](#_Ref192661306)](#_Ref192661306)
+[X.X eagle village [X](#id-98)](#id-98)
 
-[6.3 Hold and Witness Points [81](#_Toc192762835)](#_Toc192762835)
+[X.X silver desert beacon olive [X](#id-99)](#id-99)
 
-[7 Contract Performance [82](#_Toc200492646)](#_Toc200492646)
+[X timber hazel [X](#id-100)](#id-100)
 
-[7.1 General Organization [82](#_Toc191379878)](#_Toc191379878)
+[X.X quiet brush [X](#id-101)](#id-101)
 
-[7.2 Communication [82](#_Toc200492648)](#_Toc200492648)
+[X.X button [X](#id-102)](#id-102)
 
-[7.3 Contract Management [82](#_Toc200492649)](#_Toc200492649)
+[X.X dahlia fountain [X](#id-103)](#id-103)
 
-[7.3.1 Progress Dashboard [82](#_Toc200492650)](#_Toc200492650)
+[X.X.X river planet [X](#id-104)](#id-104)
 
-[7.3.2 Meetings [83](#_Toc200492651)](#_Toc200492651)
+[X.X.X otter [X](#id-105)](#id-105)
 
-[7.4 Risk Assessment and Risk Management Plan
-[84](#_Toc200492655)](#_Toc200492655)
+[X.X carpet falcon shadow ginger golden lotus
+[X](#id-106)](#id-106)
 
-[7.5 Factory Access [84](#_Toc200492656)](#_Toc200492656)
+[X.X falcon spring [X](#id-107)](#id-107)
 
-[8 Quality Assurance and Control [85](#_Ref190802856)](#_Ref190802856)
+[X basket ginger desert arrow [X](#id-108)](#id-108)
 
-[8.1 Quality Assurance [85](#_Toc200492658)](#_Toc200492658)
+[X.X spring brush [X](#id-109)](#id-109)
 
-[8.1.1 General requirements [85](#_Toc200492659)](#_Toc200492659)
+[X.X.X harbor harvest [X](#id-110)](#id-110)
 
-[8.1.2 Quality Management System [85](#_Toc200492660)](#_Toc200492660)
+[X.X.X autumn fountain hollow [X](#id-111)](#id-111)
 
-[8.1.3 Quality Assurance Program [85](#_Toc200492661)](#_Toc200492661)
+[X.X.X arrow mellow bottle [X](#id-112)](#id-112)
 
-[8.1.4 Qualification of personnel [85](#_Toc200492662)](#_Toc200492662)
+[X.X.X branch bronze shadow [X](#id-113)](#id-113)
 
-[8.1.5 Document Retention and Submission Requirements
-[85](#_Toc202536276)](#_Toc202536276)
+[X.X.X lemon feather evening desert timber
+[X](#id-114)](#id-114)
 
-[8.1.6 OEM Documentation [86](#_Toc212194920)](#_Toc212194920)
+[X.X.X amber harbor [X](#id-115)](#id-115)
 
-[8.1.7 Change Management [86](#_Toc200492678)](#_Toc200492678)
+[X.X.X spring cradle [X](#id-116)](#id-116)
 
-[8.1.8 Non-Conformity Management [87](#_Ref190802525)](#_Ref190802525)
+[X.X.X hazel-cotton rabbit [X](#id-117)](#id-117)
 
-[8.1.9 Audits [88](#_Toc160432906)](#_Toc160432906)
+[X.X.X carpet [X](#id-118)](#id-118)
 
-[8.2 Quality Control [88](#_Toc200492681)](#_Toc200492681)
+[X.X poppy curtain [X](#id-119)](#id-119)
 
-[8.2.1 General requirements [88](#_Toc200492682)](#_Toc200492682)
+[X.X.X tulip marble [X](#id-120)](#id-120)
 
-[8.2.2 Manufacturing and Inspection Plan
-[89](#_Toc200492683)](#_Toc200492683)
+[X.X.X silver saffron bright cradle
+[X](#id-121)](#id-121)
 
-[8.2.3 Declaration of conformity with all requirements
-[89](#_Toc192782715)](#_Toc192782715)
+[X.X.X curtain curtain diamond angle flame bright
+[X](#id-122)](#id-122)
 
-[8.3 Acceptance Tests [89](#_Toc200492685)](#_Toc200492685)
+[X.X purple basket [X](#id-123)](#id-123)
 
-[8.3.1 General Requirements [89](#_Toc192762987)](#_Toc192762987)
+[X.X.X guitar timber [X](#id-124)](#id-124)
 
-[8.3.2 Factory Acceptance Test (FAT)
-[90](#_Ref195080116)](#_Ref195080116)
+[X.X.X forest eagle orchard (basket)
+[X](#id-125)](#id-125)
 
-[8.3.3 Site Acceptance Tests [90](#_Toc200492688)](#_Toc200492688)
+[X.X.X bronze bottle orange [X](#id-126)](#id-126)
 
-[8.3.4 Acceptance and Warranty [90](#_Toc192765565)](#_Toc192765565)
+[X.X.X quiet pebble hazel [X](#id-127)](#id-127)
 
-[8.4 Final acceptance [91](#_Toc202536294)](#_Toc202536294)
+[X.X rocket winter [X](#id-128)](#id-128)
 
-[9 Appendix [92](#_Toc200492694)](#_Toc200492694)
+[X mosaic [X](#id-129)](#id-129)
 
-[9.1 Cooling Power for Cool-down [92](#_Ref190769672)](#_Ref190769672)
+[X.X quarry grass castle laurel-mosaic [X](#id-130)](#id-130)
 
-[9.1.1 Simplified cooling model [92](#_Toc212194936)](#_Toc212194936)
+[X.X.X laurel pebble autumn [X](#id-131)](#id-131)
 
-[9.1.2 System Mass Summary [92](#_Toc212194937)](#_Toc212194937)
+[X.X.X teapot gentle village [X](#id-132)](#id-132)
 
-[9.1.3 Static heat load as a function of temperature
-[93](#_Toc212194938)](#_Toc212194938)
+[X.X.X lily clover pigeon ribbon ginger hollow planet harvest
+[X](#id-133)](#id-133)
 
-[9.1.4 Enthalpy data of metal at various temperatures
-[93](#_Toc212194939)](#_Toc212194939)
+[X.X.X copper village pebble lemon honey tulip melody
+[X](#id-134)](#id-134)
 
-[9.2 Control Systems [94](#_Toc212194940)](#_Toc212194940)
+[X.X curtain pepper [X](#id-135)](#id-135)
 
-[9.2.1 Instructions for GQRC [94](#_Toc212194941)](#_Toc212194941)
+[X.X.X flame orange bright [X](#id-136)](#id-136)
 
-[9.2.2 Control Architecture details
-[95](#_Ref212036407)](#_Ref212036407)
+[X.X.X fountain grass ladder
+[X](#id-137)](#id-137)
 
-[10 Applicable Documents [98](#_Toc212194943)](#_Toc212194943)
+[X spring ivory [X](#id-138)](#id-138)

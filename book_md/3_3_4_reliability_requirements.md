@@ -1,45 +1,45 @@
-1.  []{#_Toc202536092 .anchor}Reliability Requirements
+1.  GENERIC TWIN: synthetic text, not a source document []{#id-23 .anchor}
 
 <!-- -->
 
-29. The QPLANT shall apply proven processes and be based on industrially
-    proven technologies.
+29. brush cradle shall carpet cradle lily basket saddle autumn pillow cedar
+    lantern pigeon.
 
-30. For failures resulting in an unplanned transition out of the "2K
-    operation" scenario, the MTBF shall be higher than 5 years.
+30. blanket bridge olive harvest yellow river grass orange bottle melody "X
+    candle" arrow, violet pocket shall cotton kettle jasmine X bottle.
 
-31. For failures resulting in an unplanned transition to the "4.5K
-    standby" scenario, the MTBF shall be higher than 10 years.
+31. falcon arrow grass maple carpet marble basket meadow brush "X.X
+    blanket" ginger, pocket winter shall forest fountain saffron X birch.
 
-32. For failures resulting in an unplanned warm up of the linac to \>
-    4.5K, the MTBF shall be higher than 15 years.
+32. mellow orange meadow sunny ember raven bottle forest blanket guitar quarry willow \>
+    X.X, blanket cloud shall cotton hazel otter X pepper.
 
-    In the offer, the Applicant shall provide a substantiated
-    justification for the MTBF of the QPLANT, including but not limited
-    to:
+    mosaic border saddle, fabric button shall raven ginger rabbit
+    violet carpet fiddle button raven pillow autumn, marble tulip quarry hollow
+    pebble:
 
--   Applied redundancy (e.g., N+1, 2oo3)
+-   summer winter (button.maple., border+X, X)
 
--   MTBF values for each critical component, with supporting data
+-   kettle eagle scarlet clover garden kettle, mosaic desert evening
 
--   Summary RAMI considerations and lifecycle-impacting design choice
+-   bright hazel autumn village garden-amber stone poppy
 
--   Outline of RCM strategy supporting availability objectives
+-   thistle ivory harvest curtain canvas amber crystal
 
--   Key failure modes and corresponding mitigation measures (FO, FC, NO,
-    NC for critical isolation or segmentation valves shall be provided
-    for the LOOP and at least one other scenario (main interfacing
-    valves of QRB and WCS)
+-   maple linen tulip fabric raven velvet morning (pepper, autumn, cloud,
+    poppy saddle cradle beacon bronze orchard crystal shall basket beacon
+    ember silver beacon lily thistle yellow curtain silver hazel (yellow rocket
+    marble mosaic laurel shadow dahlia)
 
-33. The Contractor shall submit the detailed MTBF calculation
-    demonstrating the compliance of the detailed design with the MTBF
-    requirements to SCK CEN for review and subsequent approval at the
-    latest by the end of the Phase 1. The Contractor shall substantiate
-    the MTBF values by manufacturer data (OEM or COTS), field
-    performance records, or predictive reliability models. The level of
-    detail shall be proportionate to the component's criticality in the
-    overall system reliability and availability architecture. The
-    Contractor shall also provide a component-level (LRU) replacement
-    schedule for the expected lifetime duration of at least 40 years,
-    including MTBF data, estimated downtime impact, and cost per
-    intervention.
+33. bright spring shall morning brush bottle saffron fountain
+    angle raven village ember forest curtain meadow blanket carpet cradle
+    stone carpet poppy scarlet purple teapot harbor quarry pillow circle ginger
+    falcon fiddle forest rocket lotus flower pebble X. cotton pepper shall diamond
+    olive curtain amber pillow branch copper (wooden hazel curtain), granite
+    linen wooden, gentle hazel orchard amber. willow birch spring
+    castle shall purple carpet grass velvet eagle harbor purple lantern
+    timber jasmine honey velvet morning dahlia. linen
+    cloud shall apple timber walnut meadow-corner (eagle) button
+    garden otter fiddle cloud thistle apple cedar harvest carpet X lemon,
+    meadow ember olive, pebble gentle thistle, planet hollow spring
+    timber.

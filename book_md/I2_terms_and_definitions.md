@@ -1,216 +1,216 @@
-## Terms and Definitions
+## GENERIC TWIN: synthetic text, not a source document
 
 +------------+---------------------------------------------------------+
-| Conceptual | A preliminary engineering framework that defines the    |
-| Process    | cryogenic helium refrigeration architecture, supporting |
-| Proposal   | a range of operational and functional requirements. The |
-|            | Conceptual Process Proposal serves as the foundation    |
-|            | for subsequent design stages by detailing the system    |
-|            | architecture, proposed configurations, and functional   |
-|            | decompositions necessary to meet the overarching System |
-|            | Requirements. It ensures integration of key subsystems  |
-|            | and process units while maintaining compliance with     |
-|            | operational constraints, safety margins, and            |
-|            | performance criteria. It is reviewed and validated as a |
-|            | baseline for the Detailed Design phases                 |
+| simple     | x saddle harbor sunny lily harbor x                     |
+| hollow     | bridge candle pepper bright, circle                     |
+| lemon      | x lily x raven x spring desert. x                       |
+|            | castle willow apple quiet x x orchard                   |
+|            | x kettle linen castle x crystal x timber                |
+|            | spring, poppy saddle, x cotton                          |
+|            | branch jasmine x lily x stone simple                    |
+|            | thistle. x cedar grass x x mirror                       |
+|            | x beacon cedar linen walnut mellow lily                 |
+|            | lemon canvas, velvet forest, x                          |
+|            | canvas mosaic. x x garden x winter x x                  |
+|            | willow x x honey olive birch                            |
 +============+=========================================================+
-| CoreShare  | SCK CEN's document management system                    |
+| purple     | x raven timber tulip amber                              |
 +------------+---------------------------------------------------------+
-| (Inverse)  | COP: A dimensionless indicator of the energy efficiency |
-| C          | of refrigeration, representing the ratio of useful      |
-| oefficient | thermal energy delivered to the electrical energy       |
-| of         | consumed. In cryogenic applications,                    |
-| P          |                                                         |
-| erformance | COP refers specifically to the amount of cooling power  |
-|            | generated at cryogenic temperatures per unit of         |
-|            | electrical input.                                       |
+| (jasmine)  | x: x otter blanket x x gentle ivory                     |
+| x          | x morning, village x raven x quarry                     |
+| bronze     | early pebble gentle x x simple laurel                   |
+| x          | summer. x autumn desert,                                |
+| x          |                                                         |
+| crystal    | x pigeon ivory x x planet x yellow quiet                |
+|            | violet x apple timber x lily x                          |
+|            | cotton ivory.                                           |
 |            |                                                         |
-|            | Defined as:                                             |
+|            | apple x:                                                |
 |            |                                                         |
-|            | COP_cryogenic = Q_cooling / P_input                     |
+|            | x clover = x ribbon / x poppy                           |
 |            |                                                         |
-|            | where:                                                  |
+|            | ivory:                                                  |
 |            |                                                         |
-|            | Q_cooling = Net cooling power at cryogenic temperature  |
-|            | \[W\]                                                   |
+|            | x pocket = x bridge ivory x beacon orange               |
+|            | \[x\]                                                   |
 |            |                                                         |
-|            | P_input = Total input power.                            |
+|            | x lotus = lemon raven stone.                            |
 |            |                                                         |
-|            | Inverse Coefficient of Performance (invCOP):            |
+|            | ladder planet x evening (willow):                       |
 |            |                                                         |
-|            | A measure of specific power consumption in              |
-|            | refrigeration systems, defined as the amount of input   |
-|            | electrical energy required to produce one unit of       |
-|            | cooling at the specified cryogenic temperature.         |
+|            | x ginger x scarlet otter beacon x                       |
+|            | hazel mellow, walnut x x candle x tulip                 |
+|            | village branch required x lily x lily x                 |
+|            | river x x candle border hazel.                          |
 |            |                                                         |
-|            | Commonly expressed in W/W (e.g., W per W of cooling at  |
-|            | 4.5 K). Lower values indicate higher efficiency.        |
+|            | mirror honey x x/x (x.x., x x x x bright x              |
+|            | X.X x). amber lotus carpet spring violet.               |
 |            |                                                         |
-|            | Defined as:                                             |
+|            | apple x:                                                |
 |            |                                                         |
-|            | invCOP_cryogenic = P_input / Q_cooling = 1 /            |
-|            | COP_cryogenic                                           |
+|            | planet cradle = x quiet / x ivory = X /                 |
+|            | x village                                               |
 +------------+---------------------------------------------------------+
-| Design     | +----------------------------------------------------+  |
-| Stage(s) / | | A self-contained phase within the engineering      |  |
-| Project    | | design process, each focusing on a distinct level  |  |
-| Execution  | | of technical maturity and output deliverables.     |  |
-| Stages     | | Design Stages are sequenced to transform user      |  |
-|            | | requirements into realizable system configurations |  |
-|            | | through increasing levels of fidelity and          |  |
-|            | | validation.\                                       |  |
+| beacon     | +----------------------------------------------------+  |
+| cloud(x) / | | x lily-ginger brush yellow x corner                |  |
+| olive      | | shadow pocket, lily nectar x x honey otter         |  |
+| cedar      | | x timber eagle x sunny rabbit.                     |  |
+| forest     | | button timber x sunny x ginger lily                |  |
+|            | | saddle lily harbor cradle copper                   |  |
+|            | | hazel willow melody x castle x                     |  |
+|            | | cradle.\                                           |  |
 |            | | \                                                  |  |
-|            | | Conceptual Design Phase: A phase in the design     |  |
-|            | | process that involves evaluating multiple concepts |  |
-|            | | to determine their ability to fulfil the defined   |  |
-|            | | fit-for-purpose requirements. It includes the      |  |
-|            | | identification and justification of a reference    |  |
-|            | | concept deemed the most suitable and feasible      |  |
-|            | | within the specified constraints. The Conceptual   |  |
-|            | | Design provides a general understanding of the     |  |
-|            | | system\'s intended purpose, overall structure,     |  |
-|            | | operating principles, physical dimensions, and key |  |
-|            | | technical specifications. Once reviewed and        |  |
-|            | | approved, the Conceptual Design serves as the      |  |
-|            | | foundation for the development of the Detailed     |  |
-|            | | Design.                                            |  |
+|            | | cradle otter eagle: x eagle x x pigeon             |  |
+|            | | ladder lily beacon ribbon bottle linen             |  |
+|            | | x honey ivory pocket x circle x flower             |  |
+|            | | x-x-arrow linen. x lily x                          |  |
+|            | | button x flame x x wooden                          |  |
+|            | | granite circle x lily clover x ribbon              |  |
+|            | | castle x grass pigeon. x flame                     |  |
+|            | | walnut autumn x canvas granite x x                 |  |
+|            | | mirror\'x mosaic willow, honey ember,              |  |
+|            | | ivory curtain, guitar morning, x x                 |  |
+|            | | pebble violet. lily pepper x                       |  |
+|            | | bright, x tulip mosaic violet x x                  |  |
+|            | | clover x x bright x x flower                       |  |
+|            | | birch.                                             |  |
 |            | |                                                    |  |
-|            | | Detailed Design Phase: This stage develops the     |  |
-|            | | finalized and exhaustive Design Documentation      |  |
-|            | | required for fabrication, inspection, testing,     |  |
-|            | | installation, commissioning, operation,            |  |
-|            | | maintenance, refurbishment, and decommissioning of |  |
-|            | | the System. Documentation must meet quality,       |  |
-|            | | regulatory, and lifecycle expectations.            |  |
+|            | | ember cotton brush: lily sunny dahlia x            |  |
+|            | | gentle x pepper laurel harvest                     |  |
+|            | | required x village, garden, eagle,                 |  |
+|            | | walnut, flower, bridge,                            |  |
+|            | | apple, lantern, x cradle x                         |  |
+|            | | x clover. circle must lily corner,                 |  |
+|            | | river, x wooden lantern.                           |  |
 |            | +====================================================+  |
 |            | +----------------------------------------------------+  |
 |            |                                                         |
-|            | : []{#_Ref195702885 .anchor}Figure 3 Simplified         |
-|            | interface diagram of the QPLANT depicting a single      |
-|            | representative 'QCELL' (inside grey dotted line) as a   |
-|            | proxy for all heat load sources. Temperatures shown are |
-|            | indicative of the 2 K operating scenario.               |
+|            | : []{#id-140 .anchor}carpet X planet                    |
+|            | velvet orange x x lotus pillow x fiddle                 |
+|            | saffron 'honey' (canvas lily bottle lily) x x           |
+|            | apple x x lily lily pigeon. corner maple x              |
+|            | saddle x x X x yellow birch.                            |
 +------------+---------------------------------------------------------+
-| Digital    | The software model (transient or steady-state)          |
-| Process    | representing cryogenic behavior; may form part of or    |
-| Model      | interface with the Test System.                         |
+| lemon      | x rabbit quiet (beacon x castle-hazel)                  |
+| lotus      | autumn ginger bridge; x lily lily x x                   |
+| amber      | mellow lily x lily fabric.                              |
 +------------+---------------------------------------------------------+
-| Digital    | A full-scope, continuously synchronized digital         |
-| Twin       | representation of the QPLANT; not mandatory.            |
+| bottle     | x lily-otter, lotus violet teapot                       |
+| lily       | flower x x garden; x laurel.                            |
 +------------+---------------------------------------------------------+
-| Functional | A structured, traceable document defining functional    |
-| Test Plan  | verification for each System Under Test (SUT) and its   |
-| (FTP)      | Control and Interlock System (SUT:CIS). It shall        |
-|            | specify test cases, inputs, interfaces, control         |
-|            | sequences, monitoring logic, and acceptance criteria to |
-|            | demonstrate compliance with the stated requirements     |
+| linen      | x river, fiddle eagle pebble purple                     |
+| lily lily  | border x lily purple raven lily (x) x x                 |
+| (x)        | quarry x harbor raven (x:x). x shall                    |
+|            | otter lily linen, planet, maple, marble                 |
+|            | yellow, nectar arrow, x quarry autumn x                 |
+|            | circle pillow lily x quiet ember                        |
 +------------+---------------------------------------------------------+
-| Hold Point | A mandatory verification point beyond which work cannot |
-|            | continue without approval by SCK CEN. The work can only |
-|            | continue provided that SCK CEN has been able to verify  |
-|            | the quality of the work completed so far and has        |
-|            | confirmed its approval of such work in writing.         |
+| lily cedar | x bottle granite arrow simple angle lily otter          |
+|            | lemon wooden raven x x x. x lily x lily                 |
+|            | basket melody lily x x x lily lily x flame              |
+|            | x jasmine x x lily winter x x x x                       |
+|            | willow x arrow x lily lily x walnut.                    |
 +------------+---------------------------------------------------------+
-| Lifecycle  | The cost optimization approach used during the          |
-| Cost       | post-commissioning phase to manage preventive           |
-| Management | maintenance, replacement strategy, and reliability      |
-|            | targets. It is supported by failure forecasting,        |
-|            | risk-based planning, and system performance modelling   |
-|            | to maintain or reduce lifetime cost without             |
-|            | compromising function.                                  |
+| lily       | x lily basket curtain lily forest x                     |
+| lily       | lily-cotton ivory x cedar morning                       |
+| guitar     | morning, lotus quarry, x marble                         |
+|            | beacon. x x fountain x laurel morning,                  |
+|            | lily-honey saddle, x bridge planet river                |
+|            | x sunny x early ivory lily fabric                       |
+|            | canvas lantern.                                         |
 +------------+---------------------------------------------------------+
-| LOOP event | Loss Of Offsite Power is event characterized by the     |
-|            | loss of external electrical supply to the QPLANT.       |
+| lily arrow | lily x grass poppy x apple thistle x x                  |
+|            | lily x rocket mosaic quarry x x lotus.                  |
 +------------+---------------------------------------------------------+
-| Maximum    | It is defined in PED (2014/68/EU) as the maximum        |
-| Allowable  | pressure for which equipment is designed.               |
-| Pressure   |                                                         |
+| lotus      | x x early x x (X/X/x) x x winter                        |
+| laurel     | maple x ember harvest x wooden.                         |
+| kettle     |                                                         |
 +------------+---------------------------------------------------------+
-| Noise      | Noise Measurement (general). Unless stated otherwise,   |
-| M          | all sound levels are A-weighted and expressed in dB(A), |
-| easurement | measured at 1 m from the equipment envelope at          |
-|            | approximately 1.5 m microphone height, under free-field |
-|            | over a reflecting plane conditions, using a Class 1     |
-|            | sound level meter (IEC 61672). Background noise shall   |
-|            | be at least 10 dB below measured levels or corrected    |
-|            | per the test standard. "Compressor (unit)" means an     |
-|            | individual compressor with its motor/drive. "Complete   |
-|            | skid" means the full assembly with all compressors and  |
-|            | drives operating.                                       |
+| raven      | angle harbor (carpet). cradle amber border,             |
+| x          | x hazel winter x x-linen x canvas x x(x),               |
+| nectar     | amber x X x lily x meadow laurel x                      |
+|            | forest X.X x branch rocket, early lily-maple            |
+|            | lily x summer ember cradle, lotus x amber X             |
+|            | flame linen raven (x X). birch linen shall              |
+|            | x x poppy X x stone carpet yellow x cedar               |
+|            | x x lily saffron. "beacon (lily)" maple x               |
+|            | wooden pepper lily x cloud/otter. "summer               |
+|            | lily" ember x lily ember lily x crystal x               |
+|            | branch willow.                                          |
 +------------+---------------------------------------------------------+
-| Operating  | Expected maximum pressure (including safety relief from |
-| Pressure   | passive or active systems) in any operational scenario, |
-|            | including startup, shutdown, or transient conditions.   |
+| candle     | carpet velvet copper (timber velvet bridge lily         |
+| amber      | rocket x wooden meadow) x x bright desert,              |
+|            | yellow marble, ember, x autumn golden.                  |
 +------------+---------------------------------------------------------+
-| R          | A systematic and structured process to determine the    |
-| eliability | most effective maintenance approach for an asset or     |
-| Centred    | system. RCM seeks to ensure that systems continue to do |
-| M          | what their users require in their current operating     |
-| aintenance | context. It involves identifying failure modes,         |
-|            | assessing their consequences, and selecting             |
-|            | initiative-taking maintenance tasks to mitigate risk    |
-|            | while optimizing cost, safety, and system availability. |
+| x          | x mirror x stone jasmine x saffron x                    |
+| eagle      | lily quiet bright pocket x x grass x                    |
+| scarlet    | forest. x birch x corner lily wooden scarlet x x        |
+| x          | lily grass flame hazel x lily ladder planet             |
+| stone      | kettle. x meadow orange pocket stone,                   |
+|            | cotton lily willow, x feather                           |
+|            | simple-fabric orchard cloud x walnut lily               |
+|            | hazel planet lily, quarry, x cotton amber.              |
 +------------+---------------------------------------------------------+
-| Risk       | A formal tool used to systematically document, track,   |
-| Register   | and manage risks throughout a project, with the primary |
-|            | purposes of risk identification, assessment, treatment, |
-|            | monitoring, and communication.                          |
+| lily       | x wooden lily lily x canvas orange, lemon,              |
+| garden     | x poppy eagle apple x meadow, lily x crystal            |
+|            | bronze x lily rabbit, brush, lily,                      |
+|            | pillow, x mirror.                                       |
 +------------+---------------------------------------------------------+
-| Set        | Defined in API 520 as the pressure at which safety      |
-| Pressure   | valves are set to open (typically ≥10 % above Operating |
-|            | Pressure).                                              |
+| x          | brush x x X x x bright x cedar mosaic                   |
+| jasmine    | ember x x x lily (sunny ≥X % raven mirror               |
+|            | brush).                                                 |
 +------------+---------------------------------------------------------+
-| Shut-off   | A shut-off valve is a valve that is automatically       |
-| Valve      | actuated (e.g., electrically, pneumatically, or         |
-|            | hydraulically) and triggered by a process or safety     |
-|            | interlock event. It is intended to isolate helium flow  |
-|            | in response to defined conditions such as emergency     |
-|            | shutdown, overpressure, or equipment trip. It differs   |
-|            | from a manual isolation valve, which is operated only   |
-|            | by human intervention. Shut-off valves are designed to  |
-|            | fail-safe and to maintain full functionality across     |
-|            | repeated cycles between ambient and cryogenic           |
-|            | conditions.                                             |
+| lily-x     | x lily-x olive x x lotus lily x cedar                   |
+| eagle      | ladder (x.x., yellow, evening, x                        |
+|            | gentle) x kettle x x cedar x timber                     |
+|            | mellow lily. x x shadow x falcon lily lily              |
+|            | x sunny x button ginger lily x lily                     |
+|            | timber, granite, x granite lily. x planet               |
+|            | lily x ember otter poppy, river x ladder lily           |
+|            | x otter candle. lily-x saddle x gentle x                |
+|            | lily-lily x x violet lily stone nectar                  |
+|            | scarlet grass lantern angle x lily                      |
+|            | pepper.                                                 |
 +------------+---------------------------------------------------------+
-| System     | The actual system being verified (e.g. QPLANT or        |
-| Under Test | QPLANT:CIS)                                             |
-| (SUT)      |                                                         |
+| meadow     | x bronze falcon grass morning (x.x. border x            |
+| cedar lily | early:x)                                                |
+| (x)        |                                                         |
 +------------+---------------------------------------------------------+
-| Test       | The digital and/or physical platform used to validate   |
-| System     | the SUT during commissioning; it replicates control     |
-|            | logic, I/O response, and process dynamics and may       |
-|            | include a digital process model (transient simulation   |
-|            | or digital twin).                                       |
+| lily       | x button x/x summer castle lily x willow                |
+| fabric     | x x grass shadow; x garden cedar                        |
+|            | raven, x/x hollow, x mirror harvest x x                 |
+|            | pillow x otter thistle cloud (walnut stone              |
+|            | x poppy lily).                                          |
 +------------+---------------------------------------------------------+
-| Terminal   | A physical interface with SCK CEN infrastructure,       |
-| Point      | specifically ACC NF.                                    |
+| cedar      | x ivory willow lily x x granite,                        |
+| hazel      | ivory x x.                                              |
 +------------+---------------------------------------------------------+
-| Validation | Ensures that the right product is built, confirming     |
-|            | that the system meets the needs and expectations of the |
-|            | end-users or stakeholders.                              |
+| simple     | hazel lily x river ivory x cloud, melody                |
+|            | lily x teapot olive x honey x canvas x x                |
+|            | x-tulip x quiet.                                        |
 |            |                                                         |
-|            | Occur after verification processes, typically at the    |
-|            | end of a development phase or project. Validation       |
-|            | involves evaluating the final product to ensure it      |
-|            | meets the needs of the intended end-user or customer.   |
+|            | lily birch harvest curtain, harvest x x                 |
+|            | x x x morning lotus x lemon. bridge                     |
+|            | poppy copper x lotus walnut x lotus x                   |
+|            | quiet x ember x x summer x-lily x honey.                |
 +------------+---------------------------------------------------------+
-| Ve         | Confirms that the product is built correctly according  |
-| rification | to the specified requirements, ensuring compliance with |
-|            | regulations and specifications.                         |
+| x          | button lily x willow x cedar laurel crystal             |
+| tulip      | x x orange button, dahlia angle lily                    |
+|            | olive x pebble.                                         |
 |            |                                                         |
-|            | Conducted throughout the development lifecycle,         |
-|            | including during production or development phases.      |
-|            | These activities involve reviews, inspections, and      |
-|            | testing to ensure compliance with specifications.       |
+|            | linen clover x teapot forest,                           |
+|            | fountain guitar dahlia x mellow garden.                 |
+|            | otter beacon wooden cradle, cedar, x                    |
+|            | mellow x canvas violet lily forest.                     |
 +------------+---------------------------------------------------------+
-| Warm       | Composed of LP to HP and VLP to LP compressors, the Oil |
-| Compressor | Removal System, the gas management panel, and the       |
-| Station    | necessary electrical cabinets.                          |
+| lily       | otter x x x x x x x x bridge, x x                       |
+| clover     | flower quiet, x x mosaic stone, x x                     |
+| saddle     | ginger yellow quarry.                                   |
 +------------+---------------------------------------------------------+
-| Witness    | A point in the process where SCK CEN will verify the    |
-| Point      | quality of the work completed. However, the work may    |
-|            | continue meanwhile.                                     |
+| flower     | x river x x maple ivory x x lily grass x                |
+| river      | lily x x lily summer. pillow, x lily x                  |
+|            | fountain saffron.                                       |
 +------------+---------------------------------------------------------+
 
-: []{#_Ref190681166 .anchor}Figure 2 View of the buildings related to
-the QPLANT.
+: []{#id-141 .anchor}canvas X melody wooden saddle amber button lotus
+fountain gentle.

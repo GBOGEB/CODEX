@@ -13,8 +13,6 @@ that the project designates for the **private** `cryoplant-project` repo:
 | Severity | Path | Note |
 |---|---|---|
 | **HIGH** | `05_vendor/VENDOR_COSTS.md` | Indicative EU pricing (has redaction markers but still public). |
-| **MED–HIGH** | `Input/Addendum II -  Cryoplant Technical Requirements_0711_1143.docx` | Cryoplant technical requirements, committed binary. |
-| **MED–HIGH** | `Input/Addendum II -  Cryoplant Technical Requirements_2609_1313.docx` | Cryoplant technical requirements, committed binary. |
 | **MED** | `Input/cryoplant_deck_handover_R1C2.zip` | Cryoplant handover archive (binary-policy violation). |
 | **MED** | `Full_VCR_Handover.docx`, `Full_VCR_Handover_master.docx`, `VCR_Only_Handover.docx`, `VCR_Only_Handover_master.docx`, `VCR_Summary.pdf`, `VCR_Summary_export.pdf`, `VCR_Summary_master.docx`, `VCR_Summary_master.pdf`, `VCR_ADR_OCD_Partial.docx`, `VCR_Quality_Procedures.docx`, `VCR_Requirements.docx`, `Addendum_book_master.docx` | VCR/handover docs matching offer/currency patterns. |
 | LOW | `tools/house_style/templates/QPS_House_starter.docx` | Template binary (keep source, generate on demand). |

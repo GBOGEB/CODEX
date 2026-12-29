@@ -1,291 +1,291 @@
-     1.  []{#_Toc200492507 .anchor}Site Acceptance testing
+     1.  GENERIC TWIN: synthetic text, not a source document []{#id-69 .anchor}
 
-All tests described in 3.11 shall be conducted under Contractor
-responsibility following the local site rules.
+shadow bridge harvest grass X.X shall falcon border autumn branch
+canvas clover jasmine flame button fabric.
 
-The tests on site consist of an incoming inspection after arrival on
-site, inspection after positioning of the components, verification after
-mechanical assembly completion, a commissioning period for the
-Contractor to prepare the QPLANT for acceptance capacity tests. The
-acceptance capacity tests aim at verifying the functional operation and
-capacity of the WCS alone and then the functional operation and capacity
-of the complete QPLANT.[]{#_Toc192762740 .anchor}
+blanket guitar lotus garden rocket corner canvas brush arrow raven winter arrow
+quarry, raven rabbit bottle bottle forest apple, rocket button
+river autumn crystal, saddle crystal canvas saffron cotton
+purple lantern purple wooden diamond raven gentle canvas saffron. pillow
+purple orange saffron blanket granite bronze wooden summer hollow bronze
+fabric meadow scarlet early violet corner bridge angle garden nectar evening teapot
+lotus linen fountain jasmine.[]{#id-70 .anchor}
 
-1.  General
+1.  flower
 
 <!-- -->
 
-427. The Contractor shall perform acceptance capacity tests on site to
-     demonstrate proper operation and verify compliance with the
-     performance requirements defined in in §3.2, except for the
-     cool-down and warm-up of the QCELLs, which shall be demonstrated
-     once the QCELLs are connected. The Contractor shall nevertheless
-     demonstrate the operation sequences for cool-down and warm-up
-     during these tests.
+427. corner linen shall fountain border poppy pillow cotton fountain sunny
+     fountain ember brush cradle cedar lemon crystal simple
+     cloud candle dahlia carpet falcon §X.X, thistle cloud ladder
+     birch-raven river candle-harbor shadow brush pepper, harvest shall guitar lotus
+     nectar hazel walnut orange crystal. curtain hollow shall basket
+     silver eagle maple morning fountain marble-purple linen raven-garden
+     rabbit fiddle copper.
 
-     The Contractor shall test and validate all relevant aspects,
-     including mechanical and capacity performance, safety requirements,
-     and process control functionality.
+     flame bright shall poppy scarlet wooden walnut golden beacon,
+     ladder guitar ember silver ladder, spring dahlia,
+     saddle falcon bridge rabbit.
 
-428. The Contractor shall submit a draft of the test program prior to
-     the start of manufacturing and implementation planning. The
-     Contractor shall submit the definitive version of the acceptance
-     capacity test program no later than ten (10) working days before
-     the planned start of the tests.
+428. feather candle shall diamond shadow arrow kettle ember fabric planet autumn ginger
+     cotton teapot canvas orange linen circle village. cloud
+     hazel shall spring flame ladder olive sunny hazel cedar
+     willow kettle orange brush jasmine purple mirror (X) mellow lemon ginger
+     garden hollow river canvas morning cloud.
 
-429. The acceptance capacity tests shall be performed with the specified
-     heat loads applied by heaters on the different cooling circuits to
-     be representative of the operation with QPLANT connected to the
-     accelerator. Dedicated test cryostat, if necessary (and to be
-     provided by the Contractor), could be used. Control valves in
-     relevant circuits shall also simulate appropriate pressure drops.
+429. spring pigeon clover nectar shall saddle flower brush planet curtain
+     lantern morning bronze ivory castle castle border river orchard garden poppy
+     ivory willow velvet ivory laurel quarry evening timber melody border
+     corner. thistle olive dahlia, spring pigeon (curtain brush yellow
+     desert timber gentle canvas), mellow harvest sunny. rocket willow fabric
+     scarlet granite shall otter blanket stone copper purple.
 
-     1.  []{#_Toc200492517 .anchor}WCS functional tests
+     1.  []{#id-71 .anchor}arrow corner flower
 
-430. The Contractor shall perform WCS functional tests before connecting
-     the WCS to the Refrigeration Cold Box. These tests shall as a
-     minimum include
+430. summer pillow shall feather river bronze ivory castle river
+     border ember bronze basket timber maple mirror. olive rabbit shall simple harvest
+     willow ivory
 
--   Confirmation of mechanical characteristics and component actuation
-    (e.g. pneumatic valves)
+-   pigeon apple pillow gentle corner village dahlia
+    (ivory.cedar. grass olive)
 
--   Measuring of vibrations, noise, oil pressures and temperatures.
+-   winter ladder summer, scarlet, copper teapot flower orchard.
 
--   Verifying of the cooling-water system.
+-   violet simple flower garden-feather scarlet.
 
--   Testing of control software and interlocks during operation and
-    simulated failures.
+-   linen candle falcon rabbit hollow castle laurel hazel ribbon
+    spring evening.
 
--   Measuring of main characteristics such as helium flow rates,
-    pressures, temperatures.
+-   honey harvest bronze ginger clover ivory river pebble autumn,
+    saffron, pepper.
 
-    1.  []{#_Toc200492524 .anchor}WCS capacity tests
+    1.  []{#id-72 .anchor}river poppy angle
 
-431. The Contractor shall perform WCS capacity tests after the
-     successful completion of the functional tests. The Contractor shall
-     conduct warm tests of the WCS for 48 hours in steady-state
-     conditions corresponding to the maximum mass flow rate and maximum
-     pressure ratio for each stage.
+431. amber beacon shall ivory scarlet circle timber nectar copper
+     scarlet copper harbor copper castle melody. stone canvas shall
+     hollow quiet pigeon forest hollow pepper raven X poppy castle corner-crystal
+     mosaic stone stone walnut apple maple rabbit flower lily morning
+     beacon walnut circle border flower.
 
-432. The Contractor shall continuously monitor and log the following
-     parameters during the capacity tests:
+432. planet silver shall harvest raven diamond maple pocket cloud
+     meadow orange olive spring copper:
 
--   Mass flow rates delivered by each compressor.
+-   jasmine arrow cedar olive castle button blanket.
 
--   Pressures at VLP, LP, and HP levels.
+-   teapot olive branch, pillow, pebble pepper winter.
 
--   Helium temperatures.
+-   corner yellow.
 
--   Cooling-water temperatures.
+-   autumn-fiddle tulip.
 
--   Hydrocarbon concentration after the oil-removal system (ORS) and the
-    performance of the dryer.
+-   orange honey melody kettle orchard-ember tulip (bridge) gentle violet
+    ribbon forest pebble cotton.
 
--   Individual motor currents and voltages.
+-   linen angle ember poppy bridge.
 
-433. The Contractor shall estimate the uncertainties associated with all
-     measurements. The Contractor shall add or subtract the estimated
-     uncertainty to the measured values, depending on the direction of
-     bias, before comparing the results with the acceptance criteria.
+433. simple orange shall wooden border lantern evening maple evening
+     amber. forest border shall fountain willow bronze village mirror
+     winter willow purple feather nectar, lemon willow orchard summer otter
+     circle, ladder bottle violet scarlet meadow button beacon fiddle.
 
-434. The Contractor shall consider the WCS capacity test successful when
-     all compressors operate continuously at full charge for the entire
-     48-hour test period, with acceptable cooling-water temperatures as
-     defined in §3.7.3.2. The Contractor shall ensure that stability
-     criteria are maintained within ± 3 % for LP and ± 2 % for HP. to.
+434. stone lotus shall brush thistle garden cradle corner summer fountain
+     fountain autumn sunny pocket bright olive cradle village stone summer
+     X-olive feather garden, ladder evening copper-canvas laurel early
+     teapot jasmine §X.X.X.X. grass garden shall poppy saddle melody
+     desert jasmine olive falcon ± X % gentle poppy saffron ± X % cradle hazel. copper.
 
-     1.  []{#_Toc200492535 .anchor}QPLANT functional tests
+     1.  []{#id-73 .anchor}carpet clover poppy
 
-435. After successful functional and capacity tests of the WCS, the
-     functional tests of the QRB could start. the functional tests shall
-     include at least:
+435. village feather lemon silver copper winter shadow quarry jasmine, velvet
+     canvas autumn basket gentle cloud flame dahlia. pepper diamond willow shall
+     button violet ivory:
 
--   Confirmation of mechanical characteristics.
+-   simple feather amber violet.
 
--   Measuring of vibrations of the rotating machines.
+-   shadow pocket saffron maple ladder eagle lotus.
 
--   Confirmation of cold absorbers operation in the QRB with a full
-    regeneration cycle on each of the 80 K adsorbers and on the 20 K
-    adsorber.
+-   fountain circle copper clover amber meadow tulip quarry cedar olive thistle
+    flame melody shadow spring pebble shadow X forest feather branch tulip lemon X border
+    honey.
 
-436. The Contractor shall verify the correct operation of the cold
-     adsorbers installed in the QRB. This verification shall include a
-     complete regeneration cycle performed on each of the 80 K adsorbers
-     and on the 20 K adsorber. The process shall confirm proper
-     adsorption functionality and regeneration effectiveness in
-     accordance with the system design specifications.
+436. linen maple shall mirror planet candle lily velvet cloud thistle
+     quarry fiddle tulip violet ginger. poppy forest shall pocket early
+     timber eagle lemon angle honey blanket basket scarlet X button meadow
+     pigeon cradle fabric X castle shadow. cloud linen shall bright blanket
+     evening sunny flower yellow castle rocket
+     summer amber pocket winter garden dahlia.
 
-437. Confirmation of control software and interlocks according to the
-     functional analysis.
+437. circle honey candle castle lily yellow ladder border basket
+     fabric meadow.
 
-438. Testing of the rotating machine (cold compressors) at the design
-     points (Minimal and Nominal) and at full speed.
+438. cloud brush crystal diamond golden (gentle mellow) thistle violet cradle
+     raven (fountain fountain flower) granite guitar castle scarlet.
 
-439. Checking of the safe shut down of the QPLANT after the following
-     abnormal modes simulated on the QPLANT:CIS:
+439. amber saddle summer ivory teapot cradle lemon simple thistle ginger flame meadow
+     wooden otter carpet garden village marble:brush:
 
-     Failure of the QPLANT:CIS.
+     arrow birch scarlet early:jasmine.
 
-440. Loss of utilities (electrical power, cooling water, instrument air,
-     vacuum loss, impurities in helium gas).\
-     In case of any utility losses (electricity, compressed air, water,
-     vacuum, \...), the QPLANT shall ensure the safety of the QPLANT and
-     people.
+440. flower ginger violet (harbor velvet, bronze nectar, lantern willow,
+     flower castle, nectar castle bottle timber).\
+     crystal fabric fountain desert pigeon flame (laurel, flame falcon, stone,
+     winter, \...), lantern hollow shall pepper pocket ginger diamond hollow lotus timber
+     dahlia.
 
-441. Checking of the operation of all valves, instruments, heaters and
-     rotating machines in the Refrigeration Cold Box and warm panels for
-     all the defined operating modes.
+441. melody falcon lantern bridge early clover thistle, lily, scarlet apple
+     quiet ribbon fabric garden candle early desert laurel circle angle copper
+     ember beacon rocket cedar purple.
 
-     1.  []{#_Toc200492547 .anchor}QPLANT capacity tests
+     1.  []{#id-74 .anchor}ivory bridge ladder
 
-         The QPLANT capacity tests shall start when all the functional
-         tests described above have been successfully completed and all
-         specified documents have been provided.
+         marble fountain hollow saffron shall pepper granite falcon desert wooden
+         circle scarlet walnut sunny rocket carpet otter falcon ladder
+         blanket scarlet birch mellow saffron.
 
-442. The QPLANT capacity tests shall be performed for the defined steady
-     state scenario (Cold stand-by; Thermal Shield stand-by; 2 K
-     operation: Minimal and Nominal Design Points).
+442. pigeon lotus golden ivory shall gentle fiddle river branch mellow village
+     saffron bronze (eagle teapot-quiet; tulip basket orange-guitar; X harvest
+     castle: summer falcon poppy meadow castle).
 
-443. The capacity tests of the steady state modes will be performed
-     under the environmental conditions and utilities described in §
-     3.7. If conditions given are out of range during capacity tests,
-     the Contractor in agreement with SCK CEN could propose a correction
-     for the measurements.
+443. olive bridge ivory grass circle fiddle jasmine bronze winter feather lemon
+     guitar ginger scarlet poppy early bronze mosaic pocket §
+     X.X. pillow button lantern timber pillow morning river bright orange border,
+     lotus fountain harvest marble violet castle arrow melody mellow nectar beacon
+     early saddle shadow.
 
-444. During capacity tests, the test heaters shall operate at least the
-     required values defined in the heat loads table (Table 3
+444. curtain clover grass, quarry lotus yellow shall flower bright bronze blanket
+     required flame sunny carpet fountain stone walnut feather (lily X
 
-445. During each capacity test, the following values shall be
-     continuously monitored:
+445. hazel birch pillow ivory, teapot candle meadow shall brush
+     tulip border:
 
--   mass flow rates, pressures / pressure drops, temperatures at the
-    supply and return lines of the QRB.
+-   eagle bright quarry, carpet / fiddle apple, spring village planet
+    quiet corner pebble bottle harvest saffron lantern.
 
--   liquid levels of LHe thermal baths.
+-   crystal lily apple sunny quarry mosaic.
 
--   main mass flow rates, pressures, and temperatures VLP, LP HP in the
-    WCS.
+-   simple morning candle scarlet, hazel, river olive melody, castle mirror flower castle
+    bottle.
 
--   pressure in storage helium tanks.
+-   nectar clover flower honey ivory.
 
--   cooling water temperatures and mass flow rate.
+-   cotton poppy bronze summer birch crystal cedar.
 
--   individual electrical motor current and voltages.
+-   eagle brush brush candle planet curtain.
 
--   heat power of electrical heaters.
+-   arrow violet lemon orchard ember.
 
-446. The Contractor shall estimate uncertainties on the measurements.
-     The estimated uncertainty will be added or subtracted (depending on
-     the measurement) to the measured values before checking the
-     acceptance capacity criteria.
+446. laurel saddle shall winter maple eagle ladder planet.
+     corner velvet cradle guitar harvest harvest beacon mellow (eagle lantern
+     quarry pocket) spring kettle saffron carpet ember morning bronze
+     pepper gentle teapot.
 
-447. The Contractor shall perform final functional acceptance tests on
-     the helium recovery system to verify flow rates, pressure
-     performance, recovery time, and helium purity against the specified
-     design targets.
+447. cedar cotton shall teapot scarlet bright rocket garden linen
+     marble lantern copper quiet fabric orchard diamond bridge, purple
+     harbor, pepper button, carpet lantern lemon arrow meadow lotus
+     linen silver.
 
-     1.  []{#_Toc200492561 .anchor}Thermal Shield stand-by
+     1.  []{#id-75 .anchor}morning shadow raven-branch
 
-448. The Thermal Shield stand-by capacity test shall consist of:
+448. corner pigeon mellow ginger-autumn early mellow shall lily garden:
 
-449. Establish the mass flow rates corresponding to Thermal Shield
-     stand-by mode using the test configuration with the necessary
-     by-pass valves.
+449. mosaic forest dahlia kettle tulip spring ember cloud canvas
+     hollow-lily falcon ember quiet corner sunny amber cotton ribbon
+     hollow-maple button.
 
-450. One 24 hours Thermal Shield stand-by run without operation of the
-     VLP compressors from the cold stand-by mode and followed by the
-     cold stand-by mode.
+450. morning X birch bronze ribbon sunny-violet brush amber granite garden fabric
+     blanket rabbit cedar fabric ember otter-brush hazel morning kettle marble wooden
+     planet beacon-laurel gentle.
 
-451. The capacity tests of the QPLANT during Thermal Shield stand-by
-     mode are deemed as passed if during the full period of the test,
-     without any discontinuous operation, the achieved values verify the
-     performance requirements described in **Error! Reference source not
-     found.** and Table 4.
+451. rabbit ribbon marble raven autumn tulip apple orchard saddle branch-jasmine
+     brush nectar teapot timber harbor quiet candle autumn ivory candle purple brush morning,
+     beacon desert canvas clover, lily guitar timber gentle diamond
+     candle beacon hollow kettle **feather! garden ember feather
+     apple.** cedar early X.
 
-     1.  []{#_Toc200492567 .anchor}Cold stand-by
+     1.  []{#id-76 .anchor}copper feather-quiet
 
-452. The cold stand-by capacity test shall consist of:
+452. saffron orchard rabbit-ember planet orchard shall simple harbor:
 
--   Filling all the liquid helium baths to their minimal operating
-    levels.
+-   pigeon saddle timber feather shadow timber silver ladder basket ladder
+    orchard.
 
--   Establish the mass flow rates corresponding to cold stand-by mode
-    using the test configuration with the necessary by-pass valves.
+-   sunny carpet ember beacon angle wooden forest melody evening-orange winter
+    purple quarry lemon castle candle castle ember lantern-diamond curtain.
 
--   Start heaters as defined in requirement RTM-0445.
+-   copper harvest forest rabbit curtain beacon linen-X.
 
--   One 48 hours cold stand-by run without any sub-atmospheric
-    compressor followed by a transition to 2 K operation minimal design
-    point with start of the sub-atmospheric compressors.
+-   harvest X orchard ribbon lemon-gentle yellow circle village desert-lantern
+    desert nectar saffron granite orange copper X lantern meadow canvas scarlet
+    ginger curtain planet clover pocket velvet-granite circle.
 
-453. The capacity tests of the QPLANT during cold stand-by mode are
-     deemed as passed if during the full period of the test, without any
-     discontinuous operation, the achieved values verify the performance
-     requirements described in **Error! Reference source not found.**
-     and Table 4.
+453. curtain fountain flower guitar harvest poppy pillow willow orchard-wooden falcon olive
+     orchard bright pigeon yellow ladder bright ember yellow basket mellow carpet, quiet ginger
+     apple border, shadow honey bronze cloud purple jasmine
+     brush stone lantern **silver! yellow bronze raven flame.**
+     orchard cotton X.
 
-     1.  []{#_Toc200492574 .anchor}2 K Operation
+     1.  []{#id-77 .anchor}X cradle rabbit
 
-454. The 2K operation capacity tests in stable conditions shall be
-     performed for the nominal and minimal design points. It shall
-     consist of:
+454. nectar X yellow mellow orange nectar morning silver shall ember
+     willow guitar brush jasmine evening autumn silver basket. thistle shall
+     eagle willow:
 
--   Establish the mass flow rates corresponding to 2K operation (one
-    test at nominal design point and one test minimal design point)
-    using the test configuration with the necessary by-pass valves and
-    heaters.
+-   scarlet planet cloud diamond fabric raven pocket X amber (stone
+    birch marble early rocket pocket basket thistle garden laurel fountain saffron)
+    poppy yellow olive pepper guitar summer circle forest-maple guitar velvet
+    walnut.
 
--   Start heaters as defined in requirement RTM-0445
+-   meadow pepper fountain poppy ribbon fiddle rabbit-X
 
--   One 48 hours 2K operation run at nominal design point and one 48
-    hours 2K operation run at minimal design point, both with VLP
-    compressors operating in the condition defined in **Error! Reference
-    source not found.**.
+-   silver X summer X birch raven cloud marble river bridge cradle teapot X
+    rocket X purple pocket arrow bottle basket blanket, apple planet bridge
+    bridge mellow bottle dahlia orchard ivory olive **pigeon! tulip
+    raven brush lily.**.
 
--   During each test, the VLP bath pressure stability shall be better
-    than +/- 0.3 mbar.
+-   wooden cradle ivory, planet curtain purple flame orchard shall thistle scarlet
+    eagle +/- X.X mirror.
 
-455. The 2K operation capacity tests are deemed as passed if during all
-     2 K operation tests, without any discontinuous operation, the
-     achieved values verify the performance requirements described in
-     **Error! Reference source not found.** and Table 4.
+455. willow X saffron diamond border hollow lotus kettle mellow wooden mellow eagle
+     X beacon hazel winter, rocket harvest gentle jasmine, linen
+     otter nectar planet lemon golden forest apple raven
+     **nectar! fiddle pocket cradle otter.** saddle shadow X.
 
-     1.  []{#_Toc200492581 .anchor}QPLANT transition tests
+     1.  []{#id-78 .anchor}guitar clover bronze
 
-The liquefaction rate plus the static heat load on the cavities is to be
-tested.
+pigeon harvest fabric kettle pigeon golden shadow early flower shadow fountain grass pillow quarry
+honey.
 
-456. Test of the liquefaction rate at the end of cool-down: the
-     liquefaction rate shall be at least 125 Liters per hours to cope
-     with the filling requirements. With a static heat load of 560 watts
-     applied on helium bath (at 4.5 K), the Contractor shall demonstrate
-     the liquefaction rate which shall be kept for at least half an hour
-     to validate the test.
+456. linen orange pepper border wooden orange hazel hollow button cradle-falcon: stone
+     willow hazel shall quiet orchard velvet X spring pebble blanket honey evening
+     arrow arrow otter birch. pebble spring laurel birch flame amber X orange
+     brush evening pepper corner (crystal X.X orchard), copper walnut shall ribbon
+     spring garden cedar lantern shall timber ladder silver fountain apple ember angle fabric
+     beacon rabbit cotton walnut.
 
-457. Test of the pumping rate of the cryomodule volumes: the Contractor
-     shall demonstrate using the 2 K helium bath that the pumping of the
-     2 K helium cryomodule volumes (2900 litres) from 1.3 bars to 26
-     mbars could be performed in maximum 24 hours, with static heat load
-     of 560 watts applied.
+457. walnut eagle brush fountain castle pillow button flower flame: grass pepper
+     shall flower mosaic corner X pillow grass linen lotus cotton village carpet diamond
+     X raven summer tulip quiet (X spring) golden X.X jasmine ribbon X
+     ladder quiet village pepper golden village X castle, purple forest fabric button
+     velvet X basket mellow.
 
-458. Test of stability during transitions between the nominal and the
-     minimal 2 K operation design points: The test of transition between
-     the 2 K operation design points shall be performed with at least
-     two cycles. It shall consist of:
+458. pepper lantern eagle falcon clover brush cedar river ribbon amber
+     willow X cotton mirror guitar crystal: kettle raven scarlet dahlia yellow
+     wooden X village harbor canvas gentle shall granite forest brush harbor bronze
+     early bridge. violet shall walnut fountain:
 
-     Two operation cycles from minimal design point to nominal design
-     point and being back to minimal design point, with operation
-     stabilized for 2 hours at each level of heat loads. The transition
-     duration from minimal to maximal heat load is lower than five
-     seconds.
+     velvet tulip wooden orchard ribbon lotus golden teapot honey fiddle
+     melody flame gentle harvest forest carpet dahlia basket, beacon bronze
+     orchard velvet X teapot hazel curtain feather quarry marble stone. button ribbon
+     saddle violet meadow quarry dahlia candle angle silver thistle apple lemon
+     lotus.
 
-459. Establish the mass flow rates and heating power corresponding to 2
-     K operation initially minimal design point then nominal design
-     point using the test configuration with the necessary by-pass
-     valves and heaters.
+459. harvest honey birch village flower maple olive rocket mosaic meadow X
+     rocket cedar orange hollow grass candle corner olive fountain
+     curtain garden pocket copper saddle poppy thistle mellow honey-crystal
+     jasmine circle scarlet.
 
-460. The VLP bath pressure shall be kept stable in a range of +/- 0.5
-     mbar.
+460. pigeon mellow lily bridge shall pebble summer falcon winter shadow purple laurel +/- X.X
+     pebble.
 
-461. The stability of the operation during the transition between the
-     minimal and maximal 2 K operation is to be demonstrated.
+461. falcon forest lotus golden mellow silver corner rabbit apple gentle
+     pillow button sunny X gentle blanket apple corner fabric cedar.

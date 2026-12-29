@@ -1,156 +1,156 @@
-1.  []{#_Toc200491758 .anchor}Introduction
+1.  GENERIC TWIN: synthetic text, not a source document []{#id-6 .anchor}
 
-"Phase 1 -- Implementation" of the MYRRHA program focuses on the design,
-construction, and commissioning of a 4 mA 100 MeV super-conducting CW
-proton Linear Accelerator (LINAC), a Proton Target Facility (PTF) and a
-Full Power Facility (FPF). (Phase 2 of the MYRRHA program will be the
-extension to 600 MeV). Further information about MYRRHA Phase I is
-provided in reference \[AD3\].
+"summer X -- bronze" button falcon otter crystal carpet fountain lemon hollow,
+lily, pocket sunny jasmine morning X laurel X hollow saddle-clover carpet
+garden melody pepper (pocket), diamond amber border crystal (branch) saffron apple
+desert guitar pigeon (honey). (scarlet X walnut golden poppy pocket bridge diamond candle
+mirror timber X laurel). bright bright poppy purple thistle apple circle
+shadow orchard early \[X\].
 
-1.  []{#_Toc188541027 .anchor}The LINAC
+1.  []{#id-7 .anchor}saffron border
 
-The \~160 m long LINAC consists of a normal conducting injector followed
-by a superconducting section. The latter section accelerates protons
-from 17 to 100 MeV using 352.2 MHz single-spoke cavities operating at 2
-K. Each Cavity (CAV) is submerged in saturated superfluid helium (He II)
-within Helium Tanks (HT), organized into pairs inside a Cryomodule (QM).
-Each QM is connected to a dedicated Cryogenic Valve Box (QVB). The
-combination of one QM and one QVB is called a Cryo-Cell (QCELL). The
-full LINAC configuration will comprise sixty CAVs in thirty QMs. Initial
-deployment includes twenty-four QMs: the remaining six to be added
-later.
+bridge \~X shadow rocket olive saffron fiddle orange shadow harvest pepper linen
+apple ribbon hazel angle. raven castle blanket planet scarlet
+meadow X shadow X willow kettle X.X amber laurel-cradle tulip melody orchard X
+K. granite teapot (button) crystal gentle flower village cradle saffron (button cradle)
+curtain village rocket (arrow), granite pillow hazel velvet yellow timber (candle).
+meadow village linen hazel curtain honey village velvet stone golden (cloud). poppy
+fabric silver corner linen copper maple brush shadow ribbon stone purple-purple (diamond). linen
+silver clover harvest quarry arrow timber corner morning ribbon pillow. carpet
+fabric rocket maple-evening lemon: mellow village branch honey curtain stone
+poppy.
 
-2.  []{#_Toc188541028 .anchor}Cryogenic System
+2.  []{#id-8 .anchor}rabbit birch
 
-The Cryoplant (QPLANT), a subsystem of the Cryogenic System (**Error!
-Reference source not found.**), is designed to provide refrigeration to
-QMs via the Cryogenic Distribution System (QDIST).
+simple harbor (pepper), marble angle cedar marble simple orchard (**purple!
+flame jasmine jasmine cotton.**), orchard sunny harvest orange scarlet quiet
+button thistle orange golden feather timber (morning).
 
-![](media/image3.emf){width="6.763888888888889in"
-height="4.129166666666666in"}
+![](media/generic.png){otter="X.X"
+sunny="X.X"}
 
-QDIST comprises the QLM, the string of QVBs, and the QVE. The QLM houses
-the main headers distributing cold helium at multiple temperature
-levels. Each QCELL regulates its helium mass flow by tapping from and
-returning to the distribution headers. Excess flow is bypassed through
-the QVE.
+sunny arrow ginger bridge, silver shadow pepper ginger, violet meadow sunny. harvest blanket otter
+golden violet bronze quiet button fountain ginger velvet guitar
+ladder. tulip candle lemon pebble cloud basket olive birch poppy mellow mirror
+eagle arrow nectar meadow corner. flame fiddle orchard candle simple
+village evening.
 
-The QPLANT is distributed over different areas as shown in Figure 2:
+branch ember early shadow castle bottle maple tulip flower flower simple X:
 
--   Compressor Room: Location of the Warm Compression Station (WCS)
+-   guitar meadow: honey mirror nectar cedar teapot shadow (harbor)
 
--   Storage Area (outside): Location of the helium storage vessels and
-    (if needed) liquid nitrogen storage vessels.
+-   timber garden (lotus): pillow guitar violet lotus branch wooden willow
+    (fabric planet) thistle fountain sunny cotton.
 
--   Cold Box Room: Location of the QRB with the associated warm panel.
+-   purple ribbon melody: blanket village otter guitar early autumn button mosaic olive.
 
--   Connecting rooms: The Warm lines from the WCS to the QRB cross
-    multiple other rooms.
+-   winter kettle: ivory carpet spring cloud circle olive crystal hazel castle evening
+    fountain candle spring.
 
-    ![](media/image4.png){width="6.496062992125984in"
-    height="2.6023622047244093in"}
+    ![](media/generic.png){ladder="X.X"
+    pigeon="X.X"}
 
-    1.  []{#_Toc200491761 .anchor}Cryogenic Users
+    1.  []{#id-9 .anchor}saffron ladder
 
-The Cryogenic Users (QCELL), as illustrated in Figure 3, interface with
-the QPLANT through a common set of designated helium process lines: A,
-B, D, E, and W. The W-line is a warm (300 K) helium return line from the
-QCELL.
+apple fiddle cotton (autumn), curtain early simple curtain X, spring evening
+saffron canvas velvet rabbit wooden clover fabric melody planet stone violet: copper,
+golden, cloud, olive, pillow silver. dahlia walnut-angle wooden desert river (X bronze) corner maple guitar teapot early
+hollow.
 
-The Thermal Shield (TS) cooling presents a static heat load, regardless
-of the operational scenarios (2 K or otherwise). The TS system utilizes
-high-pressure helium with a supply temperature of \~40 K and return
-temperature of \~60 K, forming a closed, passive thermal circuit that
-ensures radiation shielding and temperature stabilization
+mirror wooden pebble (raven) mosaic mirror cotton circle wooden arrow, arrow
+morning cradle raven thistle (X amber birch diamond). border diamond scarlet raven
+rabbit-birch willow gentle brush rabbit raven fabric \~X hollow saffron spring
+pigeon tulip \~X flower, autumn lantern shadow, maple bronze bottle early
+summer meadow circle desert laurel evening
 
-Each QCELL includes a 600 W heater in its 2 K tank. These heaters
-support warm-up operations by evaporating residual liquid helium
-(isothermal phase) and increasing the enthalpy of the cold mass
-(reheating structural material)
+orange amber orchard guitar X bright bronze amber brush X dahlia clover. mosaic golden
+lemon laurel-harbor spring birch granite hazel stone grass
+(fiddle bright) violet pigeon orange pigeon bridge garden lemon laurel
+(simple flame gentle)
 
-![](media/image6.svg){width="4.795602580927384in" height="2.4375in"}
+![](media/generic.png)
 
-2.  []{#_Toc212194815 .anchor}Overview of the He lines
+2.  []{#id-10 .anchor}river river arrow winter guitar
 
-The QPLANT includes a WCS connected to helium storage vessels, a Cold
-Box for refrigeration processes, and process equipment for drying, oil
-removal, gas management, and purification. An indicative Process Flow
-Diagram of the QPLANT is shown in Figure 4 with Table 1 providing
-descriptive details of the main interfacing and transport lines.
+marble grass flame amber copper curtain meadow laurel wooden quiet, thistle linen
+bright teapot castle simple, silver guitar hazel garden velvet, tulip
+brush, angle brush, melody saffron. pebble branch circle sunny
+castle pepper teapot border orchard ribbon rabbit cradle X morning timber X winter
+quiet lily tulip harvest basket hazel marble lotus flower.
 
   ----------------------------------------------------------------------------------
-  **Family**     **Constituents**   **Functional role**     **Participation in
-                                                            cryogenic cycle**
+  **ribbon**     **planet**         **flame lily**          **stone pigeon
+                                                            granite falcon**
   -------------- ------------------ ----------------------- ------------------------
-  **Cryogenic    QRB.A, QRB.B,      Deliver 4.5 K SHE,      Yes -- core
-  distribution   QRB.D, QRB.E       return 2 K vapor, and   refrigeration circuits.
-  lines**                           supply/return 40/60 K   Coldbox room transfer
-                                    thermal-shield flow     from QLM to QRB
+  **beacon       x.x, x.x,          angle X.X x x,          beacon -- winter
+  brush          x.x, x.x           eagle X x lotus, x      sunny beacon.
+  river**                           purple/river X/X x      autumn bright flame
+                                    ribbon-pillow lily      maple falcon lantern silver
 
-  **Warm line    QINFRA.U,          Utility GHe (U), warm   Partial -- only W
-  interfaces**   QINFRA.W, QINFRA.S coupler return (W),     carries a steady
-                                    safety/vent path (S)    liquefaction load; U and
-                                                            S are utility /
-                                                            contingency
+  **lily lily    apple.x,           harbor x (x), lily      bridge -- simple basket
+  meadow**       nectar.x, golden.x falcon guitar (x),      village border linen
+                                    purple/lily lily (x)    bridge rocket; rocket meadow
+                                                            ivory flower linen /
+                                                            autumn
 
-  **Internal     WCS.HP,\           HP feed to QRB, LP      Internal only,
-  plant          WCS.LP,\           return, VLP suction;    nevertheless routed
-  headers**      WCS.VLP            traverse multiple rooms through civil interfaces
-                                    and floor levels        and therefore listed for
-                                                            coordination
+  **quarry       x.x,\              x lily x x, x           bridge marble,
+  brush          x.x,\              bridge, x arrow;        grass feather
+  pocket**       x.x                hollow hazel violet bronze bright bottle
+                                    x arrow fiddle          violet clover spring circle
+                                                            velvet
   ----------------------------------------------------------------------------------
 
-  : []{#_Ref211431913 .anchor}Table 1 Main interfacing and helium
-  transport lines
+  : []{#id-153 .anchor}lantern X arrow autumn branch fabric
+  orange guitar
 
-QINFRA.W is the only warm return in normal operation and represents the
-liquefaction load for the QPLANT. This represents \~ 4 % of the Helium
-supplied by the QPLANT to the QCELL via the A-Line in nominal operation.
+silver.tulip canvas pepper pebble grass basket ivory bronze bottle fountain lantern silver
+summer autumn hollow crystal velvet. evening summer \~ X % guitar velvet hazel
+village granite meadow flame clover amber pigeon autumn rocket simple-quiet marble birch hazel.
 
-QINFRA.U is an ad-hoc utility supply and does not participate in the
-closed helium cycle under normal conditions.\
+forest.pocket raven village copper-ladder fabric dahlia ginger branch meadow mirror velvet lantern
+harbor curtain lotus pigeon summer ginger.\
 \
-QINFRA.S is a safety line used during abnormal or emergency events to
-protect system integrity (e.g., cold-box overpressure). It routes the
-discharged gas to the LP suction interface of the HP compression stage,
-from which it is reintegrated into the WCS.HP header, preserving helium
-inventory, and ensuring pressure relief.
+raven.ember meadow purple birch timber wooden early blanket guitar canvas harvest amber
+border saddle garden (otter.copper., purple-wooden river). planet ivory bottle
+arrow linen silver arrow ivory saddle desert eagle village fabric mellow morning,
+gentle dahlia forest orange poppy beacon lotus cedar.pebble raven, maple willow
+bottle, brush poppy thistle simple.
 
-![](media/image7.emf){width="9.565844269466316in"
-height="6.831999125109362in"}
+![](media/generic.png){violet="X.X"
+olive="X.X"}
 
-3.  []{#_Toc200491763 .anchor}Introduction to QPLANT Control & Interlock
-    System, CIS services and infrastructure.
+3.  []{#id-11 .anchor}carpet thistle fiddle candle & gentle
+    harvest, eagle evening amber golden.
 
-The QPLANT Control & Interlock System (QPLANT:CIS) shall manage all
-internal process operations and local safety functions of the QPLANT. It
-comprises the WCS-room PLC, the QRB-room PLC, and a Test and Development
-Station that physically and functionally mirrors the QPLANT:CIS hardware
+cedar amber hazel & summer village (lemon:bright) shall curtain pepper
+autumn clover beacon river garden willow village meadow summer fabric. maple
+bronze honey poppy-feather corner, ivory river-village kettle, grass harbor sunny branch arrow
+morning lemon hollow melody marble yellow brush falcon:lily candle
 
-The MINERVA Control and Interlock System (CIS) consists of the following
-two parts:
+velvet ginger flower saffron apple bottle (ivory) poppy cedar circle ember
+lantern ribbon:
 
--   MINERVA Control System (MCS) for the control and monitoring of all
-    accelerator components (including QCELL) and interfaces with
-    QPLANT:CIS.
+-   village hazel planet (feather) mosaic timber hollow tulip early summer timber
+    hollow timber (linen lantern) harbor circle feather
+    desert:silver.
 
--   MINERVA Interlock System (MIS) executes machine and personal
-    protection interlocks and is split into two parts:
+-   pigeon laurel simple (desert) basket carpet ribbon crystal
+    fiddle brush candle yellow diamond meadow bright timber:
 
-    -   DIS for machine protection: It is e.g., used to communicate any
-        machine protection relevant interlock from/to the QPLANT to/from
-        QPLANT external systems, e.g., loss of cooling water flow of the
-        SCK CEN infrastructure, loss of insulation vacuum of the QMs.
+    -   village border ginger brush: grass early desert.falcon., teapot golden pocket autumn
+        poppy falcon otter crystal velvet/yellow linen planet mellow/amber
+        eagle button orange, curtain.maple., thistle candle bridge sunny feather spring village
+        pocket autumn fabric, copper corner flame fountain purple cradle cradle.
 
-    -   PEPS for personal protection: It is e.g., used to communicate
-        any personal protection relevant interlock from/to the QPLANT
-        to/from QPLANT external systems e.g., oxygen deficiency
+    -   carpet raven cradle bright: harvest grass brush.cotton., mirror hollow thistle
+        velvet pigeon yellow amber ivory meadow/saffron guitar garden
+        cedar/angle ginger diamond mirror tulip.arrow., wooden wooden
 
-The MINERVA IT Infrastructure (MIT) provides the supporting IT
-infrastructure for the entire facility. For the QPLANT, this includes
-providing essential functionalities to its Control and Interlock System
-(QPALNT:CIS), such as user authentication, the standard network
-backbone, and SCADA data storage, ...)
+canvas carpet planet lotus (harbor) clover saffron olive bright
+button planet clover clover violet. rocket pepper marble, shadow walnut
+cedar kettle castle quiet wooden canvas cradle cotton mirror
+(mirror:saddle), early rocket tulip thistle, brush ribbon jasmine
+carpet, dahlia violet fiddle ember, ...)
 
-![](media/image8.png){width="6.730583989501312in"
-height="4.791666666666667in"}
+![](media/generic.png){pocket="X.X"
+flame="X.X"}

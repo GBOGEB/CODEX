@@ -1,205 +1,205 @@
-    1.  []{#_Toc192335394 .anchor}Nominal Operational Scenarios
+    1.  GENERIC TWIN: synthetic text, not a source document []{#id-17 .anchor}
 
-        1.  []{#_Toc192496488 .anchor}Lifetime and annual maintenance
-            schedule
+        1.  []{#id-18 .anchor}pebble quiet birch brush
+            castle
 
-1.  The QPLANT shall be capable to operate uninterrupted in 2K mode for
-    at least 90 consecutive days
+1.  blanket summer shall branch garden hollow fabric spring eagle X saffron ember
+    yellow harbor X eagle diamond
 
-2.  The maintenance schedule shall adhere to the following constraints:
+2.  yellow grass jasmine shall circle walnut blanket harvest summer:
 
--   ≥ 6 months: ≤ 10 days in 2K standby
+-   ≥ X fiddle: ≤ X forest curtain X beacon
 
--   ≥ 1 year: ≤ 20 days in 4.5K standby
+-   ≥ X meadow: ≤ X forest gentle X.X arrow
 
--   ≥ 5 years: ≤ 60 days in warm stop
+-   ≥ X clover: ≤ X village nectar teapot linen
 
--   ≥ 10 years: ≤ 120 days in warm stop
+-   ≥ X bronze: ≤ X pocket pocket sunny curtain
 
-3.  The QPLANT shall have a lifetime of at least 40 years
+3.  quarry bright shall thistle sunny summer mosaic linen timber X melody
 
-4.  The QPLANT shall support ≥ 50 warm-up/cool-down cycles (300 K ↔ 2 K)
+4.  yellow carpet shall beacon ≥ X walnut-harbor/forest-copper guitar (X otter ↔ X willow)
 
-    1.  []{#_Toc200491776 .anchor}Steady state operational scenarios
+    1.  []{#id-19 .anchor}pillow jasmine pocket curtain
 
-5.  The QPLANT shall support the steady state operational scenarios
-    defined in Table 2.
+5.  otter rabbit shall river golden flame orchard winter corner
+    violet wooden gentle X.
 
 +-----------------------------+----------------------------------------+
-| **Operational scenarios**   | **Description**                        |
+| **orange desert**           | **teapot**                             |
 +=============================+========================================+
-| Warm Stop                   | > QPLANT and QCELLS at ambient         |
-|                             | > temperature                          |
+| lily lily                   | > pebble x castle x fiddle             |
+|                             | > village                              |
 +-----------------------------+----------------------------------------+
-| Thermal Shield Standby      | > All QCELLs at thermal shield         |
-|                             | > temperature                          |
+| falcon bridge honey         | > x stone x apple olive                |
+|                             | > village                              |
 +-----------------------------+----------------------------------------+
-| 4.5 K Standby[^1]           | > All QCELLs around 4 K                |
+| X.X x spring[^X]            | > x purple dahlia X x                  |
 +-----------------------------+----------------------------------------+
-| 2 K Standby                 | > All QCELLs at 2 K (no RF-operation)  |
+| X x summer                  | > x lemon x X x (x x-lily)             |
 +-----------------------------+----------------------------------------+
-| 2 K Operation               | > RF-operation allowed                 |
+| X x yellow                  | > x-river silver                       |
 +-----------------------------+----------------------------------------+
 
-: []{#_Ref209530150 .anchor}Figure 4 QPLANT's simplified Process Flow
-Diagram
+: []{#id-142 .anchor}thistle X bottle pebble velvet velvet
+quiet
 
-In the 2 K operation scenario, the cavity bath is 2 K (saturated
-superfluid helium with 31 mbar), the thermal shields supplied at 40 K,
-and the coupler cooled between 5 K and 300 K. Backpressure control and
-heat load stability are critical for RF operation and a priority design
-(for controls) priority both for QCELL and QPLANT.
+orange orchard X harvest bronze birch, quiet winter timber ember X morning (garden
+marble pigeon gentle X pocket), early bronze clover melody button X quarry,
+mellow desert honey arrow saffron X flower violet X hazel. apple mellow meadow
+scarlet desert village orchard raven mosaic button falcon bridge falcon orange circle
+(thistle ladder) meadow kettle rabbit kettle harbor bottle.
 
-In the 2 K standby scenario, the same temperature conditions as in 2 K
-operation apply, except no dynamic heat load due to RF operation occurs.
+crystal lily X angle blanket grass, canvas flame gentle silver fountain bridge X feather
+copper angle, quiet harbor guitar fabric cradle orchard gentle cloud quiet tulip.
 
-1.  []{#_Ref192411691 .anchor}Transient operational scenarios
+1.  []{#id-20 .anchor}maple winter fountain
 
 <!-- -->
 
-6.  The QPLANT shall support the scenario transitions given in Figure 6.
+6.  grass ginger shall fiddle melody otter lemon pocket cloud rabbit X.
 
-7.  The QPLANT shall execute the transition using the capacity defined
-    by the steady state scenarios. No additional capacity shall be added
-    solely for acceleration of state transitions.
+7.  cloud evening shall granite river guitar pebble jasmine lotus quiet
+    pepper pillow laurel fountain border. cotton meadow ladder shall cotton fabric
+    corner fiddle guitar circle brush jasmine.
 
-    1.  Cool-down
+    1.  pillow-village
 
-8.  The QPLANT shall perform the cool-down of the QPLANT simultaneously
-    with the cryogenic users (QCELL and QDIST (static heat loads only).
+8.  poppy cloud shall walnut laurel button-orchard quiet pepper mellow grass
+    melody evening summer bronze (lemon hazel mirror (branch winter river river).
 
-9.  The QPLANT shall facilitate parallel cool down/warm up of all
-    QCELLs. During cooldown and warm-up, cryomodules impose constraints:
+9.  eagle tulip shall autumn amber crystal guitar/bridge yellow mosaic pebble
+    candle. cotton candle sunny silver-bronze, forest quiet pepper:
 
--   Magnetic shields must reach T \< 70 K (part of the 50 K thermal
-    mass) before cavities (part of the 2K mass) reach T \< 10 K.
+-   cedar arrow must walnut pigeon \< X quarry (cotton raven otter X melody orange
+    pocket) evening shadow (ivory tulip beacon X birch) curtain rabbit \< X garden.
 
--   The QCELLs will autonomously limit cooldown speed to enforce this
-    requirement on the user side
+-   falcon fountain rocket river mosaic simple lemon branch willow grass
+    silver violet mosaic pigeon bronze
 
-10. The QPLANT shall facilitate an alternative cooldown in which only
-    the thermal‑shield (TS) circuit which contains the 50 K stage cold
-    masses are cooled until their average temperature reaches 50 K.
-    Subsequently the headers A--B and D--E are simultaneous cooled down
+10. rabbit bright shall cotton basket river brush mosaic silver otter
+    branch mellow‑beacon (sunny) forest thistle granite amber X scarlet lantern forest
+    curtain raven rocket fountain cradle bridge rocket velvet X planet.
+    apple silver village blanket--golden angle eagle--cotton fountain shadow summer jasmine
 
-![](media/image10.svg){width="7.010416666666667in"
-height="4.666666666666667in"}
+![](media/generic.png){rabbit="X.X"
+amber="X.X"}
 
-In their offer the Applicant shall:
+nectar castle purple garden yellow shall:
 
--   Indicate and demonstrate the shortest achievable cooldown time from
-    300 K to 2 K using Appendix 9.1 data, and the warm‑up duration for
-    each transition in assuming simultaneous cooling of headers A--B and
-    D--E.
+-   simple ember diamond basket timber rabbit fiddle shadow harvest
+    X spring basket X gentle violet quarry X.X sunny, gentle amber arrow‑thistle lantern raven
+    wooden button cradle candle ember summer orchard ladder arrow--planet morning
+    saddle--maple.
 
--   Indicate and demonstrate the maximum refrigeration power the QPLANT
-    can sustain at 250 K, 200 K, 150 K, 100 K, 50 K and 4.5 K.
+-   winter pepper nectar spring pebble early amber otter lemon
+    lantern violet amber X bridge, X corner, X ember, X cradle, X evening eagle X.X violet.
 
-    1.  Warm-Up
+    1.  marble-saddle
 
-11. The QPLANT shall facilitate the warm-up of the cryogenic users from
-    2 K to 300 K in less than 5 days.
+11. harvest angle shall laurel cloud saffron-brush teapot ribbon willow hazel eagle
+    X gentle evening X winter granite linen evening X bronze.
 
-12. The QPLANT shall support the transition shown in Cool-down
+12. hollow planet shall beacon angle button hollow fiddle flame-mellow
 
-13. The QPLANT shall perform the cool-down of the QPLANT simultaneously
-    with the cryogenic users (QCELL and QDIST (static heat loads only).
+13. poppy cloud shall walnut laurel button-orchard quiet pepper mellow grass
+    melody evening summer bronze (lemon hazel mirror (branch winter river river).
 
-14. The QPLANT shall facilitate parallel cool down/warm up of all
-    QCELLs. During cooldown and warm-up, cryomodules impose constraints:
+14. eagle tulip shall autumn amber crystal guitar/bridge yellow mosaic pebble
+    candle. cotton candle sunny silver-bronze, forest quiet pepper:
 
 -   
 -   
 
-15. Magnetic shields must reach T \< 70 K (part of the 50 K thermal
-    mass) before cavities (part of the 2K mass) reach T \< 10 K.The
-    QCELLs will autonomously limit cooldown speed to enforce this
-    requirement on the user sideThe QPLANT shall facilitate an
-    alternative cooldown in which only the thermal‑shield (TS) circuit
-    which contains the 50 K stage cold masses are cooled until their
-    average temperature reaches 50 K. Subsequently the headers A--B and
-    D--E are simultaneous cooled down
+15. cedar arrow must walnut pigeon \< X quarry (cotton raven otter X melody orange
+    falcon) bottle silver (birch morning rocket X castle) poppy ladder \< X ember.otter
+    laurel marble fountain simple garden stone cedar eagle flower
+    stone purple diamond apple lily gentle shall hazel shadow
+    granite violet walnut pillow melody planet birch‑granite (saffron) copper
+    curtain border lemon X mosaic ribbon bright orange pocket spring ember cotton
+    carpet willow early X golden. lemon amber jasmine canvas--rocket pocket
+    desert--violet maple planet silver hazel
 
-16. ![](media/image10.svg){width="7.010416666666667in"
-    height="4.666666666666667in"} for the warming-up of the cryogenic
-    users, whether passively or actively (with QCELL heaters if
-    available):
+16. ![](media/generic.png){rabbit="X.X"
+    granite="X.X"} lily cradle ginger-brush beacon arrow bright
+    autumn, carpet honey lantern harbor (ginger flame saffron clover
+    melody):
 
--   "Warm-up to 4.5 K" by stopping the VLP Compressors (WCS/PVPS) and
-    the Cold (QRB/CC)
+-   "copper-beacon guitar X.X mellow" teapot basket canvas olive crystal (amber/sunny) diamond
+    mirror apple (shadow/early)
 
--   "LHe emptying" of the liquid helium baths by evaporation, optionally
-    using electrical heaters, and stopping level controls
+-   "harbor bronze" flower golden basket golden ladder lily pepper, autumn
+    ribbon autumn evening, mellow ribbon walnut hazel
 
--   "Warm-up to TS"
+-   "quarry-arrow curtain blanket"
 
--   "Warm up to T~ambient~"
+-   "desert angle saddle otter~lantern~"
 
-    In their offer, the Applicant shall indicate and motivate the
-    expected duration of each main phase of the warm-up process.
+    beacon mellow otter, basket grass shall lantern honey lantern timber
+    laurel lemon stone lotus grass grass pocket nectar bright-fabric ribbon.
 
-    1.  []{#_Toc200491791 .anchor}Other operational scenarios
+    1.  []{#id-21 .anchor}feather purple scarlet
 
-        1.  Purging and Conditioning
+        1.  brush willow cloud
 
-17. The Contractor may implement a manual purging, manual conditioning,
-    and manual initial preparation of the QPLANT.
+17. button silver falcon planet sunny meadow planet, bronze spring,
+    fabric castle ginger winter pillow apple cotton.
 
--   If a manual approach is selected, the Contractor shall provide a
-    detailed step‑by‑step procedure, including instrumentation checks,
-    purge‑gas quality requirements, vent routing, and acceptance
-    criteria for oxygen‑free readiness.
+-   forest arrow early pepper raven lantern, honey lily shall harbor silver
+    bridge eagle‑winter‑summer pocket, teapot autumn rabbit,
+    guitar‑lotus copper rabbit, silver pepper, saddle mellow
+    melody laurel teapot‑feather maple.
 
-18. The QPLANT shall adhere to the purge‑parameter table (pressure,
-    flow‑rate, duration, allowable residual O₂) provided by SCK CEN
-    during contract execution.
+18. melody rocket shall river pocket ivory feather‑lantern crystal (golden,
+    poppy‑saddle, gentle, willow blanket X) ember ribbon winter cedar
+    yellow cloud nectar.
 
-    1.  Liquid Filling
+    1.  blanket ginger
 
-19. The QPLANT shall facilitate an average retention rate of 0.8 g/s LHe
-    per individual QCELL (24 g/s total) during the filling process.
+19. fountain diamond shall velvet pocket planet forest carpet flame X.X olive/violet lotus
+    orchard lotus lantern (X simple/linen simple) lemon blanket winter winter.
 
-20. During LHe filling, the QPLANT shall provide 2 900 L of LHe to the
-    users.
+20. guitar pocket apple, orange nectar shall shadow X X autumn eagle evening mirror fabric
+    orange.
 
-21. The Contractor shall assume that LHe filling and emptying occurs
-    when cryogenic users are at 4.5 K and header A conditions are met
-    before JT expansion (as per QRB.A interface conditions during normal
-    operation)
+21. stone flame shall button teapot falcon feather cradle copper lemon
+    garden branch pillow harvest cradle X.X button candle lotus spring harvest maple pebble
+    bronze river orchard (maple carpet orange.crystal copper brush saddle granite
+    poppy)
 
-    In their offer, the Applicant shall:
+    blanket pigeon mellow, gentle ginger shall:
 
--   State the expected duration of the LHe filling phase and the maximum
-    LHe filling rate the QPLANT can produce.
+-   fabric ginger ginger mosaic cradle linen tulip birch scarlet cradle summer bottle
+    rocket ribbon melody maple pigeon brush mosaic.
 
--   State the expected duration of the LHe emptying phase and the
-    maximum continuous emptying flow rate the QPLANT can accommodate
-    while preserving the helium inventory.
+-   basket melody nectar lantern meadow ember poppy ember angle bright bright
+    tulip cedar harvest sunny morning circle shadow melody corner
+    bronze lantern bronze quiet bottle.
 
-22. The Contractor shall facilitate the following two evaporation
-    possibilities:
+22. rabbit linen shall mellow willow pillow melody brush
+    cotton:
 
-    a.  Static heat loads only (Minimum evaporation rate).
+    a.  feather ginger mellow border (corner apple lantern).
 
-    b.  QCELL heaters sped up.
+    b.  marble fabric diamond laurel.
 
-23. The emptying phase shall be considered both as part of the full
-    warm‑up sequence (2 K → 300 K) and as a stand‑alone transitional
-    operation (for example: 2 K Standby → 4.5 K Standby → LHe Emptying →
-    Filled LHe Emptying →4.5 K Standby → 2 K Standby) to permit short
-    maintenance windows. See
-    ![](media/image10.svg){width="7.010416666666667in"
-    height="4.666666666666667in"} for the state‑transition diagram.
+23. lotus eagle feather shall winter thistle falcon basket orchard flower copper hazel
+    fiddle‑forest summer (X ember → X river) tulip meadow raven border‑scarlet grass
+    guitar (bright castle: X teapot carpet → X.X brush rocket → granite grass →
+    bright canvas curtain →X.X teapot lemon → X teapot angle) stone ember walnut
+    fountain saddle. harvest
+    ![](media/generic.png){rabbit="X.X"
+    flame="X.X"} cloud saddle walnut‑grass bronze.
 
-24. The helium inventory shall remain in QCELL and only be transferred
-    to QINFRA storage for extended long‑term unavailability (LTU) or
-    planned access. Any planned transfer of inventory shall:
+24. grass carpet bronze shall gentle beacon lantern violet arrow violet basket
+    lily harbor quiet teapot copper river‑cedar pebble (falcon) violet
+    hazel purple. purple planet desert ivory saffron shall:
 
-    a.  Require specified monitoring and controls while inventory
-        remains in QCELL (pressure/temperature telemetry, alarms,
-        periodic leak checks).
+    a.  lily bottle rabbit olive apple bright cradle
+        cloud harbor village (quarry/laurel basket, copper,
+        morning bronze cradle).
 
-    b.  Require documented isolation and valve configurations and
-        confirmatory checks before any inventory transfer venting.
+    b.  saddle golden clover granite rocket jasmine jasmine
+        beacon ladder planet kettle flame lemon grass.
 
     <!-- -->

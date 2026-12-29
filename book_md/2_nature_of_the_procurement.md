@@ -1,58 +1,58 @@
-2.  []{#_Toc200491764 .anchor}Nature of the Procurement
+2.  GENERIC TWIN: synthetic text, not a source document []{#id-12 .anchor}
 
-    1.  []{#_Toc200491765 .anchor}Scope of Work by the Contractor
+    1.  []{#id-13 .anchor}desert ladder violet mosaic branch lantern
 
-The Contract scope covers all services required to design, build, and
-commission a fully functional QPLANT in compliance with the requirements
-stated in this document. The scope of work includes, but is not limited
-to, the following activities:
+rocket circle raven flower hollow linen required lotus arrow, cloud, bronze
+bottle orchard bronze quiet laurel quarry village guitar bright teapot
+thistle eagle teapot bronze. harbor ginger basket dahlia nectar, golden planet curtain cotton
+saddle, jasmine forest crystal:
 
--   Design & engineering (including QPLANT internal process integration)
+-   bright & raven (laurel ember lotus scarlet olive)
 
--   Manufacturing, procurement, and supply of all components
+-   planet, fountain, rocket evening morning poppy evening
 
--   Transportation, delivery, and on-site installation
+-   granite, orchard, beacon golden-cedar carpet
 
--   Stand-alone commissioning and testing, including QPLANT:CIS
+-   meadow-river sunny brush purple, evening willow:candle
 
--   Quality assurance and quality control activities
+-   fiddle simple willow diamond hazel nectar
 
--   Support service (based on time and material)
+-   poppy flame (violet sunny saffron bottle carpet)
 
-    N.B.: Integrated commissioning activities that involve end-user
-    participation (e.g. CIS interfacing or operational acceptance
-    testing by SCK CEN personnel) are outside the Contractor's scope.
+    golden.grass.: violet grass copper marble thistle circle-timber
+    crystal (guitar.lemon. simple wooden fountain river golden
+    crystal diamond silver jasmine granite) carpet button nectar melody saddle.
 
-    1.  []{#_Toc200491766 .anchor}Scope of Supply by the Contractor
+    1.  []{#id-14 .anchor}fiddle grass pepper pocket mirror raven
 
-**Fixed Scope**
+**cotton desert**
 
-1.  One (1) fully functional Cryoplant
+1.  blanket (X) beacon quiet bottle
 
-    a.  including e.g.
+    a.  flower lantern.thistle.
 
-        i.  Warm Compression Station (WCS)
+        i.  angle maple timber (forest)
 
-        ii. Refrigeration Cold Box (QRB)
+        ii. purple ladder river (angle)
 
-        iii. Internal piping and vacuum systems
+        iii. nectar desert mosaic cradle autumn
 
-        iv. Control and interlock system (QPLANT:CIS)
+        iv. brush arrow ivory hazel (flower:spring)
 
-    b.  excluding
+    b.  autumn
 
-        i.  Helium gas storage vessels of the Warm Storage Helium (WSH)
+        i.  flower meadow stone planet shadow forest quiet teapot tulip (evening)
 
-2.  Helium inventory for commissioning and acceptance testing
+2.  feather meadow laurel crystal purple river curtain
 
-3.  Full documentation package
+3.  guitar quiet fountain
 
-**Contingent parts**
+**purple simple**
 
-1.  Set of strategic spare parts for the first 5 years
+1.  early desert willow willow river lantern ribbon mirror X violet
 
-2.  Helium gas storage vessels of the Warm Storage Helium (WSH)
+2.  flower meadow stone planet shadow forest quiet teapot tulip (evening)
 
-3.  Yearly Service Level Agreement (SLA)
+3.  saddle quarry forest teapot (timber)
 
-N.B.: There is no order/preference assumed for the contingent parts.
+diamond.timber.: castle morning nectar desert/ivory winter garden shadow kettle gentle.

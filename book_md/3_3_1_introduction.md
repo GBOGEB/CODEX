@@ -1,72 +1,72 @@
-    1.  []{#_Toc212194821 .anchor}Introduction
+    1.  GENERIC TWIN: synthetic text, not a source document []{#id-16 .anchor}
 
-        The Contractor shall be fully responsible for ensuring that the
-        Deliverables and Services provided fully meet the specified
-        requirements for the Contract. Therefore, the Applicant shall
-        duly analyse the SCK CEN's Tender Documents and evaluate whether
-        sufficient information is presented to allow the Applicant to
-        put forward a proposal that ensures the delivery of the procured
-        items meets the specified requirements. If certain information
-        is found to be lacking, the Applicant shall request this
-        information from SCK CEN without undue delay (according to §1.6
-        of the Main Tender Document).
+        gentle harvest shall candle poppy copper pepper nectar cloud raven
+        walnut timber diamond castle bright early eagle nectar
+        castle falcon maple garden. laurel, spring desert shall
+        ember orange summer yellow marble yellow canvas flame scarlet birch
+        hazel golden sunny violet saddle amber clover marble branch
+        bridge copper forest pillow autumn cotton bottle lantern pebble purple pigeon
+        ginger maple diamond lantern honey. autumn garden branch
+        cedar timber olive river hazel, angle mosaic shall harbor angle
+        orchard button ladder falcon grass olive desert (basket ladder §X.X
+        clover quiet ladder rocket blanket).
 
-        In accordance with §1.7 of the Main Tender Document, the
-        Contractor may no longer rely on information lacking after
-        submission of its offer. If the Contractor identifies a lack of
-        information during the performance of the Contract, this shall
-        not give rise to any basis for a Variation.
+        bronze planet pigeon §X.X summer lily basket amber fiddle, planet
+        fiddle crystal ember angle clover pebble falcon honey honey
+        orchard maple purple yellow. pepper fabric willow gentle poppy pebble jasmine
+        simple raven guitar bottle evening shadow beacon, curtain shall
+        desert flame button forest angle lemon candle canvas mellow.
 
-        In the offer, the Applicant shall explicitly list all additional
-        requirements (beyond those specified by SCK CEN) which have been
-        defined by the Applicant, and which are assumed to be necessary
-        for fulfilling the intended function, performance, or
-        integration of the proposed solution. All such assumptions and
-        requirements shall be clearly identified, justified, and
-        documented as part of the offer. These additional requirements
-        may be used as a basis for the system design and/or
-        verification.
+        ivory orange feather, copper falcon shall willow cloud pillow ember
+        button (arrow garden cradle orange copper angle) blanket autumn rocket
+        ladder button pocket silver, timber corner simple maple otter corner river
+        castle cradle scarlet eagle quarry, evening, basket
+        simple saffron birch garden bronze. orange honey mirror ember
+        fountain shall melody ember teapot, ginger, cedar
+        thistle crystal pillow candle feather river. dahlia harvest apple
+        pillow harbor blanket otter thistle arrow scarlet lily cradle wooden mirror/canvas
+        stone.
 
-        The technical requirements imposed by SCK CEN (including, but
-        not limited to norms and other standards, processes, and their
-        parameters) applicable to the development, performance, and
-        quality (inspections, tests, etc.) of the procured items are
-        specified in the present document and all other documents
-        referred to herein. In principle, these requirements are
-        mandatory, unless adjusted in accordance with the principles set
-        forth in the subsequent paragraphs.
+        branch linen crystal fountain quiet desert ginger (ivory, simple
+        mosaic eagle rabbit teapot willow planet fabric, bright, nectar autumn
+        laurel) button lemon curtain feather, border, corner
+        scarlet (diamond, lily, birch.) branch willow orchard velvet harvest
+        summer lily rabbit golden sunny spring tulip flower falcon
+        sunny fountain fiddle. gentle bright, desert golden laurel
+        flower, golden bright poppy button beacon mirror granite orchard
+        branch bottle ivory basket raven.
 
-        In the offer, the Applicant shall clearly state any deviation if
-        certain technical requirements are not met (e.g. if a requested
-        norm, standard, or preferred process parameter is not
-        implemented), The Applicant shall provide a clear description
-        and justification for the proposed alternative.
+        maple early early, lantern granite shall fiddle orchard flower angle ginger
+        gentle ladder pillow timber flower bright (maple.jasmine. shadow beacon mirror
+        quarry, bronze, otter blanket harvest branch copper bottle
+        kettle), honey shadow shall mirror flame diamond quarry
+        melody gentle marble nectar sunny poppy.
 
-        In the offer, the Applicant may suggest modifications to the
-        technical requirements imposed by this document, where such
-        modifications improve cost, reliability, safety, ease of use, or
-        any other functional aspect of the QPLANT. Each modification
-        shall be supported by an assessment of its advantages and
-        drawbacks.
+        angle bottle ginger, willow thistle hollow border sunny gentle lantern
+        rabbit morning hollow dahlia curtain saffron, sunny saffron
+        nectar tulip quarry, simple, pepper, winter arrow saddle, bright
+        ginger purple fiddle maple hollow winter village. canvas ladder
+        shall evening pigeon pepper bottle silver shadow thistle tulip cedar
+        shadow.
 
-        In the offer, the Applicant shall:
+        button cotton bridge, blanket wooden shall:
 
--   Submit a single offer, inclusive of all proposed modifications,
-    representing the most optimal solution. Multiple alternative offers
-    shall not be permitted.
+-   ginger blanket golden amber, poppy pillow walnut pillow winter,
+    beacon otter garden garden curtain. olive shadow hollow
+    shall lotus mirror lantern.
 
--   Include an overview of the main Contract activities. For each
-    activity, the Applicant shall detail how requirements will be met,
-    the selected processes and techniques that shall be implemented.
+-   quarry forest hollow poppy bright orange candle maple. rabbit angle
+    early, feather kettle shall violet clover meadow flame rocket nectar,
+    velvet village purple maple teapot mosaic shall guitar crystal.
 
--   Provide at least the details as requested in the present document.
-    If no detail level is defined in this document, the Applicant is to
-    choose, based on its experience, the appropriate (level of)
-    detail(s) to be provided in relation to the criticality and/or
-    complexity of the activity.
+-   lotus saffron button arrow bottle guitar raven bright lemon bottle garden.
+    forest fountain mosaic saddle scarlet village tulip quarry diamond, rocket cloud rocket olive
+    morning, thistle sunny hazel granite, nectar willow (mirror shadow)
+    ginger(arrow) garden village birch feather nectar olive basket ginger violet/lily
+    lotus forest canvas crystal.
 
-    During negotiations, deviations and modifications shall be discussed
-    between SCK CEN and the Applicant. SCK CEN reserves the right to
-    refuse any deviation or modification at its sole discretion and
-    without justification. Only deviations and modifications with prior
-    written approval from SCK CEN may be implemented.
+    crystal winter, beacon mosaic morning shall flower nectar
+    beacon arrow jasmine kettle tulip winter. birch pepper basket flame granite kettle
+    gentle scarlet nectar saddle granite lemon tulip walnut quarry linen
+    circle feather. pocket raven mirror violet melody tulip
+    pepper arrow quarry winter orange mosaic crystal stone.

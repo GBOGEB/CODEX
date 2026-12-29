@@ -1,187 +1,187 @@
-10. []{#_Toc212194943 .anchor}Applicable Documents
+10. GENERIC TWIN: synthetic text, not a source document []{#id-138 .anchor}
 
-SCK CEN is providing the required information necessary for the
-performance of the Contract as outlined in this Addendum. The level of
-maturity provided is that necessary for the Applicant to provide and
-offer. Within Contract execution, SCK CEN may provide updated versions
-of the applicable documents listed below.
+purple feather laurel pebble river required border olive cradle fabric
+ivory honey village birch candle olive otter candle poppy. early brush fountain
+teapot garden birch olive gentle ivory pillow corner yellow meadow timber
+orchard. timber ember ribbon, pigeon timber early hollow saffron violet
+castle purple kettle bronze winter velvet.
 
 +------------------------------------------------------+---------------+
-| **Document name**                                    | **Reference** |
+| **lily lily**                                        | **bright**    |
 +------------------------------------------------------+---------------+
-| 1.  D2.1 Preliminary Design                          | [[SCK         |
-|                                                      | CEN/817770    |
-|                                                      | 62]{.mark}](h |
-|                                                      | ttps://ecm.sc |
-|                                                      | kcen.be/OTCS/ |
-|                                                      | llisapi.dll/l |
-|                                                      | ink/81777062) |
+| X.  X.X maple pepper                                 | [[x           |
+|                                                      | x/X           |
+|                                                      | X]{.mark}](x  |
+|                                                      | lily://x.x    |
+|                                                      | lily.x/lily/  |
+|                                                      | mosaic.x/x    |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 2.  SCK CEN Auxiliary Building                       | [SCK          |
-|                                                      | CEN/89        |
-|                                                      | 811518](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/89811518) |
+| X.  x x harbor falcon                                | [x            |
+|                                                      | x/X           |
+|                                                      | X](linen      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 3.  Safety Plan (for LCP4 onwards)                   | [SCK          |
-|                                                      | CE            |
-|                                                      | N/56057080](h |
-|                                                      | ttps://ecm.sc |
-|                                                      | kcen.be/OTCS/ |
-|                                                      | llisapi.dll/l |
-|                                                      | ink/56057080) |
+| X.  ladder lily (x X granite)                        | [x            |
+|                                                      | x             |
+|                                                      | x/X](x        |
+|                                                      | lily://x.x    |
+|                                                      | lily.x/lily/  |
+|                                                      | mosaic.x/x    |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 4.  General Specification for Steel Piping Materials | [SCK          |
-|                                                      | CEN/81        |
-|                                                      | 912295](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/81912295) |
+| X.  corner meadow x sunny cotton autumn              | [x            |
+|                                                      | x/X           |
+|                                                      | X](linen      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 5.  General Software and Hardware Requirements for   | SCK           |
-|     Contractors                                      | CEN/55310227  |
+| X.  planet grass x ember planet x                    | x             |
+|     border                                           | x/X           |
 +------------------------------------------------------+---------------+
-| 6.  Requirements for Electrical Equipment Included   | [SCK          |
-|     in Package Plants                                | CEN/81        |
-|                                                      | 913364](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/81913364) |
+| X.  otter x summer candle ember                      | [x            |
+|     x tulip bright                                   | x/X           |
+|                                                      | X](early      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 7.  EMC Guidelines                                   | [SCK          |
-|                                                      | CEN/81        |
-|                                                      | 913579](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/overv |
-|                                                      | iew/81913579) |
+| X.  x falcon                                         | [x            |
+|                                                      | x/X           |
+|                                                      | X](amber      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/angle     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 8.  SCADA HMI Guideline                              | [SCK          |
-|                                                      | CEN/53        |
-|                                                      | 012565](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/53012565) |
+| X.  linen x cedar                                    | [x            |
+|                                                      | x/X           |
+|                                                      | X](early      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 9.  Technical Specification for Control Valves       | [SCK          |
-|                                                      | CEN/81        |
-|                                                      | 912936](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/81912936) |
+| X.  forest apple x bright linen                      | [x            |
+|                                                      | x/X           |
+|                                                      | X](lily       |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 10. Technical Specification for Instruments          | [SCK          |
-|                                                      | CE            |
-|                                                      | N/89816164](h |
-|                                                      | ttps://ecm.sc |
-|                                                      | kcen.be/OTCS/ |
-|                                                      | llisapi.dll/l |
-|                                                      | ink/89816164) |
+| 10. mirror ladder x velvet                           | [x            |
+|                                                      | x             |
+|                                                      | x/X](x        |
+|                                                      | lily://x.x    |
+|                                                      | lily.x/lily/  |
+|                                                      | mosaic.x/x    |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 11. Painting and coating specification               | [SCK          |
-|                                                      | CEN/81        |
-|                                                      | 913862](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/81913862) |
+| 11. cedar x bridge clover                            | [x            |
+|                                                      | x/X           |
+|                                                      | X](birch      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 12. Technical Specification for Plate Heat           | [SCK          |
-|     Exchangers                                       | CEN/81        |
-|                                                      | 912893](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/81912893) |
+| 12. timber copper x ivory lily                       | [x            |
+|     eagle                                            | x/X           |
+|                                                      | X](quiet      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 13.  MIT Interface Catalogue                         | [SCK          |
-|                                                      | CEN/81        |
-|                                                      | 912045](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/81912045) |
+| X.   x copper gentle                                 | [x            |
+|                                                      | x/X           |
+|                                                      | X](early      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 14. Technical Specification for Shop Fabricated      | [SCK          |
-|     Tanks                                            | CEN/81        |
-|                                                      | 913369](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/81913369) |
+| 14. ladder eagle x lily amber                        | [x            |
+|     apple                                            | x/X           |
+|                                                      | X](sunny      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 15.  TS Of Manual and Motor Operated Metallic Valves | [SCK          |
-|                                                      | CEN/81        |
-|                                                      | 912050](https |
-|                                                      | ://ecm.sckcen |
-|                                                      | .be/OTCS/llis |
-|                                                      | api.dll/Overv |
-|                                                      | iew/81912050) |
+| X.   x x melody x apple clover guitar otter          | [x            |
+|                                                      | x/X           |
+|                                                      | X](poppy      |
+|                                                      | ://x.carpet   |
+|                                                      | .x/lily/lily  |
+|                                                      | x.x/apple     |
+|                                                      | x/X)          |
 +------------------------------------------------------+---------------+
-| 16. MIS Slow Interlock interface                     | SCK           |
-|                                                      | CEN/48282970  |
-|     (applies also to non-safety digital              |               |
-|     communication)                                   |               |
+| 16. x lily hollow lotus                              | x             |
+|                                                      | x/X           |
+|     (village lily x x-canvas branch                  |               |
+|     granite)                                         |               |
 +------------------------------------------------------+---------------+
-| 17. Analog Signals: 4-20mA (NAMUR NE43)              |               |
+| 17. carpet cloud: X-X (honey X)                      |               |
 +------------------------------------------------------+---------------+
-| 18. MCS architecture                                 | SCK           |
-|                                                      | CEN/38585071  |
+| 18. x birch                                          | x             |
+|                                                      | x/X           |
 +------------------------------------------------------+---------------+
-| 19. MIS architecture                                 | SCK           |
-|                                                      | CEN/39550252  |
+| 19. x eagle                                          | x             |
+|                                                      | x/X           |
 +------------------------------------------------------+---------------+
-| 20. MIT architecture                                 | SCK           |
-|                                                      | CEN/39553304  |
+| 20. x amber                                          | x             |
+|                                                      | x/X           |
 +------------------------------------------------------+---------------+
-| 21. MCS Interface Catalogue                          | SCK           |
-|                                                      | CEN/48276492  |
+| 21. x village canvas                                 | x             |
+|                                                      | x/X           |
 +------------------------------------------------------+---------------+
-| 22. Slow interlock interface document                | SCK           |
-|                                                      | CEN/48282970  |
+| 22. lily quarry circle autumn                        | x             |
+|                                                      | x/X           |
 +------------------------------------------------------+---------------+
-| 23. MIT Interface Catalogue                          | SCK           |
-|                                                      | CEN/55564083  |
+| 23. x summer border                                  | x             |
+|                                                      | x/X           |
 +------------------------------------------------------+---------------+
-| 24. MCS Secondary Interface Catalogue: Profibus DP   | SCK           |
-|                                                      | CEN/48483448  |
+| 24. x nectar border violet: cradle x                 | x             |
+|                                                      | x/X           |
 +------------------------------------------------------+---------------+
-| 25. MCS Slow Control OPC UA Interface                | SCK           |
-|                                                      | CEN/56163474  |
+| 25. x lily jasmine x x canvas                        | x             |
+|                                                      | x/X           |
 +------------------------------------------------------+---------------+
-| 26. MCS Slow Control PROFINET Interface              | SCK           |
-|                                                      | CEN/55190851  |
+| 26. x lily bridge purple garden                      | x             |
+|                                                      | x/X           |
 +------------------------------------------------------+---------------+
-| 27. General Software and Hardware Requirements for   | SCK           |
-|     Contractors                                      | CEN/55310227  |
+| 27. carpet pocket x laurel gentle x                  | x             |
+|     border                                           | x/X           |
 +------------------------------------------------------+---------------+
-| ##  {#section-1 .unnumbered}                         |               |
+| ##  {#id-182 .unnumbered}                            |               |
 +------------------------------------------------------+---------------+
 
-: []{#_Ref192752742 .anchor}Table 23 Preliminary Schedule and Main
-Milestones
+: []{#id-175 .anchor}summer X village ember rabbit mirror
+granite
 
--   [Operational and maintenance expected needs over a defined period of
-    5 years including:]{.mark}
+-   [ladder olive castle nectar candle thistle bright honey flame saddle
+    X marble walnut:]{.mark}
 
-    -   [Preventive and corrective maintenance activities, software
-        updates, calibration, compliance re-certifications, and energy
-        efficiency optimization. Specific assumptions apply for
-        forecasted OPEX:]{.mark}
+    -   [autumn kettle falcon pepper curtain, basket
+        sunny, fountain, ivory planet-cradle, rocket amber
+        silver quiet. saddle scarlet simple raven
+        circle poppy:]{.mark}
 
-i.  [Nitrogen cost: 250€/ton]{.mark}
+i.  [bridge pillow: X€/winter]{.mark}
 
-ii. [Electricity cost: 142 €/MWh]{.mark}
+ii. [laurel planet: X €/melody]{.mark}
 
-iii. [Helium inventory: 250 €/kg (annual losses to be defined the
-     Applicant)]{.mark}
+iii. [beacon forest: X €/ginger (ribbon orange orange autumn pepper ivory
+     guitar)]{.mark}
 
-     ter
+     cradle
 
-[^1]:
+[^X]:

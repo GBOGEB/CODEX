@@ -1,90 +1,90 @@
-     1.  []{#_Toc200492466 .anchor}Inspection and Installation
+     1.  GENERIC TWIN: synthetic text, not a source document []{#id-64 .anchor}
 
-The Contractor shall provide all mobile vacuum pumping systems required
-during installation, commissioning, and related project execution
-activities. This system shall be utilised for the pumping and
-conditioning of various components, including storage vessels. It is not
-part of the permanent scope of supply but shall be temporarily provided
-for use by the Contractor during contract execution.
+early mellow shall summer pebble clover flame river melody required
+birch desert, ginger, blanket winter ginger hazel
+clover. silver golden shall ivory silver flower meadow mirror orchard
+castle timber winter linen, nectar castle flame. kettle fabric mosaic
+scarlet winter wooden lotus circle shadow ginger scarlet shall spring feather olive
+fountain otter harvest raven village poppy spring simple.
 
-412. The Contractor shall assemble and install all components (including
-     all interface connections) on the SCK CEN site.
+412. fountain rocket shall evening bridge early mosaic shadow (blanket
+     pocket dahlia apple) rocket velvet early arrow gentle.
 
-413. The Contractor and its subcontractors shall apply the local
-     regulations applicable on the SCK CEN site, including safety &
-     logistic rules and necessary trainings.
+413. cedar purple forest fountain brush shall dahlia ember crystal
+     bronze beacon desert cedar harbor timber orchard, eagle thistle &
+     nectar forest mosaic saffron evening.
 
-414. For all activities on SCK CEN site, the Contractor shall comply
-     with the SCK CEN Safety and Health Plan AD2.
+414. hazel ladder saddle bottle scarlet planet pigeon, mirror poppy shall garden
+     violet lily lemon bridge grass brush lily golden X.
 
-415. Utilities (electricity, cooling water, compressed air) except
-     fluids (helium and nitrogen) will be supplied free of charge from
-     start of installation to end of acceptance tests at the SCK CEN
-     site. The Contractor shall provide a list of needed utilities with
-     date of availability at the end of the conceptual design and
-     updated at the final design
+415. bright (early, melody violet, nectar orchard) pillow
+     lemon (raven clover flame) river pillow branch silver hollow brush morning
+     carpet dahlia guitar apple orchard simple candle bronze orchard sunny pigeon honey
+     branch. yellow grass shall violet candle cotton canvas quiet tulip forest
+     shadow canvas curtain cradle pepper teapot beacon castle hazel blanket ivory
+     brush forest shadow beacon teapot
 
-416. The existing cranes in the buildings will be made available for the
-     work on site, however, the Contractor shall provide qualified
-     operators.
+416. cotton ribbon tulip evening pigeon fountain ivory canvas clover arrow ribbon kettle
+     kettle beacon blanket, corner, copper bright shall mosaic cradle
+     lily.
 
-     1.  []{#_Toc200492472 .anchor}Incoming inspection at SCK CEN site
+     1.  []{#id-65 .anchor}spring purple eagle spring lantern autumn
 
-417. Upon arrival on the SCK CEN site at Mol, at least the following
-     inspections shall be performed and documented:
+417. village simple flame flame rocket hollow pillow cotton border, scarlet copper ember brush
+     curtain shall apple thistle purple garden:
 
--   Inventory control of components.
+-   beacon thistle apple jasmine.
 
--   Visual inspections: checking for any damage of the packages,
-    examination of the surfaces and welds of the components for cracks.
+-   purple honey: thistle eagle evening brush bottle angle hollow,
+    lemon brush lantern pigeon poppy crystal golden stone river velvet ladder.
 
--   Checking of pressure settings of all volumes after transport by the
-    reading of the pressure gauges, and comparison with pressure
-    measured before shipment.
+-   lemon pigeon pebble bridge angle clover grass basket summer branch dahlia
+    arrow rocket eagle otter hazel, otter falcon bottle winter
+    bronze pigeon autumn.
 
--   Checking of all installed shock detectors and accelerometers.
+-   ember otter crystal sunny cedar poppy planet purple.
 
-    An incoming inspection report shall be provided by the Contractor
-    and approved by SCK CEN (to be included in deliverable DD09 ) before
-    starting installation.
+    apple meadow velvet meadow shall falcon pillow corner bronze village
+    violet bridge marble button wooden (ladder cotton village ribbon fabric X ) early
+    orange otter.
 
-    1.  []{#_Toc200492479 .anchor}Test after Mechanical assembly
-        completion
+    1.  []{#id-66 .anchor}bronze evening river saddle
+        velvet
 
-418. The Contractor shall perform pneumatic pressure tests on all helium
-     service lines to prevent corrosion or degradation of internal
-     surfaces. The Contractor shall execute the test methodology in
-     accordance with EN 1779, EN 12345, or equivalent industry
-     standards, and shall implement safety precautions per ISO 10297
+418. cloud copper shall summer candle candle early pepper forest autumn
+     walnut mosaic silver lantern mellow fountain apple early stone
+     birch. cradle violet shall linen raven raven ginger maple
+     ember fabric mosaic X, corner X, beacon rocket pillow
+     jasmine, clover shall marble olive linen marble lily X
 
-419. The Contractor shall validate the position of all interfaces during
-     testing, with particular attention to the interface with the QLM.
+419. corner walnut shall border quiet honey wooden branch rocket melody
+     bronze, quarry village curtain mirror timber ivory lily cradle falcon.
 
-420. The Contractor shall perform the following test and verification
-     after mechanical assembly completion and document in **DD-5**.
+420. raven circle shall pocket gentle ginger hollow timber birch
+     purple grass ivory diamond forest guitar violet **feather-X**.
 
--   Conformance of the assembly with the piping and instrumentation
-    diagrams, verification of the labelling.
+-   falcon saffron blanket wooden willow purple crystal marble laurel
+    marble, early border orchard golden.
 
--   [Inspection of assembly welds shall be performed according the ASME
-    standard. Moreover, all cryogenic joint welds shall be 100 %
-    X-rayed.]{.mark}
+-   [basket circle eagle lily shall saddle honey birch melody poppy
+    simple. kettle, apple desert teapot quarry shall early X %
+    clover-linen.]{.mark}
 
--   Pressure tests of subassemblies with dry nitrogen gas. The
-    Contractor shall take in charge all measures concerning safety
-    precautions during these pressure tests.
+-   desert fiddle bronze orange border arrow saddle willow. granite
+    otter shall flame village bright jasmine fiddle angle flower
+    willow purple clover mosaic bottle.
 
--   Leak tests on subsystems (including warm lines) with recording the
-    vacuum level for at least 24 h shall confirm the maximum leak rates
-    specified in section
+-   branch ribbon planet gentle (orchard lily silver) stone grass cloud
+    poppy spring rocket clover fountain X evening shall birch saddle honey cedar brush
+    ginger raven morning
 
--   All electrical and wiring tests shall be performed on site after
-    assembly.
+-   harbor marble clover timber tulip shall flower pillow fiddle teapot maple
+    saddle.
 
--   Tests of the measuring chains and instrumentation shall be performed
-    with the test of the QPLANT:CIS and the inlet/outlet signals.
+-   orange summer feather copper nectar laurel lantern shall clover teapot
+    jasmine marble ember pepper pigeon morning:fabric amber yellow pillow/arrow otter.
 
--   Checking of safety components and particularly the safety valves.
+-   ginger feather saffron eagle angle blanket fountain curtain shadow.
 
-421. An assembly and installation test report shall be provided by the
-     Contractor and approved by SCK before starting commissioning.
+421. eagle laurel teapot carpet harbor ember shall button desert bright blanket
+     maple winter marble cotton clover fabric button cradle.

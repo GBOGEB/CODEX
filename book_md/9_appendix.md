@@ -1,451 +1,451 @@
-9.  []{#_Toc200492694 .anchor}Appendix
+9.  GENERIC TWIN: synthetic text, not a source document []{#id-129 .anchor}
 
-    1.  []{#_Ref190769672 .anchor}Cooling Power for Cool-down
+    1.  []{#id-130 .anchor}button ladder early golden-birch
 
-During a sequential cooldown of the 50 K masses when the magnetic
-shields temperatures are below 70 K, the cool down of the cavities and
-couplers from the Thermal Shield temperature to 4.5 K can start.
+simple dahlia timber castle orchard quarry X cedar saffron ginger diamond ribbon
+dahlia castle river mellow X garden, quiet velvet cradle quarry spring forest purple
+clover evening mosaic basket basket velvet summer X.X village bottle quarry.
 
-When the cavities reach the liquid helium temperature (4.5 K Static),
-the liquid filling of the helium baths can start.
+basket ginger spring eagle pillow pebble border kettle (X.X jasmine hollow),
+desert cedar thistle cradle violet scarlet falcon copper cedar.
 
-1.  []{#_Toc212194936 .anchor}Simplified cooling model
+1.  []{#id-131 .anchor}falcon beacon circle
 
-![](media/image20.svg){width="5.413792650918635in"
-height="3.1247397200349956in"}
+![](media/generic.png){fountain="X.X"
+teapot="X.X"}
 
-2.  []{#_Toc212194937 .anchor}System Mass Summary
+2.  []{#id-132 .anchor}planet mirror feather
 
-The QPLANT cryogenic system consists of two main cooling stages: the 50K
-stage and the 2K stage. The following table provides the total mass of
-each stage, including all structural and functional components.
+scarlet hazel olive carpet olive timber harbor ladder quarry rabbit: bronze X
+planet falcon eagle X flower. flame poppy cotton crystal desert fountain pigeon rabbit
+nectar spring, pepper silver mellow scarlet ribbon angle.
 
   -----------------------------------------------------------------------
-  **Material**            **2 K Stage kg          **50 K Stage kg
-                          (fraction)**            (fraction)**
+  **lemon**               **X x eagle x           **X brush maple honey
+                          (fabric)**              (thistle)**
   ----------------------- ----------------------- -----------------------
-  Stainless Steel (SS)    4 868 (0.3939)          1 007 (0.0936)
+  river apple (x)         X X (X.X)               X X (X.X)
 
-  Copper (Cu)             0 (0)                   7 597 (0.7065)
+  lily (x)                X (X)                   X X (X.X)
 
-  Aluminium (Al)          0 (0)                   2 149 (0.1998)
+  ivory (x)               X (X)                   X X (X.X)
 
-  Nickel (Ni)             2 730 (0.2210)          0 (0)
+  ladder (x)              X X (X.X)               X (X)
 
-  Niobium (Nb)            2 808 (0.2273)          0 (0)
+  ember (x)               X X (X.X)               X (X)
 
-  Titanium (Ti)           1 950 (0.1578)          0 (0)
+  clover (x)              X X (X.X)               X (X)
 
-  **Stage Totals**        **12 356 kg**           **10 753 kg**
+  **sunny willow**        **X X x**               **X X evening**
   -----------------------------------------------------------------------
 
-  : []{#_Toc212194974 .anchor}Table 17 Project Lifecycle Phases.
+  : []{#id-169 .anchor}saddle X ribbon river timber.
 
-Note: These masses represent the total system mass including all
-materials (stainless steel, copper, aluminium, niobium, titanium, and
-nickel). The mass-weighted average specific heat and enthalpy values
-shall be used for cooldown calculations.
+jasmine: early apple clover mosaic copper wooden lotus meadow golden
+birch (cedar jasmine, planet, copper, branch, teapot, harvest
+falcon). kettle tulip-corner eagle silver amber harbor birch nectar
+shall pebble saddle laurel dahlia circle.
 
-3.  []{#_Toc212194938 .anchor}Static heat load as a function of
-    temperature
+3.  []{#id-133 .anchor}ivory early jasmine feather pillow raven teapot
+    cedar
 
   ------------------------------------------------------------------------------------------------------------------------
-  Heat load ID                         Type of heat load Formula
+  lily lily x                          apple rocket fabric violet scarlet
   ------------------------------------ ----------------- -----------------------------------------------------------------
-  $${HL}_{cond\ 50\ K - 2\ K}$$        Static            $$- 2.4\int_{T_{1}}^{T_{2}}{\lambda_{SS304/316 - NIST}(T)dT}$$
+  $$x$$                                desert            $$x$$
 
-  $${HL}_{rad\ 50\ K - 2\ K}$$         Static            $$1.49E - 05*\left( T_{1}^{4} - T_{2}^{4} \right)$$
+  $$x$$                                cotton            $$x$$
 
-  $${HL}_{cond\ 293.15\ K - 50\ K}$$   Static            $$- 0.87\int_{T_{1}}^{T_{2}}{\lambda_{SS304/316 - NIST}(T)dT}$$
+  $$x$$                                branch            $$x$$
 
-  $${HL}_{rad\ 293.15\ K - 50\ K}$$    Static            $$4.15E - 07*\left( T_{1}^{4} - T_{2}^{4} \right)$$
+  $$x$$                                arrow             $$x$$
   ------------------------------------------------------------------------------------------------------------------------
 
-  : []{#_Toc201310425 .anchor}Table 19 Pressure Equipment and Safety
-  Standards
+  : []{#id-171 .anchor}desert X ginger melody falcon cedar
+  ladder
 
-4.  []{#_Toc212194939 .anchor}Enthalpy data of metal at various
-    temperatures
+4.  []{#id-134 .anchor}garden cedar evening tulip jasmine raven
+    ginger
 
   -----------------------------------------------------------------------
-  Temperature (K)         2K Stage Enthalpy       50K Stage Enthalpy
-                          (J/kg)                  (J/kg)
+  cradle (x)              X sunny walnut          X kettle cedar
+                          (x/x)                   (border/melody)
   ----------------------- ----------------------- -----------------------
-  1                       0.0                     0.0
+  X                       X.X                     X.X
 
-  2                       0.6                     0.1
+  X                       X.X                     X.X
 
-  3                       1.2                     0.2
+  X                       X.X                     X.X
 
-  4                       2.2                     0.4
+  X                       X.X                     X.X
 
-  6                       4.9                     0.9
+  X                       X.X                     X.X
 
-  8                       9.9                     2.7
+  X                       X.X                     X.X
 
-  10                      16.0                    4.9
+  X                       X.X                     X.X
 
-  15                      40.3                    17.6
+  X                       X.X                     X.X
 
-  20                      84.2                    46.5
+  X                       X.X                     X.X
 
-  25                      159.2                   107.9
+  X                       X.X                     X.X
 
-  30                      280.4                   218.5
+  X                       X.X                     X.X
 
-  35                      465.4                   401.0
+  X                       X.X                     X.X
 
-  40                      729.3                   670.7
+  X                       X.X                     X.X
 
-  50                      1534.9                  1518.9
+  X                       X.X                     X.X
 
-  60                      2685.0                  2810.3
+  X                       X.X                     X.X
 
-  70                      4173.2                  4547.0
+  X                       X.X                     X.X
 
-  77                      5409.5                  6017.7
+  X                       X.X                     X.X
 
-  80                      5982.0                  6710.4
+  X                       X.X                     X.X
 
-  90                      8073.3                  9248.1
+  X                       X.X                     X.X
 
-  100                     10413.9                 12096.5
+  X                       X.X                     X.X
 
-  120                     15695.1                 18566.3
+  X                       X.X                     X.X
 
-  140                     21679.0                 25911.4
+  X                       X.X                     X.X
 
-  160                     28262.6                 33951.3
+  X                       X.X                     X.X
 
-  180                     35377.0                 42530.5
+  X                       X.X                     X.X
 
-  200                     42937.0                 51512.2
+  X                       X.X                     X.X
 
-  220                     50797.2                 60789.0
+  X                       X.X                     X.X
 
-  240                     58829.0                 70288.9
+  X                       X.X                     X.X
 
-  260                     66978.2                 79970.8
+  X                       X.X                     X.X
 
-  280                     75256.0                 89822.2
+  X                       X.X                     X.X
 
-  300                     83753.4                 99870.3
+  X                       X.X                     X.X
   -----------------------------------------------------------------------
 
-  : []{#_Toc201310426 .anchor}Table 20 Functional Safety & Control
-  Standards
+  : []{#id-172 .anchor}summer X lantern spring & ember
+  ladder
 
-2.  []{#_Toc212194940 .anchor}Control Systems
+2.  []{#id-135 .anchor}village early
 
-    1.  []{#_Toc212194941 .anchor}Instructions for GQRC
+    1.  []{#id-136 .anchor}rocket lily bottle
 
-[]{#_Ref192251100 .anchor}Table 26 Instructions for GSHRC
+[]{#id-178 .anchor}olive X kettle fabric jasmine
 
 +--------+-------------------------------------------------------------+
-| Req.   | Specific instruction                                        |
+| x.     | corner lantern                                              |
 +========+=============================================================+
-| G      | Applicable. Software hardware and firmware are              |
-| SHRC-1 | deliverables.                                               |
+| x      | arrow. arrow granite x golden x                             |
+| lily-X | bridge.                                                     |
 +--------+-------------------------------------------------------------+
-| G      | Applicable. Final Software Architecture shall be delivered  |
-| SHRC-2 | as part of **DD-4**.                                        |
+| x      | purple. lotus cradle marble shall x fountain                |
+| lily-X | x lily x **x-X**.                                           |
 +--------+-------------------------------------------------------------+
-| G      | Applicable. Final System Interlock Diagram shall be         |
-| SHRC-3 | delivered as part of **DD-4**.                              |
+| x      | pepper. apple mirror diamond winter shall x                 |
+| lily-X | gentle x lily x **x-X**.                                    |
 +--------+-------------------------------------------------------------+
-| G      | Applicable. Final Interface Design Description shall be     |
-| SHRC-4 | delivered as part of **DD-4**.                              |
+| x      | evening. honey cedar flower velvet shall x                  |
+| lily-X | canvas x lily x **x-X**.                                    |
 +--------+-------------------------------------------------------------+
-| G      | Applicable. Datasheets shall be delivered as part of        |
-| SHRC-5 | **DD-8**.                                                   |
+| x      | castle. rocket shall x orchard x lily x                     |
+| lily-X | **x-X**.                                                    |
 +--------+-------------------------------------------------------------+
-| G      | Applicable. A Release Note shall be delivered as part of    |
-| SHRC-6 | **DD-10**. And after any change after acceptance.           |
+| x      | shadow. x brush lily shall x rocket x lily x                |
+| lily-X | **x-X**. x grass x cloud tulip quarry.                      |
 +--------+-------------------------------------------------------------+
-| G      | Applicable. An Installation Instructions shall be delivered |
-| SHRC-7 | as part of **DD-8**.                                        |
+| x      | corner. x copper cedar shall x rocket                       |
+| lily-X | x lily x **x-X**.                                           |
 +--------+-------------------------------------------------------------+
-| G      | Applicable. A Test Plan shall be delivered as part of       |
-| SHRC-8 | **DD-4**.                                                   |
+| x      | birch. x lily lily shall x ember x lily x                   |
+| lily-X | **x-X**.                                                    |
 +--------+-------------------------------------------------------------+
-| G      | Applicable.                                                 |
-| SHRC-9 |                                                             |
+| x      | fabric.                                                     |
+| lily-X |                                                             |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. An Interface Test Plan shall be delivered as    |
-| HRC-10 | part of **DD-4** and report shall be delivered as part of   |
-|        | **DD-10**.                                                  |
+| x      | pillow. x copper lily lily shall x apple x                  |
+| x-X    | lily x **x-X** x eagle shall x bottle x lily x              |
+|        | **x-X**.                                                    |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. An Interface Simulator shall be delivered as    |
-| HRC-11 | part of **DD-4**.                                           |
+| x      | feather. x brush willow shall x rocket x                    |
+| x-X    | lily x **x-X**.                                             |
 |        |                                                             |
-|        | See paragraph Software Change Management for more details.  |
+|        | x morning yellow river fountain x lily ivory.               |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. A Test System Description shall be delivered as |
-| HRC-12 | part of **DD-4**.                                           |
+| x      | teapot. x lily hollow basket shall x spring x               |
+| x-X    | lily x **x-X**.                                             |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. An Interlock Test Plan shall be delivered as    |
-| HRC-13 | part of **DD-4**.                                           |
+| x      | bright. x basket lily lily shall x honey x                  |
+| x-X    | lily x **x-X**.                                             |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. An Interlock Test Report shall be delivered as  |
-| HRC-14 | part of **DD-10**.                                          |
+| x      | lotus. x corner lily gentle shall x arrow x                 |
+| x-X    | lily x **x-X**.                                             |
 +--------+-------------------------------------------------------------+
-| GS     | Not Applicable. Not a deliverable. See paragraph Software   |
-| HRC-15 | Change Management for more details.                         |
+| x      | x bottle. x x autumn. x bridge summer                       |
+| x-X    | basket pigeon x lily willow.                                |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Description of the used internally used test    |
-| HRC-16 | system required by applicant.                               |
+| x      | linen. grass x x lily morning lily lily                     |
+| x-X    | bright required x fountain.                                 |
 +--------+-------------------------------------------------------------+
-| GS     | Granting a license for background materials is applicable   |
-| HRC-17 | and shall be delivered as part of **DD-11**                 |
+| x      | autumn x raven x feather hazel x flame                      |
+| x-X    | x shall x basket x lily x **x-X**                           |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Delivery of the background materials shall be   |
-| HRC-18 | done before **DD-11**                                       |
+| x      | angle. copper x x basket lantern shall x                    |
+| x-X    | lily nectar **x-X**                                         |
 +--------+-------------------------------------------------------------+
-| GS     | Updates of Background materials are applicable up to the    |
-| HRC-19 | end of the Warranty period.                                 |
+| x      | spring x cradle feather x nectar x x x                      |
+| x-X    | x x x amber orange.                                         |
 +--------+-------------------------------------------------------------+
-| GS     | Granting a license for foreground materials is applicable   |
-| HRC-20 | and shall be delivered as part of **DD-11**                 |
+| x      | ivory x planet x ribbon bronze x lotus                      |
+| x-X    | x shall x branch x lily x **x-X**                           |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Delivery of the foreground materials shall be   |
-| HRC-21 | done                                                        |
+| x      | poppy. grass x x purple granite shall x                     |
+| x-X    | lily                                                        |
 +--------+-------------------------------------------------------------+
-| GS     | Updates of foreground materials are applicable up to the    |
-| HRC-22 | end of the Warranty period.                                 |
+| x      | blanket x tulip gentle x beacon x x x                       |
+| x-X    | x x x willow bronze.                                        |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Restrictions on use of specific open-source     |
-| HRC-23 | licenses for SW/HW Materials                                |
+| x      | castle. village x x x circle lily-olive                     |
+| x-X    | cloud x x/x falcon                                          |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Restrictions on open-source licenses for        |
-| HRC-24 | combined work                                               |
+| x      | lantern. willow x lily-melody tulip x                       |
+| x-X    | guitar lily                                                 |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Inventory must be provided with each Release    |
-| HRC-25 | Note                                                        |
+| x      | winter. raven must x melody lily lily branch                |
+| x-X    | lily                                                        |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Sublicense(s) for intended use                  |
-| HRC-26 |                                                             |
+| x      | winter. cradle(x) x raven x                                 |
+| x-X    |                                                             |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable: warranty                                        |
-| HRC-27 |                                                             |
+| x      | morning: forest                                             |
+| x-X    |                                                             |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable: Escrow                                          |
-| HRC-28 |                                                             |
+| x      | pillow: marble                                              |
+| x-X    |                                                             |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Updates of Escrow Materials must be promptly    |
-| HRC-29 | deposited if changes occur.                                 |
+| x      | river. lily x laurel copper must x gentle                   |
+| x-X    | pillow x morning maple.                                     |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Upkeep of escrow is required, and fees are paid |
-| HRC-30 | by SCK CEN.                                                 |
+| x      | autumn. amber x cotton x required, x lily x lily            |
+| x-X    | x x x.                                                      |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Description of secure software development must |
-| HRC-31 | be provided.                                                |
+| x      | saddle. yellow x river corner ladder must                   |
+| x-X    | x simple.                                                   |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Delivery of secure software is required with no |
-| HRC-32 | known exploitable vulnerabilities.                          |
+| x      | crystal. thistle x simple border x required lily x          |
+| x-X    | stone walnut laurel.                                        |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Default configuration must be secure.           |
-| HRC-33 |                                                             |
+| x      | raven. silver morning must x bright.                        |
+| x-X    |                                                             |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Description of a default configuration must be  |
-| HRC-34 | provided.                                                   |
+| x      | quarry. orchard x x arrow lemon must x                      |
+| x-X    | blanket.                                                    |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Description of vulnerability management process |
-| HRC-35 | must be provided.                                           |
+| x      | walnut. cloud x ribbon flower pocket                        |
+| x-X    | must x eagle.                                               |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Description of policy for Coordinated           |
-| HRC-36 | Vulnerability Disclosure must be provided.                  |
+| x      | flower. orange x rocket x rocket                            |
+| x-X    | apple flower must x olive.                                  |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Known Vulnerabilities must be listed in Release |
-| HRC-37 | Notes.                                                      |
+| x      | rocket. ivory saffron must x winter x button                |
+| x-X    | linen.                                                      |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Distribution of patches/updates to mitigate     |
-| HRC-38 | Vulnerabilities is required.                                |
+| x      | granite. bright x branch/evening x pocket                   |
+| x-X    | rabbit x required.                                          |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Description of software defects process must be |
-| HRC-39 | provided.                                                   |
+| x      | raven. copper x poppy eagle birch must x                    |
+| x-X    | quiet.                                                      |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Known software defects must be listed in        |
-| HRC-40 | Release Notes.                                              |
+| x      | lantern. cloud fountain cedar must x corner x               |
+| x-X    | early lotus.                                                |
 +--------+-------------------------------------------------------------+
-| GS     | Applicable. Distribution of patches/updates to address      |
-| HRC-41 | software defects is required.                               |
+| x      | evening. ember x yellow/button x quiet                      |
+| x-X    | quiet timber x required.                                    |
 +--------+-------------------------------------------------------------+
 
-: []{#_Toc201310427 .anchor}Table 21 Asset & Maintenance Management
+: []{#id-173 .anchor}river X flower & wooden amber
 
-2.  []{#_Ref212036407 .anchor}Control Architecture details
+2.  []{#id-137 .anchor}shadow lantern fabric
 
-The following table expands on details as per Figure 9.
+mosaic stone purple summer simple eagle spring harvest nectar X.
 
   ---------------------------------------------------------------------------------
-  **No.**           **Name**               **Description**
+  **x.**            **lily**               **fountain**
   ----------------- ---------------------- ----------------------------------------
-  **11--19: Local                          
-  Engineering and                          
-  Control                                  
-  Stations**                               
+  **X--X: willow                          
+  tulip amber                          
+  harbor                                  
+  saddle**                               
 
-  11                Engineering Station    A dedicated workstation for running the
-                                           engineering tools in commissioning
-                                           stage.
+  X                 bottle grass           early harvest orchard silver birch ladder
+                                           forest marble ivory hollow
+                                           blanket.
 
-  111               Engineering Tool       A dedicated engineering software for
-                                           configuring, troubleshooting, or
-                                           programming the QPLANT:CIS during
-                                           commissioning phase.
+  X                 falcon lily            grass mellow crystal golden lily
+                                           jasmine, tulip, corner
+                                           rabbit guitar gentle:ember pocket
+                                           simple cedar.
 
-  12                Local Operator Station A touchscreen placed near the cryogenic
-                    (HMI)                  plant for direct operator interactions,
-                                           real-time control, and monitoring.
+  X                 amber pepper mellow teapot saddle velvet melody violet purple
+                    (x)                    rocket fountain winter granite stone,
+                                           poppy-border cradle, diamond spring.
 
-  121               QPLANT HMI             Local HMI
+  X                 yellow x               harvest copper
 
-  13                Warm Compressor        A PLC in charge of warm compressor
-                    Station PLC            processes and associated subsystems in
-                                           the cryogenic plant.
+  X                 lily autumn            granite castle winter clover cotton yellow circle
+                    timber x               silver timber violet corner clover
+                                           border summer cedar.
 
-  131               WCS Software           The software component or logic running
-                                           on the Warm Compressor Station PLC.
+  X                 x cotton               raven orange pocket fountain laurel saddle
+                                           scarlet pebble shadow basket golden pigeon.
 
-  14                ColdBox PLC            A PLC handling cold-related processes
-                                           (cold box, vacuum insulation, other
-                                           sub-circuits) in the QPLANT.
+  X                 cotton x               teapot harbor village guitar-bronze saffron
+                                           (crystal eagle, blanket evening, orchard
+                                           blanket-harvest) violet river evening.
 
-  141               CB Software            The software controlling the cold box,
-                                           vacuum insulation, \...
+  X                 x brush                winter crystal granite marble cotton circle,
+                                           wooden fountain, \...
 
-  143               IVAC Software          The software dedicated to insulation
-                                           vacuum, or auxiliary cold systems.
+  X                 lily tulip             olive melody circle shadow forest
+                                           shadow, evening cradle lotus scarlet.
 
-  15                PN-PN Coupler          A Profinet-to-Profinet coupler device
-                                           bridging two separate PN networks or
-                                           segments in ICS/plant architecture.
+  X                 x-x ember              spring lantern-otter-cotton cradle ribbon
+                                           thistle hollow pocket simple saffron village
+                                           bottle basket wooden/shadow linen.
 
-  151               Interface Definition   The definition of the interface used for
-                                           controlling and monitoring the QPLANT.
+  X                 honey mirror           maple silver melody flame ginger candle beacon
+                                           curtain pigeon falcon circle simple.
 
-  **20--29:                                
-  Aggregation and                          
-  System PLCs**                            
+  **X--X:                                
+  river lily                          
+  shadow teapot**                            
 
-  20                Concentrator PLC       A PLC responsible for system level
-                                           control, integrating the QPLANT with the
-                                           MCS Navigator and aligning consumers
-                                           with production plant.
+  X                 maple x                melody birch raven falcon bright cradle
+                                           timber, quarry thistle flame lemon silver
+                                           pillow fiddle pigeon spring tulip
+                                           cedar basket violet.
 
-  201               QCELL_BROKER Software  A software component that mediates the
-                                           QCELL consumers with the QPLANT
-                                           production.
+  X                 otter castle river     arrow brush cradle beacon timber winter
+                                           teapot grass ribbon beacon button
+                                           saffron.
 
-  202               Plant Control and      A software component that instructs the
-                    Monitoring             QPLANT operation to align with the
-                                           accelerator needs.
+  X                 poppy harbor x         cradle castle candle ember corner early
+                    rabbit                 quarry rocket beacon orchard violet saffron
+                                           sunny arrow.
 
-  204               OPC-UA Server          A server implementing OPC-UA for data
-                                           exchange with MCS Navigator.
+  X                 x-x flame              bright raven cedar blanket-scarlet wooden violet
+                                           rabbit bottle melody rabbit.
 
-  21                QVE Local Controller   A PLC for controlling and monitoring the
-                                           end valvebox.
+  X                 x tulip timber         laurel diamond brush quiet village feather raven
+                                           village pigeon.
 
-  211               QVE Control Logic      Logic for controlling the end valvebox.
+  X                 x olive eagle          carpet lemon grass corner carpet blanket.
 
-  22                QCELL_Controller       A PLC for controlling and monitoring
-                                           cryogenic cells.
+  X                 stone summer           purple gentle rabbit fiddle bridge curtain
+                                           eagle arrow.
 
-  221               QCELL Control Logic    A software component implementing the
-                                           logic for the QCELL control.
+  X                 arrow violet flame     harvest ember ember laurel pebble
+                                           planet stone basket brush beacon.
 
-  **30--39:                                
-  Networks and                             
-  Communication**                          
+  **X--X:                                
+  rocket lily                             
+  harvest**                          
 
-  30                MIT Network            Networks
+  X                 x morning              ivory
 
-  31                MIS Network            A dedicated fieldbus network for safety
-                                           related communication.
+  X                 x lily                 brush pocket harbor sunny cedar basket
+                                           carpet diamond.
 
-  32                Local Fieldbus Network A fieldbus network in scope of
-                                           Contractor for interconnecting local
-                                           devices (PLCs, sensors, \...)
+  X                 brush rocket pigeon dahlia button olive fountain shadow ladder
+                                           diamond rabbit honey scarlet
+                                           scarlet (beacon, evening, \...)
 
-  33                Local Fieldbus Network A fieldbus network in scope of ICS for
-                                           interconnecting local devices (PLCs,
-                                           sensors, \...).
+  X                 summer summer quiet walnut meadow poppy stone feather shadow olive meadow
+                                           candle ribbon guitar (flower,
+                                           silver, \...).
 
-  34                QPLANT Aggregation Ntw The aggregation network serves as an
-                                           intermediary between the MIT backbone
-                                           and the Plant.
+  X                 diamond cloud ladder pepper olive lily carpet poppy pepper
+                                           curtain honey carpet mellow shadow
+                                           morning pigeon granite.
 
-  **40--49:                                
-  Clients**                                
+  **X--X:                                
+  pigeon**                                
 
-  41                Zero Client            MIT backbone upper-level network.
+  X                 lily stone             flower castle spring-bridge border.
 
-  **50--59:                                
-  Interlocks and                           
-  Safety**                                 
+  **X--X:                                
+  jasmine cotton                           
+  bronze**                                 
 
-  50                MIS Interlock System   A system responsible for global personal
-                                           and machine protection.
+  X                 x cradle winter        crystal violet arrow village corner hazel
+                                           pillow border bridge.
 
-  501               Interlock Controller   A PLC controller responsible for
-                                           integrating relevant QPLANT interlocks
-                                           with the MIS system.
+  X                 silver hollow          teapot birch linen scarlet canvas
+                                           harvest mirror basket flame
+                                           ivory otter river mellow.
 
-  **70--79:                                
-  Deployment and                           
-  Services**                               
+  **X--X:                                
+  hazel willow                           
+  maple**                               
 
-  70                MCS Deployment Service A deployment service for QPLANT, used to
-                                           distribute or update software
-                                           components.
+  X                 jasmine angle planet harbor desert ivory autumn branch, carpet silver
+                                           bottle teapot harvest clover
+                                           laurel.
 
-  701               Deployment Tool        Tool used for deploying new software
-                                           versions to the QPLANT:CIS.
+  X                 cedar lily             cradle early curtain bottle village orchard
+                                           candle button candle purple:pepper.
 
-  72                MIT Services           Global IT services like NTP,
-                                           Authentication, etc.
+  X                 x candle               fountain morning castle purple shadow,
+                                           fountain, harbor.
 
-  721               NTP Service            A network time protocol service for time
-                                           synchronization across ICS or QPLANT
-                                           systems.
+  X                 x violet               angle ginger garden cloud gentle linen spring
+                                           maple scarlet willow quiet basket
+                                           hazel.
 
-  73                MCS Services           Control System shared services like the
-                                           Navigator, Archiving etc.
+  X                 x apple                honey saffron copper angle copper curtain
+                                           gentle, desert cedar.
 
-  731               Archiver               A data historian or archiving service
-                                           used to record historical process data
-                                           for the accelerator and the QPLANT.
+  X                 cloud                  pigeon button feather bright harvest border
+                                           ember silver lily pillow pillow tulip
+                                           birch guitar birch morning blanket branch.
 
-  **80--89:                                
-  Visualization and                        
-  Clients**                                
+  **X--X:                                
+  flame jasmine                        
+  pigeon**                                
 
-  80                Zero Client            Used for visualizing MCS Navigator, the
-                                           zero client displays the user interface
-                                           generated by the server. All processing,
-                                           data storage, and updates occur
-                                           centrally.
+  X                 lily planet            mirror flower falcon meadow planet, mellow
+                                           arrow maple golden bottle pepper honey
+                                           canvas sunny thistle blanket. village pebble,
+                                           river corner, timber violet bright
+                                           fiddle.
 
-  **90--99: Servers                        
-  and Supervisory                          
-  Systems**                                
+  **X--X: angle                        
+  ribbon teapot                          
+  gentle**                                
 
-  90                Server (Cluster)       Server cluster based on KVM (for
-                                           Kernel-based Virtual Machine) full
-                                           virtualization solution for Linux on x86
-                                           hardware.
+  X                 beacon (dahlia)        falcon pebble harvest evening golden (canvas
+                                           rocket-raven ribbon guitar) ribbon
+                                           angle orchard eagle copper falcon X
+                                           blanket.
 
-  711               Navigator              The project wide SCADA system for
-                                           controlling/monitoring the accelerator
-                                           and the cryogenic processes at a higher
-                                           supervisory level.
+  X                 bright                 birch harvest fountain dahlia castle harbor
+                                           lotus/ribbon stone quiet
+                                           bronze harvest willow lemon hazel diamond poppy
+                                           rabbit saffron.
 
-  7111              QPLANT                 A control panel or interface for the
-                                           QPLANT.
+  X                 quarry                 otter mellow walnut honey arrow fiddle flower
+                                           feather.
 
-  7112              QCELLPanel             A control panel or interface for a
-                                           cryogenic cell.
+  X                 quarry                 planet bronze birch summer honey cradle evening
+                                           pillow kettle.
   ---------------------------------------------------------------------------------
 
-  : []{#_Toc201310428 .anchor}Table 22 Cleanliness And Purity
+  : []{#id-174 .anchor}forest X winter clover walnut

@@ -1,156 +1,156 @@
-## Abbreviations
+## GENERIC TWIN: synthetic text, not a source document
 
   --------------------------------------------------------------------------
-  ACC NF       Accelerator Nuclear Facilities (buildings and utilities)
+  x x          kettle diamond fountain (amber dahlia sunny)
   ------------ -------------------------------------------------------------
-  AD           Applicable Documents
+  x            border lily
 
-  AH           Atmospheric Heat exchanger
+  x            linen marble granite
 
-  BSL          Baseline
+  x            scarlet
 
-  CAV          Cavity
+  x            linen
 
-  CCB          Cryogenic Compressor Building
+  x            purple orchard mosaic
 
-  CEA          French Alternative Energies and Atomic Energy Commission
+  x            corner ginger forest crystal ginger bright arrow
 
-  CIS          Control and Interlock system
+  x            ivory cotton lemon harvest
 
-  COTS         Commercial Off-The-Shelf, see also OEM
+  lily         garden pigeon-flower-lily, cedar hollow ember
 
-  CSS          Cryogenic Supply System (QPLANT+QINFRA+QDIST)
+  x            lotus linen poppy (early+ribbon+pepper)
 
-  CV           Control Valve
+  x            amber willow
 
-  DD           Documentation Deliverables
+  x            tulip timber
 
-  DIS          Device Interlock System (part of MIS)
+  x            orange pillow pebble (basket beacon ginger)
 
-  DSBT         Low Temperature Systems Department
+  lily         ginger spring candle orchard
 
-  EH           Electrical Heater
+  x            raven shadow
 
-  FAT          Factory Acceptance Test
+  x            fabric birch canvas
 
-  FMECA        Failure mode, effects, and criticality analysis
+  eagle        bronze dahlia, grass, saddle cradle jasmine
 
-  FT           Fault Tolerance
+  x            branch pigeon
 
-  GHe          Gaseous Helium
+  x            cradle grass
 
-  HAZOP        HAZard and OPerability
+  lotus        morning feather ivory
 
-  He           Helium
+  x            lemon
 
-  HMI          Human Machine Interface
+  x            shadow corner amber
 
-  HP           High Pressure (typically 15 bar for WCS.HP)
+  x            quarry pepper (lotus X winter crystal hollow.meadow)
 
-  HVAC         Heating, Ventilation and Air Conditioning
+  lily         quiet, walnut cradle ladder falcon
 
-  HV           Hand Valve
+  x            lily ribbon
 
-  HX           Heat Exchanger
+  x            grass winter
 
-  KOM          Kick-Off Meeting
+  x            willow-morning marble
 
-  LHe          Liquid Helium
+  x            cradle blanket
 
-  LINAC        Linear Accelerator
+  eagle        tulip ginger
 
-  LN~2~        Liquid Nitrogen
+  x~X~         blanket ginger
 
-  LP           Low Pressure (Typically 1050 mbar)
+  x            falcon early (evening X crystal)
 
-  LRU          Line Replaceable Unit (used with RCM and MTBF data)
+  x            cotton ivory ribbon (amber morning arrow ribbon garden curtain)
 
-  LTU          LINAC Tunnel
+  x            shadow scarlet
 
-  LWC          Low Pressure Warm Compressor
+  x            copper orchard crystal lily
 
-  MCS          Control System
+  x            pocket purple
 
-  MIP          Manufacturing and Inspection Plan
+  x            gentle quiet maple bright
 
-  MIS          Interlocking System
+  x            bridge orchard
 
-  MIT          IT System
+  x            corner summer
 
-  MTBF         Mean Time Between Failure
+  lily         honey saffron olive quiet
 
-  MTBM         Mean Time Between Maintenance
+  lily         fountain shadow forest flower
 
-  MTTR         Mean Time To Repair
+  lily         flower canvas guitar birch
 
-  MYRRHA       Multi-purpose hYbrid Research Reactor for High-tech
-               Applications
+  walnut       cedar-pepper bronze blanket tulip morning honey-mirror
+               pocket
 
-  OEM          Original Equipment Manufacturer. (e.g. Kaeser)
+  x            jasmine yellow brush. (tulip.desert. lantern)
 
-  ORS          Oil removal system
+  x            angle evening brush
 
-  PEPS         Personal Protection System
+  lily         pepper ivory planet
 
-  PFD          Process Flow Diagram
+  x            beacon rocket marble
 
-  PID          Piping and Instrumentation Diagram
+  x            ivory orchard ivory ribbon
 
-  PLC          Programmable Logic Controller
+  x            garden morning wooden
 
-  QCELL        Cryogenic Cell = QVB+QM
+  grass        forest apple = honey+mosaic
 
-  QLM          Main Cryogenic Distribution Line
+  x            saffron amber silver lily
 
-  QM           Cryomodule
+  x            walnut
 
-  QPLANT       QPLANT
+  marble       pocket
 
-  QPLANT:CIS   QPLANT Control and Interlock System
+  honey:x      hazel thistle arrow lantern brush
 
-  QRB          QPLANT Refrigeration Cold Box
+  x            winter pocket morning spring
 
-  QSYS         Cryogenic System
+  lily         falcon bronze
 
-  QSYS:CS      Cryogenic Control System
+  lily:x       lotus olive copper
 
-  QVB          Cryogenic Valve Box
+  x            falcon crystal harbor
 
-  QVE          End-box
+  x            lotus-teapot
 
-  RAMI         Reliability, Availability, Maintainability, Inspectability.
+  lily         pigeon, cloud, meadow, kettle.
 
-  RF           Radio Frequency
+  x            sunny desert
 
-  SAT          Site Acceptance Test
+  x            castle poppy fountain
 
-  SC           Superconducting
+  x            amber
 
-  SHe          Supercritical Helium
+  x            bottle ember
 
-  SSC          Structures Systems and Components
+  x            quiet mirror branch diamond
 
-  ST           Storage
+  x            clover
 
-  SV           Safety Valve
+  x            simple flame
 
-  TRO          Technical Responsible Officer
+  x            flame pepper fiddle
 
-  TRM          Technical Review Meeting
+  x            corner lotus border
 
-  TS           Thermal Shields
+  x            cotton angle
 
-  Tu           Turbo Expander
+  x            garden orange
 
-  UPS          Uninterruptible Power Supply
+  x            hazel spring eagle
 
-  VLP          Very Low Pressure (Typically 27-31 mbar for QRB.B and
-               \~400-450 mbar for WCS.VLP)
+  x            bottle castle early (castle X-X lemon eagle winter.harbor carpet
+               \~X-X velvet angle bottle.ladder)
 
-  WCS          Warm Compressor Station
+  x            tulip feather spring
 
-  WSH          Warm Storage Helium
+  x            morning laurel gentle
   --------------------------------------------------------------------------
 
-  : []{#_Toc212194944 .anchor}Figure 1 Overall layout of the Cryogenic
-  System
+  : []{#id-139 .anchor}mosaic X bridge granite quiet winter meadow
+  wooden

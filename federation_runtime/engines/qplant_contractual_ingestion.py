@@ -15,6 +15,9 @@ import yaml
 
 DEFAULT_SOURCES = [Path("Book_Master.md"), Path("VCR_Requirements.md"), Path("VCR_Summary.md")]
 REQ_PATTERN = re.compile(r"^\s*(?P<number>\d{1,4})\.\s+(?P<text>.+)")
+# Public copies are generic twins (tools/generic_text_twin.py). They exercise this engine; they are not
+# contract evidence. Pass the private originals with --source for a contractual run.
+GENERIC_MARKER = "GENERIC TWIN"
 SHALL_PATTERN = re.compile(r"\b(shall|must|required|contractor shall|system shall)\b", re.IGNORECASE)
 
 
@@ -24,6 +27,12 @@ class SourceRecord:
     sha256: str
     size_bytes: int
     requirement_count: int
+    source_class: str
+
+
+def source_class(path: Path) -> str:
+    with path.open(encoding="utf-8", errors="replace") as handle:
+        return "generic_twin" if GENERIC_MARKER in handle.read(2000) else "source"
 
 
 def sha256(path: Path) -> str:
@@ -39,6 +48,7 @@ def extract_requirements(path: Path) -> list[dict[str, Any]]:
     if not path.exists():
         return requirements
     lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
+    lock = "generic_twin_not_contractual" if source_class(path) == "generic_twin" else "locked_source_not_reinterpreted"
     for line_number, line in enumerate(lines, start=1):
         match = REQ_PATTERN.match(line)
         if not match or not SHALL_PATTERN.search(match.group("text")):
@@ -52,7 +62,7 @@ def extract_requirements(path: Path) -> list[dict[str, Any]]:
                 "source_requirement_number": match.group("number"),
                 "statement": match.group("text").strip(),
                 "trace_marker": f"{path}:{line_number}",
-                "baseline_lock": "locked_source_not_reinterpreted",
+                "baseline_lock": lock,
             }
         )
     return requirements
@@ -91,7 +101,7 @@ def ingest(sources: list[Path], docs_baseline: Path, docs_rtm: Path, output_dir:
             continue
         extracted = extract_requirements(source)
         requirements.extend(extracted)
-        source_records.append(SourceRecord(source, sha256(source), source.stat().st_size, len(extracted)))
+        source_records.append(SourceRecord(source, sha256(source), source.stat().st_size, len(extracted), source_class(source)))
 
     manifest = {
         "phase": "Phase 0",
