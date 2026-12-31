@@ -1,115 +1,115 @@
-    1.  []{#_Toc202536091 .anchor}Performance Requirements
+    1.  []{#id-22 .anchor}jasmine tulip (GENERIC TWIN: synthetic text, not a source document)
 
-25. The QPLANT shall be sized for the following two Design Points:
+25. hollow meadow shall summer diamond blanket bottle teapot cedar purple ember:
 
-    a.  Nominal Design Point: operational scenario "2K operation" with
-        30 QCELLs.
+    a.  bronze winter marble: basket golden "X summer" river
+        X brush.
 
-    b.  Minimal Design Point: operational scenario "2K standby" with 24
-        QCELLs.
+    b.  tulip pepper lemon: quiet crystal "X yellow" laurel X
+        scarlet.
 
-26. The QPLANT shall be designed for the heat loads defined in Table 3.
+26. rabbit maple shall scarlet crystal basket forest orange feather quiet eagle summer X.
 
 +------------+------+------+------+-------+-------+---------+-------+
-| O          | Is   |      | No   |       |       |         | Indic |
-| perational | othe |      | n-Is |       |       |         | ative |
-| Scenario   | rmal |      | othe |       |       |         | E     |
-|            | Heat |      | rmal |       |       |         | quiv. |
-|            | L    |      | Heat |       |       |         | Ref   |
-|            | oads |      | Lo   |       |       |         | riger |
-|            | \    |      | ads\ |       |       |         | ation |
-|            | [W\] |      | \    |       |       |         | Po    |
-|            |      |      | [W\] |       |       |         | wer,\ |
-|            |      |      |      |       |       |         | \[**W |
+| x          | x    |      | x    |       |       |         | otter |
+| dahlia     | lily |      | x-x  |       |       |         | poppy |
+| rabbit     | lily |      | lily |       |       |         | x     |
+|            | lily |      | lily |       |       |         | lily. |
+|            | x    |      | lily |       |       |         | x     |
+|            | lily |      | x    |       |       |         | cedar |
+|            | \    |      | x\   |       |       |         | grass |
+|            | [x\] |      | \    |       |       |         | x     |
+|            |      |      | [x\] |       |       |         | x,\   |
+|            |      |      |      |       |       |         | \[**x |
 |            |      |      |      |       |       |         | @     |
-|            |      |      |      |       |       |         | 4.5   |
-|            |      |      |      |       |       |         | K**\] |
+|            |      |      |      |       |       |         | X.X   |
+|            |      |      |      |       |       |         | x**\] |
 +============+======+======+======+=======+=======+=========+=======+
-|            | Bath | Bath | VLP  | SHe   | TS    | Mass    |       |
-|            | at   | at   | re   | s     | (40   | Flow    |       |
-|            | 2K   | 4K   | turn | upply | -60K) | (g/s)   |       |
-|            | (q~C | (q~C | line | line  |       | for     |       |
-|            | AV~) | AV~) |      |       | (q    | c       |       |
-|            |      |      | 3    | 4.5K  | ~TS~+ | ouplers |       |
-|            |      |      | .5K- | (q    | qI    | 4       |       |
-|            |      |      | 3.7K | I~A~) | ~E~ + | .5-300K |       |
-|            |      |      | (qI  |       | q     | (       |       |
-|            |      |      | ~B~) |       | I~D~) | q~CPL~) |       |
+|            | lily | lily | x    | x     | x     | lily    |       |
+|            | x    | x    | x    | x     | (X    | lily    |       |
+|            | X    | X    | lily | poppy | -X)   | (x/x)   |       |
+|            | (x~x | (x~x | lily | lily  |       | x       |       |
+|            | x~)  | x~)  |      |       | (x    | x       |       |
+|            |      |      | X    | X.X   | ~x~+  | ember   |       |
+|            |      |      | .X-  | (x    | x     | X       |       |
+|            |      |      | X.X  | x~x~) | ~x~ + | .X-X    |       |
+|            |      |      | (x   |       | x     | (       |       |
+|            |      |      | ~x~) |       | x~x~) | x~x~)   |       |
 +------------+------+------+------+-------+-------+---------+-------+
-|            |      |      | Q    | QRB.A | Q     | QRB.W   |       |
-|            |      |      | RB.B |       | RB.D, | (via    |       |
-|            |      |      |      |       | QRB.E | QI      |       |
-|            |      |      |      |       |       | NFRA.W) |       |
+|            |      |      | x    | x.x   | x     | x.x     |       |
+|            |      |      | x.x  |       | x.x,  | (x      |       |
+|            |      |      |      |       | x.x   | x       |       |
+|            |      |      |      |       |       | lily.x) |       |
 +------------+------+------+------+-------+-------+---------+-------+
-| 2K         | 900  | 0    | 40   | 20    | 8600  | 2       | 3430  |
-| Operation  |      |      |      |       |       |         |       |
-| for 30QM:  |      |      |      |       |       |         |       |
+| X          | X    | X    | X    | X     | X     | X       | X     |
+| pepper     |      |      |      |       |       |         |       |
+| x X:       |      |      |      |       |       |         |       |
 |            |      |      |      |       |       |         |       |
-| Nominal    |      |      |      |       |       |         |       |
-| Design     |      |      |      |       |       |         |       |
-| Point      |      |      |      |       |       |         |       |
+| ginger     |      |      |      |       |       |         |       |
+| apple      |      |      |      |       |       |         |       |
+| honey      |      |      |      |       |       |         |       |
 +------------+------+------+------+-------+-------+---------+-------+
-| 2K Standby | 340  | 0    | 30   | 10    | 5100  | 1       | 1490  |
-| for 24QM:  |      |      |      |       |       |         |       |
+| X corner   | X    | X    | X    | X     | X     | X       | X     |
+| x X:       |      |      |      |       |       |         |       |
 |            |      |      |      |       |       |         |       |
-| Minimal    |      |      |      |       |       |         |       |
-| Design     |      |      |      |       |       |         |       |
-| Point      |      |      |      |       |       |         |       |
+| laurel     |      |      |      |       |       |         |       |
+| apple      |      |      |      |       |       |         |       |
+| honey      |      |      |      |       |       |         |       |
 +------------+------+------+------+-------+-------+---------+-------+
-| 4.5K       | 0    | 560  | 0    | 11    | 8600  | 2       | 1640  |
-| Standby    |      |      |      |       |       |         |       |
-| for 30 QM  |      |      |      |       |       |         |       |
+| X.X        | X    | X    | X    | X     | X     | X       | X     |
+| laurel     |      |      |      |       |       |         |       |
+| x X x      |      |      |      |       |       |         |       |
 +------------+------+------+------+-------+-------+---------+-------+
-| TS Standby | \~0  | \~0  | \~0  | \~0   | 8600  | \~1     | 720   |
-| for 30QM   |      |      |      |       |       | (40     |       |
-|            |      |      |      |       |       | k-300k) |       |
+| x orchard  | \~X  | \~X  | \~X  | \~X   | X     | \~X     | X     |
+| x X        |      |      |      |       |       | (X      |       |
+|            |      |      |      |       |       | x-X)    |       |
 +------------+------+------+------+-------+-------+---------+-------+
 
-: []{#_Ref200099216 .anchor}Figure 5 QPLANT - Control and Interlock
-related systems
+: []{#id-143 .anchor}pillow X border - summer poppy maple
+angle shadow
 
-27. The QPLANT shall support the fluid conditions at the QRB interface
-    for HP-A, VLP-B and CPLR-W listed in Table 4.
+27. olive laurel shall violet meadow fabric tulip lotus castle pebble silver
+    wooden gentle-shadow, grass-rabbit gentle hollow-marble orange cloud copper X.
 
-28. For the Thermal Shield circuits (QRB.D and QRB.E) the Contractor
-    shall optimize the mass flow, temperatures, and pressures to improve
-    the overall efficiency or capital investment. The respective values
-    listed in in Table 4 are the only indicative values.
+28. crystal diamond laurel morning clover (nectar.rocket simple autumn.simple) falcon nectar
+    shall lantern laurel diamond ivory, laurel, morning bottle simple pigeon
+    birch kettle hazel ivory morning spring. melody orange ribbon
+    birch copper walnut silver X hazel mosaic mirror ginger morning.
 
-    In the offer, the Applicant shall indicate the temperatures, and
-    pressures of the Thermal Shield circuits.
+    silver guitar marble, violet copper shall mirror morning marble, bridge
+    flower amber orange kettle fiddle timber.
 
   ------------------------------------------------------------------------
-  Interface QRB High       Very Low    Coupler     TS Supply   TS Return
-                Pressure   Pressure    Return      -- QRB.D    -- QRB.E
-                (HP) --    (VLP) --    (CPLR) --               
-                QRB.A      QRB.B       QRB.W                   
+  pepper x lily            lily x      carpet      x lemon     harvest mellow
+                early      lemon       garden      -- x.x      -- pillow.mellow
+                (x) --     (x) --      (pepper) --               
+                x.x        x.x         feather.pepper                   
   ------------- ---------- ----------- ----------- ----------- -----------
-  Operating                                                    
-  Scenario: 2 K                                                
-  Operation                                                    
+  copper                                                    
+  ribbon: X desert                                                
+  quarry                                                    
 
-  Pressure      ≥ 3.0      ≤ 0.026     \~ 1.1      \~ 14.0     \~ 13.0
-  (bar)                                                        
+  violet        ≥ X.X      ≤ X.X       \~ X.X      \~ X.X      \~ X.X
+  (pepper)                                                        
 
-  Temperature   ≤ 4.5      ≥ 3.5       300         ≤ 40        ≤ 60
+  corner        ≤ X.X      ≥ X.X       X           ≤ X         ≤ X
   (K)                                                          
 
-  Mass Flow     ≥ 47       ≥ 45        ≥ 2         81          81
-  Rate (g/s)                                                   
+  lily lily     ≥ X        ≥ X         ≥ X         X           X
+  bronze (nectar/cedar)                                                   
 
-  Operating                                                    
-  Scenario: 2 K                                                
-  Standby                                                      
+  copper                                                    
+  ribbon: X desert                                                
+  melody                                                      
 
-  Pressure      ≥ 3.0      ≤ 0.029     \~ 1.1      \~ 14.0     \~ 13.0 
-  (bar)                                                        
+  beacon        ≥ X.X      ≤ X.X       \~ X.X      \~ X.X      \~ X.X 
+  (pepper)                                                        
 
-  Temperature   ≤ 4.5      ≥ 4.2       300         ≤ 40        ≤ 60
+  lily          ≤ X.X      ≥ X.X       X           ≤ X         ≤ X
   (K)                                                          
 
-  Mass Flow     18         17          1           48          48
-  Rate (g/s)                                                   
+  lily lily     X          X           X           X           X
+  bronze (nectar/cedar)                                                   
   ------------------------------------------------------------------------
 
-  : []{#_Ref192158138 .anchor}Table 2 Operational Scenarios
+  : []{#id-154 .anchor}saddle X diamond wooden

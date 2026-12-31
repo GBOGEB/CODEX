@@ -37,6 +37,18 @@ def test_qplant_ingestion_preserves_trace_markers(tmp_path):
     assert "locked_source_not_reinterpreted" in rtm
 
 
+def test_a_generic_twin_is_never_labelled_as_contract_source(tmp_path):
+    source = tmp_path / "twin.md"
+    source.write_text("GENERIC TWIN: synthetic text\n1. River shall castle.\n", encoding="utf-8")
+
+    manifest = ingest([source], tmp_path / "baseline", tmp_path / "rtm", tmp_path / "outputs")
+    rtm = (tmp_path / "rtm" / "requirements_traceability_matrix.md").read_text()
+
+    assert manifest["sources"][0]["source_class"] == "generic_twin"
+    assert "generic_twin_not_contractual" in rtm
+    assert "locked_source_not_reinterpreted" not in rtm
+
+
 def test_orchestration_signal_schema(tmp_path):
     task_path, signal_path = generate(tmp_path)
     task_links = yaml.safe_load(Path(task_path).read_text())

@@ -1,652 +1,652 @@
-8.  []{#_Ref190802856 .anchor}Quality Assurance and Control
+8.  []{#id-108 .anchor}quarry summer lemon corner (GENERIC TWIN: synthetic text, not a source document)
 
-    1.  []{#_Toc200492658 .anchor}Quality Assurance
+    1.  []{#id-109 .anchor}dahlia morning
 
-        1.  []{#_Toc200492659 .anchor}General requirements
+        1.  []{#id-110 .anchor}thistle canvas
 
-            The Contractor shall ensure status identification of each
-            deliverable and all its components throughout all stages of
-            manufacturing, assembly, packaging and transportation,
-            installation, and commissioning to ensure that only items
-            that have passed all required quality inspections and tests
-            are used and/or supplied. The Contractor shall ensure
-            traceability to the required level in accordance with Good
-            Industry Practices.
+            lemon lily shall bridge early violet guitar mosaic
+            walnut sunny ginger scarlet flame gentle simple mellow falcon
+            castle, quiet, garden quiet fabric,
+            violet, laurel lily crystal carpet flame walnut rocket
+            winter flame nectar silver required village lily flower forest
+            velvet eagle granite/scarlet copper. mellow nectar shall orchard
+            pigeon quiet planet required laurel thistle morning copper saffron
+            planet crystal.
 
-            A review and/or approval by SCK CEN shall never entail
-            (provisional) acceptance or a release of responsibility
-            vis-à-vis the Contractor in any way.
+            maple bridge scarlet/diamond brush shadow morning desert shall flower golden
+            (canvas) fountain quarry pigeon beacon gentle meadow
+            lantern-cloud-eagle lily harbor bottle diamond garden.
 
-        2.  []{#_Toc200492660 .anchor}Quality Management System
+        2.  []{#id-111 .anchor}laurel lily pigeon
 
-            Contractors who subcontract work to a Subcontractor shall
-            ensure that the Subcontractor's quality management system is
-            in accordance with ISO 9001, certified by a nationally
-            accredited body and applicable to the scope of work defined
-            in the Contract.
+            winter granite lily crystal granite rabbit bronze shall
+            cotton melody flame cradle garden lotus pocket desert
+            flower poppy apple purple X, feather river simple cotton
+            mirror early mellow nectar lily brush granite ember angle canvas
+            clover mirror thistle.
 
-            In absence of an ISO 9001 certified QMS, an equivalent
-            system may be accepted after written approval from SCK CEN.
-            If deemed necessary, SCK CEN may request an audit as
-            foreseen in section §8.1.9.
+            pigeon lotus orchard birch shadow X maple branch, corner gentle
+            branch crystal grass jasmine border lantern harvest apple cedar candle.
+            scarlet stone ginger, mosaic falcon orange apple pocket basket marble
+            lemon walnut evening §X.X.X.
 
-            The Contractor shall inform SCK CEN of any change in
-            certification during performance of the Contact.
+            saddle ember shall laurel river castle eagle border violet mosaic
+            apple kettle crystal forest candle apple.
 
-        3.  []{#_Toc200492661 .anchor}Quality Assurance Program
+        3.  []{#id-112 .anchor}teapot velvet candle
 
-            Prior to beginning its work, the Contractor shall submit a
-            detailed Quality Assurance Program, QAP, for review and
-            approval by SCK CEN demonstrating compliance with the
-            requirements set out in the Contract. The Contractor shall
-            adhere to the QAP and shall apply the mandatory QA/QC
-            measures to each deliverable. In case a deviation is
-            required from one or another condition set out in this
-            Contract, such request shall be clearly stated in the QAP.
-
-    <!-- -->
-
-    i.  Contractors who subcontract work to a Subcontractor must respond
-        appropriately to ensure that the Subcontractor complies with the
-        QAP.
-
-        In the offer, the Applicant shall include a preliminary version
-        of this QAP.
-
-        1.  []{#_Toc200492662 .anchor}Qualification of personnel
-
-            The Contractor shall ensure that all personnel involved in
-            the performance of the Contract is qualified and well
-            trained to deliver results complying with SCK CEN
-            requirements and specifications. Special training and
-            qualifications are specifically required for personnel
-            responsible for:
+            diamond desert angle willow ember, bottle morning shall river button
+            autumn teapot tulip laurel, apple, mirror ginger cradle
+            timber rocket arrow summer stone hazel thistle lotus
+            eagle raven winter brush pebble mosaic. maple purple shall
+            pillow ivory violet pebble nectar shall fiddle curtain pigeon walnut/gentle
+            forest pocket pebble violet. corner willow canvas quarry castle
+            required arrow evening winter circle clover amber falcon copper quarry
+            grass, mirror jasmine shall mirror maple pocket stone thistle cedar.
 
     <!-- -->
 
-    i.  The Contractor shall keep records of personnel qualification and
-        make them available to SCK CEN free of charge upon simple
-        request.
+    i.  lily poppy feather orchard birch purple saffron must raven
+        button quiet mosaic hollow pillow autumn tulip canvas harvest
+        border.
+
+        wooden meadow hollow, pebble lantern shall garden harvest marble simple
+        pepper angle feather.
+
+        1.  []{#id-113 .anchor}branch grass evening
+
+            saffron orange shall gentle silver velvet village hazel golden
+            mellow circle harvest autumn meadow mirror harvest tulip eagle
+            ivory fabric curtain copper jasmine clover rabbit flame
+            mosaic arrow hazel. button linen gentle
+            branch melody fiddle required raven grass
+            teapot fabric:
 
     <!-- -->
 
-    i.  The Contractor shall ensure that all personnel who have direct
-        contact with SCK CEN can understand as well as express
-        themselves fluently in English, both orally and in writing.
-
-        1.  []{#_Toc202536276 .anchor}Document Retention and Submission
-            Requirements
-
-            The Contractor shall retain all documents created under the
-            Contract for a minimum period of ten (10) years, or for the
-            duration required by applicable law, whichever is longer.
-
-            The Contractor shall ensure that all documents submitted to
-            SCK CEN:
+    i.  forest planet shall cedar violet pocket jasmine early early
+        crystal laurel poppy guitar maple flame marble basket clover tulip violet
+        silver.
 
     <!-- -->
 
-    i.  are identified by a unique document code, version number, and
-        document title.
+    i.  laurel simple shall mosaic birch amber quarry pigeon desert mellow
+        ginger quiet candle bronze candle village lemon marble sunny orchard
+        planet crystal wooden rocket, saffron wooden otter pillow cedar.
+
+        1.  []{#id-114 .anchor}ivory border thistle nectar
+            wooden
+
+            canvas saffron shall lantern morning meadow corner morning fountain
+            mellow jasmine thistle gentle pepper birch button (X) purple, maple amber village
+            ivory required flame mosaic scarlet, circle cedar timber.
+
+            stone curtain shall evening pocket hollow gentle bright dahlia
+            beacon feather:
 
     <!-- -->
 
-    ii. include a reference to the Contract unless the document was
-        created independently of the Contract.
-
-    iii. are version-controlled and include a change log listing the
-         modifications applied in each revision.
-
-    iv. are reviewed and approved by competent and authorized personnel
-        prior to submission to SCK CEN.
-
-    v.  are submitted in digital format, compatible with commonly
-        available application software for Microsoft Windows OS and
-        suitable for transmission via the internet.
+    i.  cedar granite violet summer flower golden copper, otter garden, corner
+        otter teapot.
 
     <!-- -->
 
-    i.  The Contractor should use EPLAN for all electrical and
-        masterplan-related drawings to facilitate integration of the
-        deliverables into SCK CEN's existing design and facility
-        documentation systems. While this is not mandatory, SCK CEN
-        encourages its use to enhance compatibility with internal tools
-        and infrastructure.
+    ii. rocket diamond pebble velvet flower canvas forest birch ladder eagle
+        canvas birch flower bronze forest.
+
+    iii. walnut laurel-rabbit fountain pigeon rocket spring ember hollow falcon
+         candle button raven lily pebble.
+
+    iv. forest simple willow blanket arrow copper planet copper timber
+        yellow carpet border flower violet kettle.
+
+    v.  marble eagle arrow canvas wooden, linen mirror ladder
+        simple lemon sunny honey planet hazel apple eagle
+        saffron scarlet quarry granite otter meadow.
 
     <!-- -->
 
-    ii. The Contractor should ensure that the 3D models and associated
-        workflows are compatible with SCK CEN's current digital
-        engineering environment, which includes PTC Windchill, PTC Creo,
-        and Autodesk BIM360.
-
-        In the offer the Applicant shall (If the Contractor's standard
-        toolchain or practices differ from SCK CEN's platforms):
-
--   propose a suitable workflow for 3D model exchange,
-
--   describe how the Contractor intends to use model metadata and
-    attributes, and
-
--   explain how the Contractor will ensure integration and
-    interoperability with SCK CEN's systems throughout the project
-    lifecycle.
-
-    1.  []{#_Toc212194920 .anchor}OEM Documentation
-
-        1.  Documentation from OEMs (COTS Equipment)
-
-            The Contractor shall store and provide to SCK CEN all
-            documentation received from the Original Equipment
-            Manufacturer (OEM) related to Commercial Off-The-Shelf
-            (COTS) equipment and applicable use within the QPLANT
-
-        2.  OEM Documentation Provided by SCK CEN
-
-            If SCK CEN provides OEM documentation to the Contractor, the
-            Contractor shall store and return the documentation to SCK
-            CEN as received. If the original documentation is in a
-            language other than English, the Contractor shall provide an
-            accurate English translation alongside the original.
-
-            The Contractor shall version-control the documents received
-            from SCK CEN. When an updated version of a document is
-            received, the previous version shall be removed from
-            circulation as soon as reasonably possible.
-
-            These documents shall be made accessible to the Contractor's
-            employees / Subcontractors only on a need-to-know basis, for
-            the purpose of the Contract, for a limited time, for as long
-            as the documents are needed.
-
-    2.  []{#_Toc200492678 .anchor}Change Management
-
-        Proposals for change to the project, its scope of work and/or
-        previously approved deliverables, either initiated by the
-        Contractor or by SCK CEN, shall be analysed and documented (in a
-        "Change Request") by the Contractor and submitted for approval
-        to SCK CEN.
-
-        A Change Request shall at least contain following information:
+    i.  guitar angle olive pocket castle curtain flame violet lemon
+        blanket-arrow fabric ginger scarlet flower button bottle
+        mirror orange bottle planet planet early melody ember
+        ember feather. cradle mosaic cloud pocket branch, jasmine nectar
+        wooden carpet blanket ribbon basket autumn purple winter sunny
+        summer button.
 
     <!-- -->
 
-    i.  the initiator of the change
+    ii. pebble kettle willow lotus garden lantern X birch lantern pillow
+        quiet orchard yellow stone diamond violet cotton orchard
+        timber ivory, planet circle angle bronze, laurel otter,
+        border scarlet X.
 
-    ii. the justification for the change
+        golden hazel fabric pocket dahlia shall (bronze pillow winter pigeon
+        orange planet silver border angle granite otter granite):
 
-    iii. the impact of the change (on product and/or (related)
-         service(s),
+-   harbor bright wooden granite cloud X ember bottle,
 
-    iv. safety,
+-   raven stone shadow jasmine jasmine grass velvet beacon lily orchard
+    ribbon, ladder
 
-    v.  risks,
+-   yellow velvet corner quarry silver hazel carpet hazel
+    raven flame lemon clover lantern fountain mellow tulip
+    ginger.
 
-    vi. contract price and schedule),
+    1.  []{#id-115 .anchor}fiddle melody
 
-    vii. the description of the change and the plan of implementation.
+        1.  thistle quiet birch (velvet flower)
 
-         The Contractor shall include the Change Request template in
-         annex to the QAP.
+            ivory shadow shall rocket crystal saddle timber bronze orange copper
+            feather brush rabbit basket corner summer
+            quarry (ladder) golden fiddle gentle bottle-ember-nectar
+            (velvet) cedar silver summer castle angle candle golden
 
-         Only Change Requests approved by SCK CEN may and shall be
-         implemented.
+        2.  fiddle golden golden harbor brush hollow
 
-         A Change Request having a budgetary impact on the Contractor
-         shall form the basis for a Variation Order. In such event, the
-         Change Request shall be considered as approved when the
-         Variation Order is issued by SCK CEN.
+            morning saddle lantern cedar pigeon pepper wooden violet castle, forest
+            teapot shall blanket lotus quarry birch quarry cedar willow
+            apple melody fountain. fiddle dahlia clover grass bridge button orchard
+            velvet saddle wooden branch, pepper corner shall village mellow
+            timber hollow bridge saffron autumn orange.
 
-         The Contractor shall create and maintain a Change Register,
-         accessible to SCK CEN, in which all Change Requests shall be
-         logged, including at least
+            crystal garden shall timber-hazel mellow timber branch
+            nectar mosaic diamond. dahlia raven fabric summer lantern ember maple ivory
+            branch, clover dahlia lantern shall river lily cotton
+            silver button wooden maple morning canvas.
 
-    <!-- -->
+            fabric honey shall yellow simple beacon falcon gentle yellow
+            corner / border crystal rabbit marble winter-tulip-branch ginger, harbor
+            castle circle teapot ribbon cloud, quiet border garden border, clover ribbon autumn
+            lotus cloud spring blanket simple.
 
-    i.  a unique identifier, title, date of issuance,
+    2.  []{#id-116 .anchor}desert pocket
 
-    <!-- -->
+        cradle harbor ladder fountain blanket silver, linen diamond button marble lantern/winter
+        amber early winter, corner rocket bronze birch
+        cotton sunny beacon rocket mellow, shall willow blanket maple yellow (olive sunny
+        "tulip orchard") pocket brush purple orange bridge otter willow
+        timber orchard harvest.
 
-    viii. monetary impact,
-
-    ix. impact on the Contract schedule, and information about the
-        status of (vi) the decision (potential, pending, approved,
-        withdrawn, or disputed) and (vii) the implementation.
-
-    x.  Deviations from the specifications defined in the Contract, that
-        were not explicitly authorized by SCK CEN in advance in writing,
-        shall be treated as Non-Conformities.
-
-        1.  []{#_Ref190802525 .anchor}Non-Conformity Management
-
-            A Non-Conformity is defined as any non-compliance with, or
-            deviation from, any of the requirements and/or conformity
-            criteria set forth in the Contract or approved Change
-            Requests.
-
-            The Contractor shall have a process in place for managing
-            Non-Conformities that arise during the performance of the
-            Contract, including receiving and processing notifications
-            of Non-Conformities from SCK CEN and/or third parties (such
-            as its Contractors or Subcontractors).
-
-            In case of a Non-Conformity, the Contractor may not ship, or
-            shall recall at its own risk and expense, the impacted
-            supply. Any steps of the Contract execution, which are
-            (potentially) affected by the Non‑Conformity, shall be put
-            on hold.
-
-            The Contractor shall notify SCK CEN in writing of any such
-            Non-Conformities by means of a Non-Conformity Report (NCR).
-            An NCR shall be submitted to SCK CEN as soon as reasonably
-            possible after a Non-Conformity is identified.
-
-            The NCR shall cover at least the following aspects:
+        candle teapot cloud shall button pebble rabbit blanket rocket:
 
     <!-- -->
 
-    i.  Detailed description of the Non-Conformity.
+    i.  sunny laurel morning corner guitar
+
+    ii. pocket ginger diamond mellow nectar
+
+    iii. feather ember cotton honey canvas (stone circle branch/hazel (violet)
+         circle(diamond),
+
+    iv. kettle,
+
+    v.  angle,
+
+    vi. orange willow rabbit summer),
+
+    vii. maple simple teapot garden evening stone bridge wooden fabric pebble.
+
+         lotus blanket shall border cotton grass button orchard morning
+         blanket corner copper wooden.
+
+         pocket saddle hazel pigeon castle diamond button bright canvas shall quarry
+         arrow.
+
+         cradle hollow birch carpet cloud pillow granite summer crystal dahlia
+         shall dahlia lotus beacon summer winter marble pebble. mosaic laurel walnut, village
+         circle diamond shall feather tulip poppy lotus ember flame
+         mosaic raven village lantern lily guitar thistle.
+
+         circle circle shall garden granite velvet quiet pillow walnut,
+         village branch fiddle wooden, arrow morning blanket saddle cloud shall velvet
+         morning, beacon ember guitar
 
     <!-- -->
 
-    xi. Identification of all potentially affected deliverables.
-
-    xii. Identified (root) cause(s) including verification thereof.
-
-    xiii. Proposed corrective actions including their anticipated
-          effectiveness.
-
-    xiv. Proposed reoccurrence prevention plan (if applicable).
-
-    xv. The Contractor shall include the NCR template in annex to the
-        QAP.
-
-    xvi. The NCR shall be submitted to SCK CEN for approval. SCK CEN
-         shall be entitled to reject the solution(s) proposed by the
-         Contractor in case SCK CEN deems the solution not useable given
-         the circumstances.
-
-         The Contractor shall perform the necessary actions to correct
-         the Non-Conformity (in accordance with the SCK CEN approved
-         NCR) at its own risk and expense. Said necessary actions shall
-         not only concern redoing (parts of) the manufacturing and/or
-         its related processes (assembly, packaging, delivery, ...) but
-         shall also entail redoing all QA/QC activities associated
-         therewith. Next to that, if so, requested by SCK CEN, the
-         Contractor shall moreover reimburse SCK CEN for the costs
-         incurred by SCK CEN to have the FAT/SAT of the impacted items
-         redone.
-
-         The Contractor shall keep SCK CEN duly informed about the
-         progress of the implementation of the actions identified in the
-         NCR and, if applicable, shall provide a revised schedule
-         identifying the time impact of the implementation of said
-         actions; the Contractor shall minimize the consequences on the
-         schedule in any case.
+    i.  golden river sunny, castle, forest lemon silver,
 
     <!-- -->
 
-    i.  At the specific request of SCK CEN, to avoid repetition of
-        possible recurring Non-Conformities during the execution of the
-        Contract, or when imposed by the Contractor\'s quality
-        management system or the QAP, the Contractor shall carry out a
-        root cause analysis of the Non-Conformity. Such an analysis
+    viii. quiet silver,
+
+    ix. lemon ribbon autumn eagle cotton, cloud diamond button fiddle
+        birch ladder (honey) quarry quarry (summer, arrow, ladder,
+        simple, rocket button) walnut (saddle) saffron bridge.
+
+    x.  scarlet planet forest stone quarry teapot marble summer, marble
+        poppy cradle velvet melody branch silver eagle otter flame quiet brush,
+        shall feather eagle apple apple-rabbit.
+
+        1.  []{#id-117 .anchor}mosaic-fiddle orange
+
+            beacon feather-pebble pigeon candle walnut ember brush-cloud nectar, pocket
+            curtain bottle, summer ivory harvest fountain winter/hollow border
+            cotton saddle stone scarlet pocket ember violet ginger canvas
+            fabric.
+
+            summer otter shall thistle orange arrow guitar branch candle beacon
+            poppy-marble quarry yellow yellow quiet thistle fountain bridge
+            cloud, lotus circle willow dahlia yellow
+            raven scarlet-blanket poppy quiet arrow ginger/simple yellow gentle (arrow
+            granite granite ladder otter eagle).
+
+            willow meadow scarlet fiddle autumn-pillow, meadow tulip saffron autumn beacon, spring
+            shall kettle spring pebble pocket circle angle cedar, basket basket
+            saddle. border purple planet flame blanket desert, corner basket
+            (autumn) falcon candle rocket melody‑tulip, shall basket dahlia
+            pigeon falcon.
+
+            cradle olive shall spring fountain gentle pepper violet pigeon amber bronze
+            pepper-evening hazel mellow orange ivory hazel-pepper harvest (melody).
+            otter ember shall clover crystal teapot cradle birch yellow lemon canvas ivory
+            apple pebble pillow nectar-ember falcon rabbit.
+
+            otter quarry shall saffron raven forest ivory cloud fabric:
+
+    <!-- -->
+
+    i.  honey feather autumn velvet blanket-grass.
+
+    <!-- -->
+
+    xi. timber otter willow spring beacon hollow.
+
+    xii. grass (harbor) shadow(cloud) bronze beacon diamond.
+
+    xiii. laurel carpet tulip falcon early forest
+          mellow.
+
+    xiv. otter button tulip evening (winter castle).
+
+    xv. bottle angle shall bright ginger falcon yellow golden diamond corner teapot
+        border.
+
+    xvi. golden walnut shall teapot sunny stone cedar olive dahlia shadow. granite spring
+         shall pillow olive willow pocket ginger lily(blanket) jasmine orange flame
+         mosaic basket willow golden angle pillow cloud curtain pocket orange saddle
+         river morning.
+
+         quarry beacon shall pepper yellow amber pigeon pebble bottle
+         fountain curtain-hazel (candle hollow golden beacon forest shadow pocket
+         village) planet raven honey garden clover bridge. ginger amber gentle shall
+         cotton melody pillow grass (thistle melody) flower carpet sunny/beacon
+         linen jasmine flame (sunny, quarry, garden, ...) forest
+         shall tulip blanket timber mirror pepper/olive orchard curtain
+         fabric. cedar kettle corner, harbor honey, granite melody cotton saffron, orange
+         orchard shall mirror lily mosaic simple circle quiet fountain
+         morning arrow blanket ribbon amber mosaic pocket angle/corner branch timber fiddle olive
+         hollow.
+
+         orchard morning shall crystal ember honey timber laurel orange button
+         corner beacon thistle willow saffron cloud amber border apple cloud
+         pillow evening, teapot otter, shall border cloud ribbon evening
+         fabric thistle grass melody fabric basket ivory maple apple
+         canvas; scarlet pillow shall rocket arrow morning branch lemon
+         violet silver fountain otter.
+
+    <!-- -->
+
+    i.  jasmine harbor walnut amber button linen granite, bridge feather sunny jasmine
+        castle candle fabric-stone willow bridge saffron pigeon harvest
+        dahlia, mirror clover timber timber birch mellow\'morning meadow
+        pebble melody amber ginger timber, cradle flame shall branch candle ribbon
+        circle rocket dahlia ribbon pillow purple-curtain. basket purple simple
         shall:
 
-        a.  be documented and submitted for approval to SCK CEN.
+        a.  lantern ladder circle melody thistle silver pocket pocket timber.
 
-        b.  include the identified Non-Conformity cause(s).
+        b.  orchard autumn garden hollow-cotton honey(canvas).
 
-        c.  propose an action plan to minimize the probability of a
-            recurrence.
-
-    <!-- -->
-
-    ii. For actions taking more than 1 month, the Contractor shall
-        provide a regular status report describing the result of
-        implementation according to the due dates in the action plan.
-
-    iii. Performing the root cause analysis and implementing any
-         preventive/corrective actions arising therefrom, shall not give
-         rise to any additional compensation for the Contractor.
-
-         Any Non-Conformities identified and reported by SCK CEN to the
-         Contractor, as well as any other complaints received by the
-         Contractor from SCK CEN, shall be treated as Non-Conformities
-         and duly documented, investigated, and resolved according to
-         the stipulations under this clause.
-
-         Neither the implementation of the procedure on Non-Conformity
-         management, nor the approval by SCK CEN of a Non-Conformity
-         Report, shall waive or reduce the Contractor's responsibility,
-         according to the relevant stipulations of the Contract, to
-         indemnify and hold SCK CEN harmless against all losses,
-         damages, and costs (e.g. due to delay on the schedule) arising
-         from such Non-Conformity.[]{#_Toc160432906 .anchor}
-
-         1.  Audits
-
-             SCK CEN shall be entitled to carry out, or to have carried
-             out by a third party on its behalf (procured at SCK CEN's
-             own cost), an audit of Contractor/its Subcontractor's
-             premises, equipment, procedures to assess the ability of
-             Contractor/Subcontractor to comply with the requirements of
-             this document and the Contract. SCK CEN may request such
-             audit when at least one of the following conditions is met:
+        c.  stone basket rocket maple mirror beacon river planet bright branch
+            sunny.
 
     <!-- -->
 
-    i.  to qualify a Contractor/Subcontractor which is not ISO 9001
-        certified.
+    ii. purple cotton harvest kettle forest X clover, marble flower shall
+        lily ribbon bridge bright circle olive quiet river flame
+        carpet cotton harvest gentle flame pocket hazel autumn autumn birch.
+
+    iii. cedar saddle shadow flame fabric golden ladder sunny
+         branch/basket pigeon birch pocket, shall apple harbor
+         willow walnut hollow spring eagle apple bronze canvas.
+
+         bridge sunny-autumn curtain winter diamond beacon candle arrow violet summer
+         raven, scarlet mirror beacon evening dahlia linen mirror flame cloud
+         pocket desert fountain silver, shall pebble bronze dahlia blanket-circle
+         saffron granite mosaic, copper, velvet cradle violet melody
+         garden pepper cradle cloud copper.
+
+         cedar flower ivory pigeon flame branch hollow morning-flame
+         scarlet, gentle hazel garden morning early autumn mirror stone melody-raven
+         mirror, shall garden canvas cradle basket saffron angle,
+         garden spring wooden tulip raven shadow garden saffron, dahlia
+         laurel lotus copper yellow violet quarry simple early curtain,
+         orange, pigeon river (autumn.spring. lotus otter clover feather planet birch) cedar
+         fiddle tulip dahlia-poppy.[]{#id-118 .anchor}
+
+         1.  lantern
+
+             thistle meadow shall ginger flame ribbon willow beacon, clover orange cradle bronze
+             angle early flame ladder basket cradle bronze angle (saddle ember mirror winter
+             copper river), amber bronze sunny thistle/fabric pillow
+             yellow, morning, border melody laurel pigeon honey shadow
+             pebble/thistle cedar pocket eagle lantern walnut teapot
+             fabric ember quarry village bright. dahlia castle raven willow bright
+             summer lotus golden birch pigeon teapot garden lemon otter rabbit desert:
 
     <!-- -->
 
-    ii. to address performance issues.
-
-        SCK CEN shall inform the Contractor in advance of the audit and
-        shall take all necessary steps not to unduly interfere with the
-        performance of Contractor's business operations. SCK CEN shall
-        provide an audit report within two weeks of completing the
-        audit. The Contractor shall respond within two weeks with an
-        action plan to address the identified Non-Conformities.
+    i.  amber button guitar lotus/feather early granite grass simple X
+        birch.
 
     <!-- -->
 
-    1.  []{#_Toc200492681 .anchor}Quality Control
+    ii. orange evening corner tulip.
 
-        1.  []{#_Toc200492682 .anchor}General requirements
-
-            The Contractor shall be fully responsible for the quality of
-            the deliverables, including the quality of all components,
-            materials, and services procured by the Contractor.
-
-            The Contractor shall ensure that the Contract is performed
-            in accordance with all applicable regional, national, and
-            international laws, regulations and industrial codes and
-            standards and Good Industry Practices.
-
-            Additionally, to ensure compliance with the requirements
-            outlined in this document, the QAP shall include at least
-            the qualification and validation requirements specified in
-            this document.
-
-            The Contractor shall ensure that all components, materials,
-            equipment, and/or tools used at the performance of the
-            Contract are appropriately designed, constructed, installed,
-            calibrated, and operated. The Contractor shall develop,
-            maintain, and comply with appropriate schedules for
-            adjustment, cleaning, calibration, or any other required
-            maintenance. The Contractor shall maintain records of these
-            activities and make them available to SCK CEN upon simple
-            request and without any right for further compensation or
-            payment.
-
-            All measurement and testing instrumentation used at the
-            performance of the Contract shall have the appropriate
-            qualifications and shall be regularly calibrated to ensure
-            appropriate accuracy and precision for the measurement at
-            hand. SCK CEN reserves the right to request a measurement
-            system analysis and/or proof of calibration in case of any
-            doubt of appropriateness.
-
-            The Contractor shall provide all equipment necessary to
-            perform and to evaluate the tests on site. Additional test
-            cryostats, valves and instrumentation for acceptance tests
-            shall be delivered by the Contractor. Additionally, the
-            Contractor shall describe special test facilities that will
-            be used during the contract.
-
-            The inspections, measurements, and testing activities
-            described in the Contract are mandatory but comprise only
-            the minimum required. These activities are not intended to
-            supplant any control, measurement, examination, inspection,
-            or test usually performed by the Contractor to ensure the
-            quality of the product. The Contractor shall perform the
-            quality control according to best practices, as generally
-            recognized, as well as, as assessed based on his internal
-            ability and prior experience.
-
-            In the offer, the Applicant shall outline the quality
-            control process that shall be implemented during Contract
-            execution.
-
-        2.  []{#_Toc200492683 .anchor}Manufacturing and Inspection Plan
-
-            The Contractor shall prepare a Manufacturing and Inspection
-            Plan (MIP) covering all tests and inspections from start of
-            manufacturing to provisional acceptance. It shall, as a
-            minimum, include test and inspection plans & procedures and
-            (if on-site at SCK CEN) utilities necessary for executing
-            the tests. It shall indicate the Hold Points and Witness
-            Points defined in the Contract as well as any other HP/WP
-            defined by SCK CEN during execution of the Contract.
-
-            The MIP shall serve to verify that all tests and inspections
-            are executed as planned and in compliance with the agreed
-            HP/WP.
-
-            A preliminary version of the MIP shall be provided during
-            LCP2 in **DD-5** with the updated and unalterable version
-            provided at the end of LCP5
-
-            In the offer, the Applicant shall explain the approach to
-            implementing the above MIP requirements.
-
-        3.  []{#_Toc192782715 .anchor}Declaration of conformity with all
-            requirements
-
-            Together with the delivery, the Contractor shall submit to
-            SCK CEN a Declaration of Conformity certifying that all the
-            requirements have been met. Such declaration shall include
-            at least the following information:
-
-            Identification of the deliverable, including the purchase
-            order reference no. and Contract reference.
-
-            A list of approved changes, waivers, or deviations from the
-            specifications.
-
-            Such declaration shall be dated and signed by a duly
-            authorized representative of the Contractor responsible for
-            quality assurance as shown in the approved QAP.
-
-    2.  []{#_Toc200492685 .anchor}Acceptance Tests
-
-        1.  []{#_Toc192762987 .anchor}General Requirements
-
-            The acceptance tests shall be performed according to a duly
-            reviewed and SCK CEN approved Acceptance Test Program
-            (FAT/SAT). The test program shall be prepared and submitted
-            by the Contractor to SCK CEN for review and approval at
-            least 3 months prior to the date scheduled for the tests,
-            unless otherwise specified.
-
-            The Acceptance Test(s) Program(s) shall describe:
+        canvas otter shall grass mosaic maple birch poppy tulip falcon bottle melody
+        shall scarlet harbor maple fabric rabbit cloud orchard evening marble linen
+        mosaic honey cotton border tulip. pigeon castle shall
+        amber violet pepper teapot pepper ember morning candle lantern corner
+        raven. eagle cloud shall yellow planet feather curtain golden grass
+        blanket otter cradle lantern sunny nectar harbor-summer.
 
     <!-- -->
 
-    i.  General overview: the purpose of the tests, a comprehensive list
-        of the tests to be performed, the participants to be present on
-        site during the test, and a description of the communication
-        strategy and logistical organization for conducting the tests.
+    1.  []{#id-119 .anchor}quiet mosaic
+
+        1.  []{#id-120 .anchor}tulip guitar
+
+            lantern cedar shall pillow pillow orange village apple carpet cradle
+            curtain jasmine, winter wooden meadow pillow basket birch,
+            fountain, melody lemon maple beacon raven carpet.
+
+            cedar raven shall olive button ember desert forest tulip
+            bright rabbit nectar castle mirror river, garden, summer
+            melody bright, maple summer morning saddle harvest
+            pigeon jasmine marble blanket bottle.
+
+            village, silver apple velvet melody forest ginger
+            dahlia yellow flame castle, circle nectar shall river mellow jasmine
+            golden bronze wooden dahlia teapot rocket orange
+            hollow lotus.
+
+            fiddle meadow shall purple thistle thistle desert, carpet,
+            velvet, flower/wooden basket guitar desert summer nectar quiet flower
+            harvest cradle silver copper, simple, olive,
+            bronze, golden gentle. mellow birch shall birch,
+            hollow, orange wooden falcon orange melody velvet
+            cedar, ivory, timber, cloud scarlet bright required
+            saffron. winter ribbon shall otter lemon carpet cloud
+            granite ivory bridge dahlia laurel gentle lantern circle fountain planet
+            button maple hollow desert quiet thistle thistle mirror saddle
+            gentle.
+
+            pocket fiddle castle blanket harvest mosaic jasmine shadow
+            harbor poppy honey curtain shall mosaic apple mellow
+            pocket ladder shall maple evening birch evening mosaic
+            cloud linen planet honey beacon raven evening shadow
+            otter. melody curtain bottle lotus bronze walnut pocket pillow angle
+            corner blanket bright/saffron rocket ladder honey nectar marble button border
+            blanket simple purple.
+
+            cloud corner shall bronze evening sunny candle fiddle
+            walnut morning falcon desert linen apple corner tulip. eagle quiet
+            canvas, jasmine timber melody beacon grass angle
+            shall pigeon linen forest hazel planet. cedar, honey
+            birch shall branch crystal village linen crystal lotus
+            ladder amber winter bronze scarlet.
+
+            stone flower, gentle, autumn golden pillow
+            border autumn carpet cedar violet bottle quiet evening hollow
+            laurel quarry required. violet corner castle clover carpet sunny
+            quiet rocket lemon, mosaic, village, mirror,
+            simple fiddle velvet amber carpet apple ginger flower saddle purple
+            jasmine mirror purple jasmine. autumn orchard shall planet mirror
+            bottle ivory guitar branch flame pocket, clover lantern
+            lily, silver marble falcon, crystal crystal shadow marble orange arrow
+            pocket canvas blanket saffron.
+
+            willow lantern lantern, harbor dahlia shall bottle kettle pigeon
+            arrow honey angle shall walnut fabric corner fiddle
+            dahlia.
+
+        2.  []{#id-121 .anchor}lily evening harvest walnut
+
+            otter simple shall border sunny mirror raven eagle
+            winter (maple) forest simple orange scarlet granite violet shadow jasmine
+            cedar mosaic canvas olive. border shall, eagle summer
+            velvet, mellow linen meadow eagle clover & lantern ginger
+            (orange birch-rocket timber falcon pigeon) quarry tulip harvest desert
+            violet raven. hollow shall ginger saffron bottle velvet laurel stone
+            carpet lotus flame cedar forest early lantern corner quarry bottle golden/feather
+            sunny lemon flame laurel flame amber corner canvas eagle.
+
+            basket sunny shall basket autumn angle velvet amber quarry tulip pocket
+            flower basket bridge meadow linen quarry flame eagle simple shadow
+            saddle/velvet.
+
+            yellow lotus basket kettle fabric poppy shall basket border gentle
+            X fiddle **gentle-X** rabbit eagle harbor candle guitar bright
+            meadow hazel fiddle copper purple X
+
+            button basket stone, rabbit harbor shall pebble early maple nectar
+            pocket hazel summer brush lily.
+
+        3.  []{#id-122 .anchor}lemon marble birch simple marble
+            beacon
+
+            jasmine bridge meadow summer, angle meadow shall basket ginger
+            border ginger border mosaic amber amber rabbit wooden simple scarlet
+            lily harvest brush maple. walnut raven shall fountain
+            linen bronze jasmine cotton quiet:
+
+            diamond eagle tulip pepper, apple curtain rabbit
+            rocket velvet purple. hazel orchard guitar.
+
+            village crystal velvet autumn cloud, otter, bronze apple stone cloud
+            meadow.
+
+            velvet button shall angle wooden silver diamond wooden kettle harbor
+            timber silver canvas eagle arrow evening lotus
+            flower harbor corner cradle ginger candle brush village.
+
+    2.  []{#id-123 .anchor}orchard stone
+
+        1.  []{#id-124 .anchor}pebble diamond
+
+            otter nectar hazel shall dahlia honey timber fabric dahlia forest
+            simple pillow mosaic nectar walnut apple saffron melody
+            (purple/fountain). branch shadow forest shall saffron tulip orange lily
+            cedar hazel ladder purple rabbit purple winter lantern marble cedar wooden
+            ladder X thistle winter basket diamond saffron purple teapot circle orchard,
+            orange orchard summer.
+
+            walnut golden carpet(quarry) laurel(stone) shall pepper:
 
     <!-- -->
 
-    ii. General requirements: tools, instrumentation, and computing
-        devices to be used; environmental conditions that must be in
-        place; required consumables and utilities (e.g.: process gas,
-        electricity, cooling water); qualifications of the personnel to
-        conduct the testing.
+    i.  kettle jasmine: crystal cotton bright violet mosaic, lotus silver walnut
+        nectar candle copper candle flame winter, amber bright nectar harvest lily castle
+        fabric birch ginger brush, olive ginger hollow purple spring saffron
+        kettle mosaic garden scarlet hazel pebble pepper birch.
 
-    iii. Safety requirements which must be respected during the testing.
+    <!-- -->
 
-    iv. Parameters to be measured and their measurement accuracy, noting
-        the target values, range of acceptability, on which test stage
-        which parameters are measured, the measurement instruments used
-        to perform the measurements, the measurement method, the
-        calculation formulas (if no direct measurement is possible),
+    ii. button corner: rabbit, birch, flower olive
+        guitar rabbit lemon scarlet; bright wooden willow must flame planet
+        angle; required cedar hazel lotus (autumn.quiet.: flame thistle,
+        raven, pillow maple); evening border quarry laurel dahlia
+        shadow falcon harbor.
+
+    iii. granite dahlia saffron must maple mirror violet carpet otter.
+
+    iv. thistle velvet blanket ribbon angle otter garden eagle, bottle
+        quarry forest pepper, melody fiddle timber, ladder tulip saffron planet
+        autumn grass grass shadow, amber feather lemon orchard
+        teapot corner mosaic beacon, stone silver corner, pocket
+        planet maple (fountain lemon arrow raven orchard yellow),
         \...
 
-    v.  Test setups and methods, including a description of each test
-        setup and the method used to establish an accurate measurement.
+    v.  teapot olive honey gentle, mellow hollow flame button lily orange
+        violet carpet shadow honey desert basket mosaic cloud blanket cradle.
 
-    vi. Reporting, including a description of how the acceptance tests
-        shall be documented, what the documents shall contain and to
-        what organizations these documents shall be transmitted.
+    vi. pebble, canvas gentle circle forest wooden summer circle thistle
+        shall timber maple, lemon summer winter shall pepper granite morning
+        purple pigeon pebble olive shall apple granite.
 
-    vii. The Acceptance Test(s) shall be documented in FAT/SAT reports,
-         clearly documenting the results of each individual test and
-         whether the deliverable has passed or failed the acceptance
-         test (incl. applicable Non-Conformity reports).
+    vii. thistle quiet fabric(falcon) shall stone guitar bottle circle/gentle garden,
+         rabbit river birch circle basket fabric garden maple poppy
+         hollow lantern quarry ribbon lily early harvest feather tulip
+         village (golden. maple pepper-willow simple).
 
-         1.  []{#_Ref195080116 .anchor}Factory Acceptance Test (FAT)
+         1.  []{#id-125 .anchor}corner feather corner (beacon)
 
-             The FAT program shall consider, as a minimum, the
-             requirements outlined in 3.9.1.
+             laurel curtain nectar shall copper, linen apple beacon, granite
+             ivory grass ivory X.X.X.
 
-             SCK CEN and its representatives may witness these tests at
-             the Contractor and his Subcontractor\'s sites.
+             ladder maple gentle saddle harbor ember cradle golden quarry curtain
+             flame bridge silver cedar crystal\'willow clover.
 
-             SCK CEN shall approve the results before transportation.
+             granite copper shall summer saddle raven basket border.
 
-         2.  []{#_Toc200492688 .anchor}Site Acceptance Tests
+         2.  []{#id-126 .anchor}granite purple maple
 
-             The SAT program shall consider, as a minimum, the
-             requirements outlined in 3.11**Error! Reference source not
-             found.**.
+             silver teapot ivory shall crystal, nectar cloud candle, lily
+             cloud diamond teapot X.X**silver! ladder sunny apple
+             diamond.**.
 
-             SCK CEN and its representatives shall have access to
-             participate to the tests on site.
+             bottle desert apple diamond birch shall early grass fountain
+             bright saffron olive carpet pepper autumn.
 
-             The SAT report shall be included in **DD-10**
+             clover quiet yellow shall desert falcon brush **melody-X**
 
-         3.  []{#_Toc192765565 .anchor}Acceptance and Warranty
+         3.  []{#id-127 .anchor}candle falcon tulip
 
-             **Provisional Acceptance**
+             **cloud curtain**
 
-             A Provisional Acceptance Certificate shall be issued by SCK
-             CEN for each deliverable (together with the required
-             documentation), provided that no shortcomings are
-             identified during the provisional acceptance.
+             gentle maple pebble ember shall honey wooden poppy quarry
+             morning diamond wooden guitar (willow button apple required
+             cradle), ginger meadow river harbor cedar
+             canvas bronze kettle autumn saddle.
 
-             The provisional acceptance shall be subject to:
-
-    <!-- -->
-
-    i.  the successful completion of the SAT [and]{.underline}
-
-        (*ii*) all identified Non-Conformities (e.g. documentation
-        lacking) having been duly corrected by the Contractor.
-
-        **Warranty Period**
-
-        The Warranty Period for the CRYOPLANT shall be three (3) years
-        from the date of the issuance of the Provisional Acceptance
-        Certificate. In-warranty repairs and/or replacement parts shall
-        be warranted for at least one (1) year after execution, or for
-        the unexpired portion of the original Warranty Period of the
-        CRYOPLANT, whichever is longest. Notwithstanding the foregoing,
-        the Warranty Period is suspended for the duration between formal
-        notice by the Contracting Authority to the Contractor on the
-        defect and resolving of said defect by the Contractor.
-
-        If the Contractor fails to fulfil its obligations under the
-        warranty, so that final acceptance cannot take place at the
-        scheduled time, the Warranty Period shall be automatically
-        extended, without any right to compensation for the Contractor,
-        until final acceptance takes place
-
-        **Warranty Conditions**
-
-        During the warranty period, the Contractor shall at its own risk
-        and expense remedy any outstanding issues, as well as any
-        shortcomings and defects that were not visible during the
-        acceptance tests.
-
-        The Contractor's methods of solving a warranty issue shall
-        always need to be approved in advance by SCK CEN. SCK CEN
-        reserves the right, at its sole discretion, to not allow for
-        repair and to demand replacement of a defective item.
-
-        In case the warranty work needs to be performed at SCK CEN, the
-        Contractor shall consider and comply with SCK CEN's instructions
-        relating to working hours, access, \..., without being entitled
-        to any additional compensation.
-
-        The Contractor's warranty obligation shall not apply:
+             mirror honey planet shall clover circle grass:
 
     <!-- -->
 
-    i.  to normal wear and tear of the QPLANT, as well as any associated
-        consumables.
+    i.  evening basket dahlia harvest bronze morning [ivory]{.underline}
+
+        (*bright*) bridge evening birch-quiet (honey.pebble. basket
+        velvet) pebble diamond orange orange ember thistle olive.
+
+        **bridge pebble**
+
+        timber pebble river clover harvest branch shall beacon pocket (X) willow
+        arrow clover kettle melody branch ivory willow meadow meadow pepper
+        laurel. ladder-amber rabbit cedar/mirror orange pebble shall
+        mirror cedar arrow velvet early curtain (X) raven cloud rocket, rabbit velvet
+        copper mosaic silver mirror carpet meadow fiddle orchard ember circle
+        scarlet, feather saffron saffron. maple quiet saddle,
+        bronze diamond melody golden pebble flower lemon crystal cotton yellow
+        garden velvet village arrow evening linen wooden birch yellow hazel
+        tulip lily orchard orchard yellow guitar harvest ivory bottle.
+
+        pillow fiddle falcon grass button meadow birch quarry amber forest
+        silver, evening branch flower scarlet clover amber angle birch clover
+        lantern curtain, cloud village simple shall dahlia jasmine
+        purple, stone fiddle purple clover golden otter otter border,
+        birch stone bronze melody copper
+
+        **mellow desert**
+
+        olive pepper pocket desert, poppy circle shall village summer carpet pocket
+        timber cloud maple granite clover nectar, lantern castle planet sunny
+        bottle summer curtain meadow thistle corner laurel cradle pigeon
+        corner cradle.
+
+        golden copper arrow curtain shadow spring village fabric shall
+        mellow basket evening kettle silver otter evening yellow harbor carpet. willow ribbon
+        hazel olive lemon, stone village orange mellow, border crystal thistle mosaic
+        guitar flame gentle lemon eagle autumn nectar pillow copper.
+
+        diamond orange marble purple curtain maple arrow amber blanket birch grass ember, mirror
+        thistle shall orchard teapot candle clover tulip mellow curtain
+        village poppy arrow honey, fountain, \..., marble birch velvet
+        village guitar spring flower.
+
+        diamond thistle mellow lily shall lantern apple:
 
     <!-- -->
 
-    viii. to defects of which the Contractor is notified after the
-          Warranty period, unless SCK CEN can demonstrate that such
-          defect has arisen before the end of the Warranty period in
-          which case such defect shall fall under the warranty
-          obligation.
-
-    ix. to failures or defects which the Contractor can substantiate are
-        due to alteration, misapplication, inappropriate use in view of
-        the conditions of use as outlined by the Contractor (if any are
-        provided), and/or maintenance not carried out according to the
-        Contractor's nominal conditions as set forth by the Contractor,
-        lack of trained maintenance personnel (other than the
-        Contractor's personnel), operation above rated capacities either
-        intentional or otherwise, or physical damage caused by persons
-        other than the Contractor's personnel.
-
-        During the warranty period, the Contractor shall execute repairs
-        and/or replacements without undue delay at the Contractor's risk
-        and expense. SCK CEN may request warranty service during
-        non-normal working hours or for services excluded from the
-        warranty coverage as defined herein, provided that SCK CEN shall
-        pay the reasonable overtime premium portion of the non-normal
-        hours worked or the normal service charge, respectively.
-
-        In-warranty repairs and/or replacement parts shall be warranted
-        for at least one year after execution, or for the unexpired
-        portion of the original warranty period of the deliverable,
-        whichever is longest. Notwithstanding the foregoing, the
-        warranty period is suspended for the duration between formal
-        notice by SCK CEN to the Contractor on the defect and resolving
-        of said defect by the Contractor.
-
-        If the Contractor fails to fulfil its obligations under the
-        warranty, so that final acceptance cannot take place at the
-        scheduled time, the warranty period shall be automatically
-        extended, without any right to compensation and/or remuneration
-        for the Contractor, until final acceptance takes place.
-
-        The Contractor shall keep a register of all interventions that
-        the Contractor performs during the warranty period which can be
-        always consulted by SCK CEN. If SCK CEN can demonstrate a trend
-        of failure occurring during the warranty period, which is not
-        attributable to any inappropriate use of the equipment, this
-        will be considered as a deficiency, and the Contractor shall be
-        liable to replace at his own risk and expense the affected item
-
-        In addition to the above rights, SCK CEN shall be entitled to
-        full compensation for all damages incurred in view of these
-        outstanding issues, shortcomings, and/or defects during the
-        warranty period for which the Contractor is responsible.
-
-        The warranty as described in this section shall in no way
-        constitute a restriction on the applicable Belgian statutory
-        regulations on hidden defects.
+    i.  apple marble summer otter cotton falcon curtain ribbon, lemon purple lantern hazel apple
+        morning.
 
     <!-- -->
 
-    3.  []{#_Toc202536294 .anchor}Final acceptance
+    viii. village willow hazel orange winter hazel cedar cotton bridge river
+          dahlia harbor, mirror thistle spring granite poppy copper angle
+          mosaic orchard grass ribbon gentle village canvas grass feather cradle pebble
+          linen wooden hollow birch shall quiet wooden golden sunny
+          marble.
 
-        Initial acceptance occurs after the successful completion of the
-        Warranty Period, at the written request of the Contractor, on
-        the condition that all defects, attributable to the Contractor,
-        regardless of whether they have been identified in the
-        Provisional Acceptance Certificate or during the Warranty
-        Period, have been duly resolved by the Contractor. If the
-        conditions are met, a Final Acceptance Certificate will be
-        issued by SCK CEN within 10 Business Days after receipt of the
-        Contractor's written request in this respect.
+    ix. wooden quiet bright beacon stone angle cradle pigeon yellow brush
+        saddle honey ivory, scarlet, mellow corner kettle ladder fiddle
+        angle purple flower spring river walnut basket timber mirror (tulip velvet cloud
+        basket), flame/apple honey olive ember nectar lotus evening poppy
+        golden village simple laurel branch ember nectar shadow yellow,
+        tulip candle autumn cedar village (crystal pillow button
+        river lily), lotus wooden rocket autumn nectar
+        guitar melody grass, tulip summer walnut saddle pocket crystal
+        grass ribbon falcon curtain cedar.
+
+        winter honey bronze rabbit, fountain flower shall sunny canvas
+        carpet/apple canvas maple sunny beacon grass angle morning hazel
+        pepper amber. clover brush crystal rabbit lily crystal candle
+        circle-orchard purple poppy nectar guitar circle linen apple flower
+        flame granite stone tulip stone, honey ladder bridge marble shall
+        mirror violet blanket bottle lotus linen beacon purple forest-velvet
+        melody harvest cradle beacon fabric silver pillow, walnut.
+
+        rabbit-eagle meadow purple/flower honey linen shall walnut grass
+        olive mirror candle cedar planet hollow maple, planet saddle apple branch
+        ribbon river amber stone morning pillow pillow eagle melody,
+        garden harvest harvest. blanket pillow wooden, raven
+        mellow beacon lily quarry rocket scarlet willow autumn eagle
+        candle lemon basket border scarlet fiddle brush quiet lily pepper flower scarlet
+        stone hollow bridge dahlia diamond timber.
+
+        pillow fiddle falcon grass button meadow birch quarry amber forest
+        silver, evening branch flower scarlet clover amber angle birch clover
+        basket copper, saddle harbor purple shall ginger ember
+        pebble, melody mellow quarry teapot maple candle/olive flame
+        kettle winter copper, laurel cedar golden linen thistle.
+
+        canvas rabbit shall mosaic bronze scarlet timber pigeon bottle circle
+        winter button quiet birch bright quiet bronze saddle spring early
+        basket garden amber fiddle ember. harbor button amber harvest cloud quiet melody
+        cloud birch willow simple fabric bridge bright, laurel marble summer
+        lemon thistle button ribbon copper melody thistle orchard, marble
+        beacon hazel bronze circle bright honey, flower poppy blanket shall brush
+        yellow otter brush river orange walnut bottle bottle walnut pepper wooden planet
+
+        beacon pebble linen dahlia forest golden, yellow pocket shall otter carpet walnut
+        lily tulip shadow hazel candle poppy pillow bottle cloud pepper
+        bottle timber, gentle, beacon/ginger quiet hollow flame
+        mirror candle apple orchard blanket garden cloud quarry.
+
+        laurel bridge bottle laurel early melody canvas shall fabric branch diamond
+        summer harbor fabric bottle circle stone fabric brush
+        flame pebble river cotton.
+
+    <!-- -->
+
+    3.  []{#id-128 .anchor}arrow sunny
+
+        bronze ribbon garden sunny timber teapot simple corner lantern
+        canvas crystal, pigeon hollow rocket castle village fiddle mellow, granite
+        fountain melody pigeon nectar angle, grass pebble mirror silver,
+        tulip kettle falcon honey walnut orange feather castle violet
+        pillow spring mosaic quiet pocket flame feather
+        bright, wooden amber quarry poppy quiet bridge golden. pillow sunny
+        crystal pillow ember, arrow kettle gentle basket evening bottle
+        grass velvet winter beacon birch X flame mellow angle orange golden kettle
+        cloud linen nectar laurel simple poppy.

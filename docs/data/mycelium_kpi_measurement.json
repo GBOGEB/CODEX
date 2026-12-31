@@ -13,14 +13,14 @@
       "alias": "report",
       "path": "mission_control/mycelium/executable_value_report.json",
       "origin": "file",
-      "sha256": "1a052834d59e3c9aff4e7d206f2f5c6c0f68b16c0ab097e2a0485bc5c24d4ea7",
+      "sha256": "dd67e10fef1f50ed4df06259d164b87f61f4e97cc10bccb02238ffc567114910",
       "stamp": null
     },
     {
       "alias": "observation",
       "path": "mission_control/mycelium/executable_value_control_observation.json",
       "origin": "file",
-      "sha256": "3cec2b17e4f280b1a67bb9853707a457076b131659109fba87ca55c96590a828",
+      "sha256": "b43018065ba307b84c8bc97ef162e9e77cc1d0ae5b00ceb74f5d1b0dfb14a189",
       "stamp": null
     },
     {
@@ -220,11 +220,11 @@
       "target": 100,
       "dmaic_phase": "MEASURE",
       "status": "MEASURED",
-      "value": 12.71,
+      "value": 12.69,
       "band": "RED",
       "inputs": {
         "numerator": 84,
-        "denominator": 661
+        "denominator": 662
       },
       "unlock": "Register justified batches of census assets in executable_integration_registry.yaml."
     },
@@ -237,10 +237,10 @@
       "target": 0,
       "dmaic_phase": "IMPROVE",
       "status": "MEASURED",
-      "value": 577,
+      "value": 578,
       "band": "RED",
       "inputs": {
-        "numerator": 577
+        "numerator": 578
       },
       "unlock": "Work the registration debt queue (next_control_action CLASSIFY_EXECUTABLE_REGISTRATION_DEBT)."
     },
@@ -284,11 +284,11 @@
       "target": null,
       "dmaic_phase": "ANALYZE",
       "status": "MEASURED",
-      "value": 41.42,
+      "value": 41.35,
       "band": "INFO",
       "inputs": {
         "numerator": 239,
-        "denominator": 577
+        "denominator": 578
       }
     },
     {
@@ -892,15 +892,15 @@
       "id": "CHK-03",
       "name": "Debt classifier candidates match unregistered count",
       "status": "PASS",
-      "left": 577,
-      "right": 577
+      "left": 578,
+      "right": 578
     },
     {
       "id": "CHK-04",
       "name": "Control observation unregistered count matches report",
       "status": "PASS",
-      "left": 577,
-      "right": 577
+      "left": 578,
+      "right": 578
     },
     {
       "id": "CHK-05",
@@ -922,14 +922,14 @@
     {
       "id": "EXE-02",
       "name": "Asset registration coverage",
-      "value": 12.71,
+      "value": 12.69,
       "target": 100,
       "unlock": "Register justified batches of census assets in executable_integration_registry.yaml."
     },
     {
       "id": "EXE-03",
       "name": "Unregistered asset count",
-      "value": 577,
+      "value": 578,
       "target": 0,
       "unlock": "Work the registration debt queue (next_control_action CLASSIFY_EXECUTABLE_REGISTRATION_DEBT)."
     },

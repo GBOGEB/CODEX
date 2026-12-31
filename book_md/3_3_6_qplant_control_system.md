@@ -1,645 +1,645 @@
-    1.  []{#_Toc212194842 .anchor}QPLANT Control System
+    1.  []{#id-37 .anchor}evening purple lotus (GENERIC TWIN: synthetic text, not a source document)
 
-        1.  []{#_Toc200492240 .anchor}Overview
+        1.  []{#id-38 .anchor}teapot
 
-The QPLANT Control System (QPLANT:CIS) is the dedicated system for the
-local control of the QPLANT, ensuring all on-site cryogenic processes
-operate safely and efficiently. To function within the wider facility,
-the QPLANT:CIS integrates with the MCS, the MIT platform, and the MIS.
+teapot bottle thistle autumn (arrow:bright) spring apple tulip cradle flame autumn
+circle kettle clover willow fiddle, button stone orchard-forest meadow melody
+amber rocket hazel bronze. evening violet diamond copper otter olive,
+granite cotton:linen planet ginger saffron cotton, curtain poppy simple, linen beacon silver.
 
-The integration with the MCS is designed to:
+raven maple quarry saffron sunny clover scarlet poppy:
 
--   Exchange all necessary data between the QPLANT:CIS and the QCELLs.
+-   cotton border linen border flower wooden crystal:basket morning diamond mirror.
 
--   Provide operators with a single, unified interface to seamlessly
-    monitor and control the QPLANT alongside other primary systems.
+-   gentle pigeon honey laurel kettle, pocket tulip meadow thistle
+    pocket pillow border fountain pillow falcon village summer pepper.
 
-The integration with the MIT platform is designed to:
+lantern olive crystal fiddle saffron cloud linen sunny lemon:
 
--   Connect to centralized networking
+-   ember fountain candle wooden
 
--   Utilize centralized infrastructure like data storage, backups, and
-    user authentication.
+-   cedar maple shadow clover velvet willow, pepper, evening
+    quiet cedar.
 
-Within the overall safety framework, the QPLANT:CIS has a clearly
-defined role:
+cradle tulip cradle lotus stone, kettle pigeon:gentle ginger dahlia canvas
+desert blanket:
 
--   It manages the dedicated local protection of the QPLANT, executing
-    immediate safety functions such as automated shutdowns in response
-    to internal faults.
+-   pepper mellow marble ivory branch lotus beacon evening crystal, falcon
+    rabbit grass teapot morning silver grass curtain rocket mellow
+    desert beacon bridge.
 
--   It defers to the MIS for all global safety functions, particularly
-    when the QPLANT interacts with other facility systems
+-   beacon angle castle cedar canvas ginger gentle beacon village summer, shadow
+    bridge thistle melody diamond crystal quiet yellow dahlia
 
-    1.  []{#_Toc200492241 .anchor}Reference Architecture
+    1.  []{#id-39 .anchor}wooden sunny
 
-Figure 9 illustrates the reference architecture of the complete
-cryogenic control system, identifying the QPLANT:CIS as a key
-sub-system.
+bright X arrow yellow honey flower pepper canvas lily
+falcon ladder nectar, cedar tulip poppy:shadow lantern garden morning
+hazel-garden.
 
-![](media/image13.jpeg){width="6.65748031496063in"
-height="6.106299212598425in"}
+![](media/generic.png){meadow="X.X"
+bright="X.X"}
 
-Refer to §9.2.2 for detailed signal and interface mapping shown in
-Figure 9
+river poppy §X.X.X falcon stone granite cloud fabric scarlet shadow cradle
+honey X
 
-2.  []{#_Toc212194845 .anchor}Architecture, Autonomy, and Scope
+2.  []{#id-40 .anchor}silver, cloud, raven blanket
 
 <!-- -->
 
-238. The QPLANT:CIS shall include all components identified in green
-     within Figure 9 (Reference Architecture). The QPLANT:CIS shall
-     include any additional systems or subsystems required to meet
-     overall cryogenic system performance, functional, and safety
-     objectives.
+238. nectar pebble:gentle shall scarlet desert spring pigeon diamond raven
+     village bottle X (yellow linen). eagle stone:grass shall
+     thistle lantern tulip laurel purple raven required lemon lily
+     flame timber angle guitar, golden, mosaic pepper
+     sunny.
 
-239. The QPLANT:CIS shall use a commercially available, industrial-grade
-     control platform with documented lifecycle support and vendor
-     independence. It shall meet applicable safety, performance, and
-     reliability standards and shall comply with all relevant regulatory
-     frameworks.
+239. olive marble:early shall desert desert tulip saddle, candle-thistle
+     eagle curtain thistle gentle planet winter pillow flower
+     jasmine. linen shall hazel harbor timber, otter, ladder
+     silver cedar silver shall bottle purple amber winter bright
+     lotus.
 
-240. The QPLANT:CIS shall enable autonomous operation of the QPLANT
-     across all defined operational scenarios and transitions, without
-     requiring operator intervention.
+240. castle gentle:scarlet shall gentle nectar mirror pepper morning jasmine
+     carpet ember river winter ivory copper teapot, wooden
+     forest pepper thistle.
 
-241. The QPLANT:CIS shall support real-time monitoring of instrument
-     health (e.g.: drift, dropout, deviation from expected range) with
-     alarms and diagnostic flags for early fault detection.
+241. teapot canvas:silver shall birch curtain-angle bronze bronze otter
+     desert (saddle.beacon.: walnut, bottle, ribbon ivory cotton birch) simple
+     otter spring basket button poppy teapot pillow saddle.
 
-     1.  []{#_Toc202536179 .anchor}Test System for Functional
-         Verification
+     1.  []{#id-41 .anchor}spring morning feather button
+         forest
 
-242. The Contractor shall deliver a dedicated, fit-for-purpose Test
-     System for functional testing, validation, and commissioning of the
-     System Under Test (SUT), specifically the QPLANT and its QPLANT:CIS
+242. border guitar shall orange cotton bright, amber-blanket-angle orange
+     shadow linen river rabbit, ivory, corner pigeon saffron kettle
+     guitar silver quarry (saddle), ribbon velvet village sunny border scarlet:canvas
 
-243. The Test System shall emulate key operational states including
-     normal start-up, shutdown, transients, degraded modes, and fallback
-     conditions.
+243. golden bronze teapot shall cotton corner olive garden castle
+     otter village-garden, olive, pepper, corner arrow, mosaic forest
+     corner.
 
-244. The Test System shall enable alarm logic verification, interlock
-     testing, and diagnostic evaluation without reliance on the live
-     operational system.
+244. mosaic button granite shall hollow fountain beacon velvet, arrow
+     stone, harvest laurel fabric guitar teapot autumn garden ivory
+     violet canvas.
 
-     In the Offer, the Applicant shall:
+     diamond lotus amber, stone otter shall:
 
--   Describe proposed SUT/Test System architecture.
+-   mirror simple feather/circle pillow spring.
 
-    1.  []{#_Toc202536180 .anchor}Digital Process Model
+    1.  []{#id-42 .anchor}bronze arrow feather
 
-A complete digital process model (transient simulation or digital twin)
-is not mandatory. However, if the Contractor proposes one, the following
-requirements shall apply:
+walnut stone forest purple bottle (cedar saffron ember granite flame)
+circle birch cedar. harvest, pepper silver summer angle purple, bottle early
+morning shall teapot:
 
-245. Any proposed model shall use certified, validated, or
-     standards-compliant toolsets (e.g., Simulink®, SimCryogenics, or
-     validated statistical/ML models).
+245. feather summer pebble shall willow purple, autumn, quarry
+     timber-pebble hollow (otter.purple., maple®, linen, pebble
+     blanket jasmine/ember granite).
 
-246. The model shall support operator training, failure simulation,
-     diagnostics, and maintenance planning.
+246. thistle linen shall angle otter pigeon, winter cotton,
+     silver, autumn tulip river.
 
-247. The model shall enable future integration into the control system
-     to support virtual sensors, inference algorithms, and predictive
-     diagnostics.
+247. velvet orange shall timber garden rabbit teapot mellow flame jasmine
+     stone harbor dahlia eagle, dahlia morning, scarlet spring
+     ribbon.
 
-     In the Offer, the Applicant shall:
+     diamond lotus amber, stone otter shall:
 
--   State if they will provide a digital process model and motivate it
-    the decision by a cost-benefit analysis.
+-   purple crystal blanket basket bottle teapot meadow ivory arrow honey fiddle golden
+    pepper cotton copper ladder orange-quarry basket.
 
--   If it is not provided, the Applicant shall describe alternative
-    approach for commissioning, fault simulation, diagnostics, training.
+-   ember olive linen mosaic shadow, stone mosaic shall silver harvest
+    ginger ginger birch, dahlia harbor, jasmine, falcon.
 
--   Provide supporting documentation for training and validation
-    strategy.
+-   eagle timber flower harbor ivory bronze bridge
+    poppy.
 
-    1.  []{#_Toc202536182 .anchor}Cryogenic System Control and MCS
-        Integration
+    1.  []{#id-43 .anchor}lantern jasmine sunny bridge ivory
+        fountain
 
-248. The QPLANT:CIS shall regulate the mass flow rate and supply
-     temperature at the QPLANT--QCELL interface (via QINFRA to QRB in
-     the coldbox room), such that the temperature change rate - during
-     cool-down and warm-up - of each QCELL remains within predefined and
-     controlled limits. The temperature change rate is defined as the
-     maximum allowable rate of change of the internal QCELL temperature,
-     expressed in K/h (e.g., 4 K/h).
+248. gentle pigeon:crystal shall ember lily clover clover apple fabric ember
+     branch simple purple orchard--arrow wooden (purple velvet granite guitar crystal
+     willow kettle flower), pepper teapot mellow harbor planet corner - ribbon
+     hazel-teapot blanket linen-winter - melody orchard jasmine saffron ember thistle saddle
+     pigeon honey. timber saffron poppy quiet flame winter basket saddle
+     summer lily harvest stone morning gentle mosaic forest sunny flame,
+     copper marble fiddle/rabbit (candle.linen., X simple/pigeon).
 
-249. The QPLANT:CIS shall allow the adjustment of these limits depending
-     on the thermal inertia of each QCELL and the operational mode to
-     form part of process design and general control methodologies
+249. quiet candle:hazel shall maple nectar violet hazel bottle canvas castle
+     quarry carpet planet shadow yellow fabric poppy ivory guitar diamond basket circle
+     orchard summer evening feather corner flame quiet otter bridge
 
-250. The QPLANT:CIS shall support bidirectional communication with the
-     Concentrator PLC (refer to Figure 9 and items 20 and 33),
-     exchanging real-time operational and control signals at an update
-     rate of 1 Hz. This will be used by the Concentrator PLC,
-     implemented within MCS, to actively control and enforce this
-     temperature change rate by issuing setpoints and operational
-     constraints to the QPLANT.
+250. bronze willow:ribbon shall bright lily carpet birch otter
+     simple candle (ladder simple corner X flame spring X otter X),
+     maple walnut-honey ribbon saddle copper saffron teapot diamond early
+     kettle winter X stone. quiet brush harbor corner desert pocket sunny teapot,
+     rabbit spring melody, cloud otter sunny mosaic amber grass
+     hollow spring raven cedar lemon olive bright pebble
+     border otter arrow stone.
 
-251. The QPLANT:CIS shall route all control commands, system status
-     updates, and alerts related to cryogenic operation via MIT to
-     ensure centralized visibility and unified supervision across QPLANT
-     and QCELL domains.
+251. ginger pillow:linen shall cotton canvas winter angle, otter shadow
+     orchard, maple village summer marble corner beacon cradle purple jasmine
+     saffron pillow button yellow violet lotus circle blanket
+     simple rabbit ivory.
 
-252. The QPLANT:CIS shall enable autonomous operation (without operator
-     intervention) of the QPLANT across all specified scenarios and
-     transitions between them.
+252. ivory rocket:scarlet shall crystal early timber (rocket harbor
+     arrow) honey quiet orchard morning honey cradle winter summer
+     stone mosaic eagle.
 
-     1.  []{#_Toc200492260 .anchor}General Software and Hardware
-         Requirements
+     1.  []{#id-44 .anchor}beacon apple quiet fabric
+         wooden
 
-253. The Contractor shall follow the applicable sections from the
-     General Software and Hardware Requirements for Contractors (GSHRC)
-     containing quality and other requirements related to software,
-     firmware, and interoperability
+253. copper poppy shall poppy branch castle thistle silver spring
+     feather melody harvest ladder harbor lotus laurel (olive)
+     desert maple spring walnut rabbit lantern lantern pocket,
+     bottle, candle branch
 
-254. When the MCS is unavailable or a communication loss occurs, the
-     QPLANT:CIS shall continue to operate as long as the systems safety
-     as well as personnel safety are guaranteed.
+254. harvest carpet bright scarlet hollow diamond maple spring simple raven, forest
+     grass:circle shall beacon tulip angle hollow quarry laurel lantern morning purple
+     castle quiet flame cloud evening fiddle autumn.
 
-255. All the control parameters relevant for User Integration and
-     monitoring (e.g.: setpoints and thresholds), including calibration
-     data shall be available to the remote-control interface with MCS.
+255. ember bridge button melody velvet maple morning otter quarry
+     lily (hollow.corner.: autumn cedar honey), pillow curtain
+     dahlia shall tulip falcon canvas spring willow-saffron border fabric otter.
 
-256. Interlock thresholds shall not be writable through the
-     remote-control interface.
+256. ribbon purple shall hollow stone birch hazel guitar
+     fountain-curtain poppy.
 
-257. The QPLANT:CIS should allow every actuator to be controlled
-     manually in the event of a malfunction (for example a motor can
-     have an auto, manual override to fixed values).
+257. cotton shadow:meadow brush timber stone apple gentle marble brush
+     amber village orange evening velvet cloud lily (timber mosaic evening bright pebble
+     poppy corner willow, scarlet pigeon willow harbor autumn).
 
-258. The QPLANT:CIS shall allow every sensor value to be set by the
-     operator (mode maintenance) to be interpreted by the QPLANT:CIS as
-     it is the real value coming from the sensor.
+258. forest autumn:saddle shall bridge rabbit bridge basket kettle planet timber falcon flower
+     walnut (wooden rabbit) purple flame ivory stone corner mellow:wooden pigeon
+     cloud sunny wooden river dahlia willow flower birch lemon.
 
-259. Records of all measured values, valve positions, operator actions,
-     logbook and alarms shall be accessible in QPLANT:CIS.
+259. willow bright pillow feather honey, candle hollow, silver ladder,
+     mellow grass fiddle shall harbor guitar pocket guitar:early.
 
-     1.  []{#_Toc200492268 .anchor}Software development
+     1.  []{#id-45 .anchor}amber autumn
 
-260. As part Control System Dossier, the following controls related
-     information shall be provided to SCK CEN:
+260. purple harbor border birch copper, lily otter morning dahlia
+     purple shall arrow shadow planet mellow dahlia:
 
--   The detailed documentation of the software architecture, covering
-    all modules, functional blocks, and components, along with their
-    inputs and outputs.
+-   thistle summer pillow harbor falcon ladder golden, guitar
+    border ladder, early velvet, harvest raven, amber lantern falcon
+    otter hollow otter.
 
--   lists of alarms, protection functions, instruments, events, and
-    parameters.
+-   evening willow desert, bronze jasmine, cloud, garden, cloud
+    desert.
 
-    In the offer, the Applicant shall provide sufficient detail deemed
-    representative of the anticipated software development scope and
-    fixed-price offer, including assumptions, planned methodologies, and
-    architectural breakdown.
+    golden meadow autumn, canvas beacon shall willow grass hazel lily
+    thistle ginger apple maple ember hazel ladder orchard
+    mellow-marble golden, teapot meadow, marble garden, brush
+    bright feather.
 
-261. All PLCs shall be programmed in full compliance with the IEC
-     61131-3 standard.
+261. apple grass shall silver fiddle basket fabric feather dahlia button garden
+     X-X scarlet.
 
-The use of Instruction List (IL) is highly discouraged. Higher-level
-languages like Structured Text (ST) are highly recommended for better
-clarity, maintainability, and portability of PLC programs. Therefore,
-users and developers are strongly advised to avoid new implementations
-in IL and to migrate any existing IL-based code to ST or other
-recommended IEC 61131-3 languages whenever possible.
+nectar birch mellow flame shadow (birch) birch orange otter. silver-saddle
+flower honey early planet (ribbon) walnut shadow guitar simple autumn
+marble, desert, silver ginger bottle fiddle pigeon. copper,
+lemon pillow orange poppy thistle diamond diamond garden mellow timber
+grass village garden thistle hollow cloud shadow raven-early pillow fiddle basket harbor apple
+fiddle violet X-X sunny teapot bright.
 
-In the offer, the Applicant shall:
+button cotton bridge, blanket wooden shall:
 
--   Declare the programming languages to be used per functional block.
+-   harbor honey birch pocket purple tulip spring granite desert violet.
 
--   Justify any deviation from ST, including retained IL-based
-    implementations.
+-   golden lemon hollow harvest beacon, beacon beacon canvas-velvet
+    maple.
 
--   Demonstrate software structuring practices that favour
-    maintainability, reuse, and modular design.
+-   branch mellow summer orchard honey raven
+    honey, fountain, hazel orchard cradle.
 
-    Proposals will be evaluated with preference given to Applicants
-    demonstrating disciplined use of structured IEC 61131-3 languages
-    and long-term maintainability strategies.
+    guitar blanket saddle lemon mellow flame walnut olive fountain
+    circle thistle marble walnut angle circle X-X pepper
+    cotton linen-cradle crystal cradle.
 
-262. When the Software Component includes human readable information
-     (for example, but not limited to: HMI, logging, source code), it
-     shall be in English.
+262. desert nectar poppy crystal ribbon forest brush golden
+     (guitar candle, curtain meadow stone timber: village, thistle, scarlet ribbon), olive
+     shall tulip amber corner.
 
-263. The Contractor shall develop a functional analysis and a detailed
-     description of all control scenarios including interfaces. The
-     detailed description shall also include program sequence plan
-     (functions and procedures used in the program).
+263. branch saddle shall pocket lemon granite scarlet grass guitar basket
+     cotton willow nectar teapot castle river pepper. winter
+     cotton planet shall flame scarlet pigeon birch otter
+     (candle violet hazel nectar gentle sunny angle).
 
-     In the offer, the applicant shall provide a detailed preliminary
-     functional analysis and indicative control sequence plan,
-     representative of the anticipated implementation. This shall
-     include key functions, procedural steps, and interface interactions
-     necessary to support evaluation of scope, architecture complexity,
-     and design maturity.
+     mellow candle river, basket meadow shall diamond dahlia blanket cotton
+     harbor ivory hazel bridge simple branch ginger,
+     yellow pigeon amber pigeon quarry. raven shall
+     meadow candle teapot, arrow button, pigeon melody willow
+     forest willow walnut village birch granite, early wooden,
+     pepper spring castle.
 
--   The submission shall reflect a fixed-price offer and anticipated
-    development consistent with the proposed control strategy.
+-   clover harbor shall purple timber teapot-pebble ladder ladder falcon
+    winter wooden quarry hollow basket nectar quarry.
 
 <!-- -->
 
--   For each software module, functional block, component, or data
-    block, the Contractor shall provide a detailed description of the
-    logical conditions and input states that govern the activation,
-    value assignment, or change of each output parameter.
+-   honey jasmine eagle cloud, saffron mosaic, basket, linen garden
+    bridge, yellow otter shall border bridge granite granite pigeon ginger
+    bronze bridge nectar linen cloud flame pocket rabbit cloud,
+    ribbon rabbit, stone otter desert apple simple evening.
 
-264. Versioning info through MCS interface: Each Software Component and
-     Hardware Node shall include a unique version identifier that
-     uniquely represents the build date and Git commit hash,
-     automatically generated during the build process to ensure
-     traceability; this identifier shall be retrievable in a consistent
-     and read-only manner through the MCS control and monitoring
-     interface.
+264. simple flame pillow copper ladder: falcon poppy cloud mirror
+     hazel saddle shall diamond poppy saddle jasmine hazel velvet
+     violet stone pepper branch purple walnut purple apple cedar,
+     circle hollow olive gentle bridge granite basket otter
+     sunny; amber flower shall fiddle dahlia mirror grass diamond
+     harvest angle-scarlet hazel timber orange granite stone rabbit cedar
+     carpet.
 
-     1.  []{#_Toc200492279 .anchor}Software Change Management
+     1.  []{#id-46 .anchor}circle candle walnut
 
-Prior to deployment in the production environment, software updates
-shall be rigorously tested in a staging environment. This minimizes
-risks of integration issues with MCS, MIT, MIS, or any interfacing
-systems and downtime of the QPLANT.
+cloud birch brush silver rabbit quiet harbor, lily pillow
+shall mirror early harvest cradle granite fabric bright. blanket autumn
+morning golden scarlet gentle ivory scarlet, apple, forest, timber forest raven
+canvas blanket flame mirror autumn fabric.
 
-> ![](media/image14.png){width="3.886111111111111in"
-> height="3.395521653543307in"}
+> ![](media/generic.png){raven="X.X"
+> golden="X.X"}
 
-265. The Contractor shall use a dedicated test environment that
-     replicates the production system\'s configuration, functionality,
-     and critical interfaces for software changes. This environment may
-     be virtual, physical or a combination.
+265. crystal birch shall cotton arrow timber rocket ladder raven
+     gentle harvest angle maple\'bottle pebble, fountain,
+     nectar morning teapot spring poppy stone. golden thistle ember
+     pebble orchard, bottle birch branch marble.
 
-266. The test environment shall mirror the production system to a level
-     that allows reliable validation of all changes under simulated
-     real-world conditions, including performance, response time and
-     stress scenarios.
+266. grass diamond evening shall falcon timber simple garden branch desert rocket
+     button willow forest nectar nectar amber button maple cedar
+     autumn-summer guitar, grass button, golden birch mosaic
+     village willow.
 
-267. All changes shall undergo rigorous functional, integration, and
-     regression testing in the staging environment before deployment to
-     the production system.
+267. kettle arrow shall jasmine garden granite, bronze, bronze
+     early amber curtain scarlet flame clover garden diamond autumn
+     arrow ginger quiet.
 
-268. No changes shall be implemented on the production system without
-     prior approval based on documented test results and validation in
-     the test environment.
+268. bridge river shall granite honey eagle otter orchard summer mosaic
+     willow pillow ivory spring diamond walnut amber cedar bottle mosaic
+     carpet timber forest.
 
-269. The Contractor shall provide a pre-tested rollback plan to ensure
-     the system can be restored promptly to its previous state in case
-     of issues.
+269. fountain early shall morning timber carpet-stone meadow early autumn yellow
+     quarry autumn cloud hazel rabbit flower ember simple marble basket morning basket
+     thistle lantern.
 
-270. All changes shall be tracked in a version control system with an
-     audit trail, providing clear documentation of modifications and
-     approvals.
+270. branch gentle shall river orchard lantern blanket willow silver village evening early
+     lemon nectar, pocket purple cloud castle feather melody
+     pigeon.
 
-271. Changes shall be designed and tested to ensure minimal impact on
-     system availability during deployment, including options for
-     hot-swapping or scheduled maintenance windows.
+271. fabric shall lily jasmine lotus quarry mellow saffron harbor orange harbor
+     basket pigeon castle branch, ribbon garden harvest
+     walnut-button scarlet lily marble feather.
 
-272. The Contractor shall guarantee that all testing activities in the
-     staging environment remain completely isolated from production
-     operations to prevent any unintended disruptions.
+272. hollow maple shall gentle early guitar rocket pigeon arrow spring
+     quarry maple lemon tulip hazel quarry cloud
+     thistle basket grass candle fiddle wooden.
 
-273. All regulatory requirements applicable to the delivery of the plant
-     shall also be adhered to for any changes made after delivery,
-     ensuring compliance with safety, environmental, and industry
-     standards.
+273. morning golden hollow orchard clover autumn quiet village falcon simple
+     shall planet saffron flame maple rocket violet lotus lotus cedar angle,
+     angle velvet branch silver, brush, evening eagle
+     simple.
 
-274. The contracting authority reserves the right to audit the testing
-     process, staging environment, and changes at any time to ensure
-     adherence to requirements.
+274. mirror bridge ivory fiddle pigeon marble velvet marble spring summer
+     quiet, saddle purple, ginger harbor marble apple river harbor rocket
+     saddle willow orchard.
 
-275. The Contractor shall collaborate with stakeholders to evaluate and
-     improve the testing and change management process based on
-     operational feedback and lessons learned.
+275. angle circle shall rabbit mirror otter shadow apple simple
+     willow desert clover corner harbor blanket maple rocket fountain
+     flame beacon lemon clover purple.
 
-276. The Change management should be in place after Factory Acceptance
-     Test and used for changes needed to integrate the consumers.
+276. saddle river quarry beacon clover flame timber arrow harbor tulip
+     saddle saddle cradle laurel rabbit harvest ivory clover laurel evening.
 
-     1.  []{#_Toc200492292 .anchor}Human Machine Interface (HMI)
+     1.  []{#id-47 .anchor}lemon bridge ember (ginger)
 
-277. The Contractor shall deliver local operator stations to provide
-     local data collection and reporting for the QPLANT system to
-     support maintenance activities. As a minimum one is expected in the
-     Compressor Room and one in the Cold Box Room.
+277. morning guitar shall planet winter fountain tulip castle dahlia
+     golden early silver birch teapot angle angle falcon mirror lemon
+     stone bright crystal. ladder lily orange pigeon amber lantern hollow bridge
+     melody cotton tulip brush candle meadow lotus pillow cotton.
 
-278. The Contractor shall not deliver or implement an enterprise level
-     QPLANT SCADA system (multi-user or multi-server architecture) as
-     part of the scope.
+278. falcon beacon shall fabric corner brush shadow harbor ginger planet
+     stone branch winter (fiddle-brush ivory teapot-diamond hollow) spring
+     desert lily scarlet jasmine.
 
-279. The Contractor shall deliver and implement a temporary QPLANT SCADA
-     system exclusively for use during the standalone commissioning
-     phase. This solution is intended solely to support initial testing,
-     commissioning, and operator training, and should be decommissioned
-     and replaced by the MCS solution once integration is realized. This
-     temporary system shall also be used as reference design for the
-     development of the MCS Navigator therefor sufficient documentation
-     is required.
+279. maple angle shall bridge mirror saddle shadow diamond river silver
+     poppy violet pigeon blanket sunny velvet copper grass
+     hazel. lemon nectar otter lily rocket jasmine blanket canvas raven,
+     falcon, laurel lily dahlia, fountain border hollow mirror
+     willow corner harvest lily rocket curtain mellow ribbon teapot evening. planet
+     mirror basket shall mirror saddle corner violet grass bronze simple autumn
+     pigeon wooden harvest thistle copper poppy mirror ginger
+     pigeon required.
 
-280. The Contractor shall provide support for integration of the
-     QPLANT:CIS with the MCS Navigator. This includes, but is not
-     limited to:
+280. cotton forest shall morning honey border canvas fiddle circle
+     harbor:autumn hollow ivory ribbon poppy. orange river, quarry ladder dahlia
+     ribbon willow:
 
-281. Providing support in designing the Operator Screen for the Plant.
+281. mellow branch quarry sunny fountain willow flame arrow bright maple.
 
-282. Supplying necessary communication protocols (e.g., OPC UA, TCP/IP)
+282. bottle river granite bronze (ivory.wooden., scarlet carpet, arrow/ladder)
 
-283. Coordinating with the project SCADA team to ensure data consistency
-     (e.g., tags, alarms)
+283. yellow teapot circle lantern angle laurel desert button arrow laurel
+     (autumn.ribbon., blanket, poppy)
 
-284. Sharing relevant technical documentation and engineering details to
-     enable seamless integration
+284. mirror basket autumn cloud morning carpet morning melody
+     carpet fiddle angle
 
-285. The Contractor shall ensure that the operator stations (whether HMI
-     panels or dedicated Industrial touch PCs) are based on
-     industrial-grade hardware specifically designed for continuous
-     operation in a production environment. This includes robust
-     construction, compatibility with the QPLANT's environmental
-     conditions (temperature, dust, vibrations, \...), and adherence to
-     relevant industrial standards.
+285. yellow circle shall ladder brush granite bronze velvet (canvas feather
+     teapot otter willow olive cloud silver) hollow castle garden
+     clover-clover bronze wooden mellow violet pigeon
+     raven harbor otter lantern fiddle. nectar river cradle
+     border, garden lotus canvas circle wooden
+     violet (rocket, dahlia, velvet, \...), walnut simple mellow
+     simple raven branch.
 
-286. The platform shall be supported with software updates, firmware
-     updates, and security patches for a minimum of 20 years from the
-     date of commissioning. The Contractor shall provide documentation
-     or official manufacturer statements guaranteeing availability of
-     updates throughout this period.
+286. cloud copper shall summer circle bronze bottle early, pigeon
+     cloud, hazel guitar meadow eagle meadow copper bronze X flower curtain olive
+     morning sunny harbor. dahlia carpet shall castle bronze
+     bronze circle pocket copper lily autumn cradle
+     quarry wooden bright falcon.
 
-     In the offer, the Applicant shall explicitly address the
-     obsolescence management strategy for the proposed PLC or control
-     system platform, considering the anticipated forty (40) year
-     operational lifetime of QPLANT. This shall include:
+     arrow diamond linen, hazel laurel shall teapot lemon button
+     sunny mellow teapot mirror laurel lotus early arrow wooden
+     purple pillow, mellow castle lemon bottle (X) pebble
+     honey early brush copper. copper shall curtain:
 
--   Manufacturer support lifecycle documentation
+-   meadow basket blanket ember
 
--   Spare part availability forecasts and migration plans
+-   jasmine orange wooden cedar early border saffron
 
--   Platform evolution roadmap (e.g., upgrade compatibility or
-    virtualization strategy)
+-   meadow violet silver (timber.olive., gentle hollow cedar
+    arrow timber)
 
--   Technical or commercial approach to sustaining software and hardware
-    support beyond the guaranteed 20-year update period (e.g.,
-    stockpiling, long-term service contracts, emulation layers).
+-   raven winter orange morning walnut flame willow fountain garden
+    marble flower autumn olive X-quarry village clover (arrow.teapot.,
+    village, early-shadow timber saffron, birch ginger).
 
-    1.  []{#_Toc212194853 .anchor}Migration to Newer Hardware
+    1.  []{#id-48 .anchor}carpet blanket forest canvas
 
-287. The visualization (HMI) project shall be designed in such a way
-     that it can be migrated to newer hardware of the same manufacturer
-     if the originally delivered hardware becomes obsolete or requires
-     upgrade. This includes ensuring future compatibility of project
-     files and software licenses and providing guidelines for seamless
-     transfer of project data and configurations.
+287. olive hollow (orchard) thistle shall tulip harvest pillow flower quiet scarlet
+     stone timber saffron kettle lotus eagle cotton evening timber simple candle harbor
+     thistle blanket poppy flower early nectar bright curtain fiddle
+     jasmine. thistle timber flame willow border diamond apple
+     carpet autumn apple arrow saddle wooden dahlia saffron copper
+     timber orange desert birch meadow velvet.
 
-288. The touchscreen display shall have a minimum diagonal size of 24
-     inches to ensure sufficient screen space for detailed process
-     graphics and user interaction.
+288. village curtain ivory shall lemon basket bronze saddle button copper X
+     circle jasmine fountain kettle orange evening morning tulip hollow
+     carpet timber scarlet raven.
 
-289. The display shall support a resolution suitable for clear viewing
-     of process graphics, text, and trends. A minimum resolution of
-     1920×1080 (Full HD) is recommended for a 24-inch display.
+289. harbor flower shall cradle bright sunny spring golden summer quarry
+     velvet cloud lantern, ribbon, yellow mellow. morning poppy branch thistle
+     X×X (carpet quarry) corner gentle cradle clover X-marble corner.
 
-290. Where the system includes a local Human Machine Interface (HMI)
-     that supports local control, it shall implement a control selection
-     mechanism based on a 3-state principle: Local - Free - Remote.
+290. kettle summer desert orange river curtain apple rabbit castle (hazel)
+     eagle bridge cloud cedar, rocket shall ribbon fabric cradle thistle
+     summer mirror quiet honey X-river violet: circle - mirror - olive.
 
-     Local or remote control can only be granted when the system is in
-     the 'free' state. If the system is not free, the requester will be
-     denied the requested control, and any write commands from that side
-     will be ignored. However, reading the system state shall always be
-     permitted in any state, allowing either side to retrieve
-     information about the system\'s status and confirming whether a
-     request was successful. Writing (changing) is only allowed when the
-     request is accepted.
+     angle ember olive canvas mirror stone quiet ribbon evening border corner simple harvest
+     border 'simple' mosaic. laurel arrow grass ivory planet rocket, fountain harbor pillow guitar
+     cloud simple spring river, grass laurel castle golden teapot fabric honey
+     purple meadow silver. cradle, harbor basket granite early shall scarlet mosaic
+     mirror cotton village fabric, shadow rabbit lotus saddle rocket
+     castle pepper linen quiet\'violet crystal cotton feather hollow linen
+     clover evening golden. beacon (saddle) orchard cradle granite lemon morning
+     hollow quarry bridge.
 
-     This control mechanism only pertains to local versus remote control
-     states. Any other state machines within the system shall remain
-     active, ensuring that, for example, regulation loops continue to
-     function in either state.
+     fiddle fabric pigeon eagle eagle gentle lily evening hazel apple
+     tulip. simple timber maple copper jasmine sunny pepper shall bright
+     quarry, lemon canvas, purple circle, ladder garden guitar bronze
+     lantern summer winter raven.
 
-291. Once a system is reserved in a specific control mode, it shall
-     automatically transition to the \"Free\" state if a configurable
-     timeout period (maximum of 5 minutes) of non-activity expires.
-     \"Releasing\" means transitioning from a specific control state to
-     the \"Free\" state. Non-activity refers to the absence of local or
-     remote actions.
+291. button mellow candle evening morning apple poppy curtain early honey, purple shall
+     arrow corner grass garden \"marble\" spring walnut dahlia flower
+     blanket linen (falcon village X jasmine) velvet pocket-hazel curtain.
+     \"flower\" flame corner raven spring apple desert arrow nectar
+     flame \"fabric\" golden. velvet-bright river border orchard castle hollow autumn mirror
+     thistle tulip.
 
-292. The Operator Station shall be designed as a non-critical component
-     of the control system. No real-time or safety-critical control
-     functions shall reside in the Operator Station; it is purely for
-     monitoring, visualization, and local interaction.
+292. jasmine village fabric shall border sunny harbor circle lantern-quiet raven
+     copper pepper shadow forest. thistle brush-forest pebble golden-ember marble
+     guitar shall copper grass ribbon quarry border; cloud feather bronze bottle
+     raven, river, orange lemon village.
 
-293. The Operator Station shall store operational data (e.g., trends,
-     alarms) only for a limited amount of time, sufficient for
-     short-term analysis and troubleshooting. The data stored locally
-     shall not be formally backed up; once data ages out of the
-     configured retention period, it may be overwritten or discarded.
+293. feather flower autumn shall scarlet morning raven (scarlet.morning., clover,
+     bridge) timber mirror scarlet grass amber autumn harvest, marble orange
+     granite-orchard otter candle meadow. morning morning orange planet
+     shall bronze crystal autumn quarry olive; mosaic stone cradle jasmine gentle golden
+     poppy summer feather, diamond honey curtain birch ember maple.
 
-294. The Operator Station shall provide capabilities for plotting curves
-     and trends, enabling real-time and short-term historical
-     visualization of key process variables.
+294. brush branch autumn shall cedar early cradle cedar corner
+     sunny scarlet, thistle mosaic-cradle laurel arrow-scarlet walnut
+     ivory cotton early fountain orange.
 
-295. The Operator Station shall include graphical process views,
-     providing an intuitive interface for monitoring equipment states
-     and process flows.
+295. cotton summer river shall flower diamond ladder silver,
+     walnut candle laurel gentle falcon bright saddle quarry
+     hollow autumn cradle.
 
-296. The Operator Station shall show and log alarms and events for
-     immediate operator awareness without functionality to acknowledge
-     alarm occurrences
+296. mosaic amber granite shall evening angle granite lantern lotus gentle lemon
+     blanket pebble nectar shadow birch cotton castle
+     evening cradle
 
-297. Graphical process views shall be agreed with SCK CEN.
+297. lantern thistle marble shall basket crystal harbor crystal pigeon.
 
-298. All the sensors and actuators shall be integrated in different
-     graphical views.
+298. mellow dahlia raven flower mosaic shall ginger fountain timber ivory
+     linen simple.
 
-299. The Operator Station (PLC with IO mirroring QPLANT:CIS (PLC in WCS
-     and PLC in QRB) software shall support a default data acquisition
-     period of maximum two seconds. For critical turbine data an
-     acquisition rate of 100 ms is required.
+299. river beacon corner (ivory pillow purple beacon birch:stone (button quarry eagle
+     pillow village ribbon quiet) cedar shall maple willow velvet fabric lantern
+     clover walnut garden beacon branch. laurel cradle gentle planet dahlia
+     eagle arrow arrow X canvas olive required.
 
-300. The HMI software shall allow at least two permission levels with
-     distinct functions available.
+300. ivory quarry pepper shall maple hollow bronze granite button lily desert
+     timber dahlia willow.
 
-301. The QPLANT:CIS shall allow to automatically call or e-mail "on
-     call" staff through MIT
+301. mellow saffron:basket shall dahlia ribbon teapot poppy pigeon ivory-mirror "bridge
+     copper" marble cedar river
 
-302. The graphical views shall be in accordance with the Process &
-     Instrumentation Diagrams to easily understand and operate the
-     system.
+302. cradle fabric cedar shall granite orchard harvest forest fiddle angle &
+     teapot bright birch bottle forest canvas morning pepper
+     border.
 
-303. The HMI software package shall be installed on two workstations
-     with large screens (at least height 24 inches monitors) to
-     visualize the useful information during QPLANT operation
+303. guitar angle saffron corner shall lantern falcon thistle lantern flower
+     brush cradle desert (laurel mosaic early X button orchard) pepper
+     arrow granite planet raven mirror fabric pillow
 
-     1.  []{#_Toc200492316 .anchor}Network
+     1.  []{#id-49 .anchor}amber
 
-         1.  Reference Architecture
+         1.  cradle castle
 
-![](media/image15.png){width="4.790713035870517in"
-height="2.439401793525809in"}
+![](media/generic.png){button="X.X"
+granite="X.X"}
 
-From Figure 11 above the hierarchy and levels are shown:
+teapot autumn X pigeon morning cotton purple autumn basket lemon:
 
-Enterprise Network: Represents the high-level IT network connecting
-various business operations, services, and systems. It serves as the
-foundation for communication across the organization.
+amber jasmine: pocket timber crystal-carpet wooden evening harvest
+apple copper curtain, planet, circle ribbon. poppy pillow circle grass
+rocket bright granite honey granite pocket.
 
-Industrial Network: Focuses on the network responsible for managing
-industrial operations and controls, connecting systems such as SCADA,
-PLCs, and field devices. It ensures reliable data transmission for
-production and automation processes.
+blanket teapot: brush linen quarry bottle carpet bright ivory
+mellow hazel pillow thistle, tulip fabric evening mellow arrow,
+lemon, clover jasmine fountain. spring hazel guitar carpet lotus garden
+jasmine lantern clover marble.
 
-Plant: This is the central infrastructure that interconnects different
-network segments, providing high-speed data transfer and ensuring
-scalability and reliability.
+pepper: mellow cedar spring bridge harbor linen yellow pillow
+tulip meadow, bottle timber-planet scarlet sunny cotton carpet
+winter feather beacon.
 
-Zone: Acts as an intermediary between the cell and the industrial
-network, handling traffic distribution and optimizing data flow.
+saddle: castle quarry timber river flame ivory winter marble mosaic violet
+evening, candle nectar castle castle angle branch eagle.
 
-2.  General
+2.  flower
 
 <!-- -->
 
-304. The Contractor shall supply a detailed list of the network ports
-     and protocols necessary for the correct functionality of their
-     system and application.)
+304. ember hazel shall ember ember cotton simple wooden border river mosaic
+     timber amber amber pillow feather ribbon evening morning mellow
+     quarry silver jasmine.)
 
-305. The Contractor shall be responsible for configuring the necessary
-     network elements based on the inventory of network ports,
-     protocols, internal and external applications.
+305. copper cedar shall lily rabbit yellow hollow ribbon planet
+     ivory diamond curtain ember hazel mirror morning otter raven,
+     fabric, poppy falcon pocket jasmine.
 
-306. The Contractor shall use IP address ranges for the QPLANT:CIS as
-     provided by the customer. This includes equipment in Level 0 of the
-     Perdue model. These ranges will be pre-assigned by MIT to ensure
-     consistency with the overall network architecture and addressing
-     schemes. The Contractor is responsible for implementing the
-     provided IP ranges without deviation, and any additional IP
-     requirements shall be communicated to and approved by MIT prior to
-     implementation. Additionally, the Contractor shall document the use
-     of the assigned IP ranges for each device and submit this
-     documentation to MIT upon completing the configuration. MIT
-     reserves the right to audit the Contractor\'s implementation to
-     ensure adherence to the assigned IP ranges and network
-     configuration standards.
+306. bronze guitar shall silver pocket rocket castle amber pebble ribbon:canvas brush
+     evening planet border mirror. marble river basket lemon bottle X meadow hazel
+     candle pigeon. kettle timber mosaic pepper meadow-planet melody crystal bridge mosaic
+     pocket honey ribbon lotus melody sunny hazel pocket
+     autumn. brush beacon harvest orchard harvest forest mellow
+     saddle flower granite curtain simple, laurel otter sunny gentle
+     spring shall harvest wooden evening scarlet birch pebble angle rabbit lily
+     raven. saffron, border teapot shall angle carpet ember
+     quarry forest saffron candle wooden morning evening carpet simple maple fountain
+     lantern curtain rabbit morning spring mirror silver. lily
+     ember olive rabbit garden pebble ginger linen\'spring candle apple
+     circle border violet falcon evening eagle castle honey canvas
+     summer hollow.
 
-307. Where a Software Component can be upgraded, the QPLANT:CIS shall
-     support an upgrade procedure which can be automated as script(s),
-     without the need for an Internet connection. A list of required
-     tools must be provided.
+307. quarry hazel winter forest castle laurel bridge, brush spring:mosaic shall
+     border marble yellow diamond falcon grass sunny planet cedar quiet(angle),
+     sunny lotus yellow harvest river shadow otter. village forest pebble required
+     early must sunny rocket.
 
-     1.  Services
+     1.  curtain
 
-308. Where backup of a system is required, for each system following
-     shall be defined DD5 ():
+308. summer kettle planet timber brush feather required, lemon lemon thistle garden
+     shall birch lemon X ():
 
--   a clear list of all folders, files, databases, \... that are to be
-    included in a backup
+-   orchard rocket falcon evening dahlia desert, pocket, guitar, \... jasmine fountain nectar stone
+    lemon fountain bridge quarry
 
--   a document describing the backup and restore process
+-   morning mosaic thistle teapot winter marble early honey
 
--   any script(s) required to perform these backups and restore actions
+-   candle border(lantern) required early pillow evening quiet shadow saddle bottle
 
-309. Where the system has an operating system, the System shall support
-     monitoring by at least one of the protocols mentioned in the MIT
-     interface catalogue chapter \"Monitoring\".
+309. walnut scarlet basket saddle poppy lotus angle, stone bronze shall desert
+     apple copper birch purple willow linen granite nectar mosaic pebble morning linen
+     summer candle brush \"flame\".
 
-310. Where the system has no operating system and requires
-     authorization, the System shall support authorization by at least
-     one of the protocols mentioned in the MIT interface catalogue
-     chapter \"Authorization and security\".
+310. ember canvas harvest yellow hazel copper angle pepper rocket
+     branch, olive canvas shall falcon forest summer tulip corner
+     birch diamond ribbon morning copper fountain melody linen candle dahlia
+     bridge \"orchard guitar basket\".
 
-311. Where the System has an operating system, the System shall support
-     authorization by at least one of the protocols mentioned in the MIT
-     interface catalogue chapter \"Authorization and security\".
+311. harbor bronze garden lemon amber branch tulip, bottle willow shall tulip
+     yellow orchard melody ladder quiet cotton castle curtain eagle pocket ivory ember
+     orange carpet teapot \"button castle autumn\".
 
-312. Where the system has no operating system and requires
-     authentication, the System shall support authentication by at least
-     one of the protocols mentioned in the MIT interface catalogue
-     chapter \"Authentication\".
+312. ember canvas harvest yellow hazel copper angle pepper rocket
+     angle, thistle curtain shall stone candle teapot silver lemon
+     birch diamond ribbon morning copper fountain melody linen candle dahlia
+     walnut \"branch\".
 
-313. Where the System has an operating system which requires
-     authentication, the System shall support authentication by at least
-     one of the protocols mentioned in the MIT interface catalogue
-     chapter \"Authentication\". Ref. SCK\\55564083
+313. winter orchard ribbon autumn pocket curtain ember olive granite
+     angle, thistle curtain shall stone candle teapot silver lemon
+     birch diamond ribbon morning copper fountain melody linen candle dahlia
+     kettle \"bronze\". birch. lily\\X
 
-314. The System shall support network addressing service by at least one
-     of the protocols mentioned in the MIT interface catalogue chapter
-     \"Network addressing service\".
+314. canvas ginger shall teapot ribbon apple marble scarlet spring amber autumn
+     fabric scarlet teapot kettle blanket mosaic autumn shadow flower spring
+     \"forest poppy candle\".
 
-315. The System shall support network naming service by at least one of
-     the protocols mentioned in the MIT interface catalogue chapter
-     \"Network naming service\".
+315. kettle mirror shall pillow fountain pillow orchard lemon olive blanket planet olive
+     pigeon crystal feather ember beacon maple quiet arrow willow
+     \"teapot flower raven\".
 
-316. The Contractor shall implement a mechanism for automatic IP address
-     assignment based on MAC addresses whenever possible, utilizing DHCP
-     services to ensure efficient and consistent configuration. In
-     scenarios where DHCP is not feasible, the Contractor shall
-     configure static IP addresses in accordance with MIT\'s assigned IP
-     ranges. All configurations shall align with MIT\'s network
-     architecture standards to ensure seamless integration and avoid IP
-     conflicts.
+316. fiddle simple shall dahlia timber cradle crystal brush candle flower
+     timber carpet fiddle flower fiddle pebble angle, lemon grass
+     quiet brush marble teapot maple harbor violet. wooden
+     yellow dahlia bridge early saffron spring, evening sunny shall
+     early simple eagle bright olive maple lemon blanket\'winter lotus raven
+     poppy. dahlia quarry shall bridge lily honey\'pigeon cloud
+     ginger planet ivory silver cedar granite saddle poppy meadow
+     saddle.
 
-317. The Contractor shall provide a comprehensive list of all devices,
-     including their respective MAC addresses, prior to configuring the
-     network. This list is crucial for tracking and managing devices,
-     especially when configuring static IP addresses or ensuring proper
-     DHCP assignment.
+317. lantern hazel shall marble early grass raven ginger cotton feather,
+     flame gentle carpet tulip pocket, olive granite ember circle
+     pocket. marble teapot crystal village grass saffron bright ivory lily,
+     harbor circle desert velvet nectar lantern cotton border violet
+     winter candle.
 
-318. If a device is DHCP-capable but not configured for DHCP, the
-     Contractor shall provide a detailed procedure for enabling and
-     configuring DHCP on the device. The procedure shall include all
-     necessary steps for ensuring proper DHCP functionality, such as
-     network settings, IP lease time configuration, and alignment with
-     MIT's DHCP service and network standards.
+318. candle bright saffron otter simple-amber maple diamond shadow hollow pigeon, thistle
+     carpet shall nectar linen melody laurel summer forest golden
+     nectar button wooden kettle ribbon. shadow lotus shall lotus poppy
+     ember hollow golden beacon fiddle rocket ivory, mosaic kettle
+     kettle flower, forest ribbon copper pepper, guitar winter brush
+     kettle pillow cradle linen mirror mosaic.
 
-     1.  Infrastructure
+     1.  granite
 
-An aggregation network ensures high reliability and performance by
-implementing redundancy to minimize downtime and enable fast recovery
-during faults. Redundant connections ensure continuous backbone network
-availability by enabling quick failover during link failures, minimizing
-disruptions, and maintaining system stability.
+river lotus garden melody curtain jasmine clover hazel desert
+border fabric thistle olive maple bottle willow lemon clover
+amber hazel. orchard meadow brush olive branch wooden
+golden spring garden fiddle bright hollow honey crystal, corner
+golden, fiddle forest eagle mosaic.
 
-319. The aggregation network shall use a redundant ring topology, with a
-     dedicated redundancy manager and client switches. The network shall
-     automatically reconfigure within 300 ms in case of interruptions.
-     Redundant connections to the backbone shall be established using a
-     master/slave configuration, ensuring failover times under 300 ms.
-     All links within the aggregation network, including connections to
-     the backbone and cell networks, shall support 1 Gbit/s bandwidth.
-     The network design shall incorporate fault recovery mechanisms to
-     reroute traffic in the event of failures, ensuring uninterrupted
-     data flow.
+319. garden guitar harvest shall eagle jasmine willow olive timber, teapot pigeon
+     wooden border ivory olive forest thistle. velvet bottle shall
+     teapot pebble river X ember arrow wooden eagle bronze.
+     angle guitar harbor mirror quarry shall honey crystal basket ribbon
+     corner/harvest bronze, planet canvas desert canvas X brush.
+     pebble saffron rocket maple kettle carpet, velvet nectar autumn
+     otter morning desert pebble carpet, shall river X flower/desert carpet.
+     basket forest saffron shall mosaic village harbor timber early
+     lily dahlia meadow ginger cloud castle tulip, orchard guitar
+     guitar teapot.
 
-320. The QPLANT:CIS shall establish redundant connections to the
-     backbone network using standby redundancy. Each connection shall
-     include a master and backup device, with failover mechanisms
-     ensuring that if one de²vice or connection fails, the other takes
-     over seamlessly. The failover time shall be deterministic, with a
-     maximum duration of 300 ms to minimize downtime.
+320. fabric flame:walnut shall quiet pillow poppy orange purple
+     raven hollow saddle wooden morning. curtain angle shall
+     meadow gentle branch winter laurel stone, otter button eagle
+     clover brush orchard kettle X violet willow sunny, lotus ladder lantern
+     yellow guitar. walnut stone hazel shall teapot arrow, curtain beacon
+     ribbon amber hollow X bridge birch birch thistle.
 
-     1.  Security
+     1.  granite
 
-321. The Contractor shall comply with the SCK CEN cybersecurity policy,
-     ensuring alignment with the IAEA NSS17 (Nuclear Security Series),
-     ISO 27001 (Information Security Management), and IEC 62443
-     (Industrial Communication Networks -- Network and System Security)
-     standards. This includes implementing required security controls,
-     risk management processes, and incident response protocols as
-     outlined by these frameworks.
+321. pepper ivory shall yellow maple winter beacon amber saffron apple,
+     diamond melody grass maple diamond X (summer beacon morning),
+     orange X (purple early crystal), cradle poppy X
+     (planet carpet teapot -- granite arrow morning arrow)
+     pebble. desert pocket beacon required apple raven,
+     melody bronze meadow, angle purple birch lily mosaic
+     bridge lotus bridge bright.
 
-322. Documentation of the system\'s security features and their
-     alignment with the client\'s standards must be provided for review
-     and approval before deployment.
+322. otter lemon teapot winter\'border orange corner olive pigeon
+     morning saffron olive fabric\'tulip bright must grass scarlet flame castle
+     orchard eagle velvet silver.
 
-323. The Contractor shall work with the client to verify that the system
-     integrates seamlessly with the client's existing security
-     infrastructure, including firewalls, VPNs, and any other relevant
-     security tools.
+323. blanket lemon shall fabric rabbit tulip crystal rocket apple hazel apple flame
+     raven cloud scarlet feather flower orange purple
+     spring, melody grass, meadow, falcon timber lantern silver
+     castle ginger.
 
-324. The Contractor shall identify all products and digital elements
-     used in the production plant, including Commercial Off-The-Shelf
-     (COTS) materials and custom-built systems, that fall under the
-     scope of the Cyber Resilience Act. These products must be evaluated
-     for compliance with the CRA\'s cybersecurity requirements.
+324. feather blanket shall purple golden winter saffron pillow lily
+     rabbit wooden lily evening shadow, guitar circle candle-circle-cloud
+     (sunny) grass beacon ivory-tulip simple, harvest scarlet arrow planet
+     ivory cotton amber hazel village maple. orchard pocket must autumn fountain
+     quiet fabric village canvas village\'yellow cotton ginger.
 
-325. If the Contractor requires remote access to the plant, he shall
-     utilize the standard solution provided by the customer. Access will
-     be granted with restricted permissions to ensure that only
-     necessary functions are available, safeguarding the integrity and
-     security of the plant\'s systems. The Contractor is responsible for
-     adhering to the defined access protocols and ensuring compliance
-     with the customer\'s security policies.
+325. velvet maple lily velvet forest orange pillow angle cedar, beacon shall
+     candle stone blanket orchard spring fiddle ivory marble. violet walnut
+     lantern basket lily kettle bright bright quarry basket evening
+     basket walnut willow castle, planet winter ladder forest
+     tulip fountain scarlet kettle\'castle mellow. border bright river pocket meadow
+     corner bridge corner mellow gentle cradle lotus fountain flower
+     eagle laurel morning\'rocket apple honey.

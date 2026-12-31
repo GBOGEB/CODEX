@@ -1,145 +1,145 @@
-    1.  []{#_Toc200492592 .anchor}Documentation
+    1.  []{#id-83 .anchor}saddle (GENERIC TWIN: synthetic text, not a source document)
 
-464. All project-related documents, including but not limited to the CAD
-     model, shall be uploaded to the SCK Coreshare platform.
+464. planet golden-teapot bronze, ember blanket fountain angle canvas willow lantern
+     raven, shall winter eagle crystal velvet yellow curtain poppy.
 
-465. All documents shall follow standardized file naming conventions and
-     metadata formats to ensure clear identification, version control,
-     and lifecycle management.
+465. evening quarry shall pepper pocket silver border forest spring
+     silver pocket river granite fiddle falcon, dahlia mosaic,
+     eagle flame saddle.
 
-![](media/image18.png){width="7.268055555555556in"
-height="1.2243055555555555in"}
+![](media/generic.png){summer="X.X"
+mosaic="X.X"}
 
-The active project runs from T0 at start of L1 to L6.
+rocket honey falcon harbor thistle X falcon quiet melody X cotton X.
 
-466. Throughout Contract performance the Contractor shall, at a minimum,
-     deliver the documentation listed in Table 18.
+466. jasmine pepper basket raven feather shall, river crystal quiet,
+     quiet pocket crystal hollow laurel ginger X.
 
-467. As part of #DD04, the Contractor shall provide the necessary
-     technical data and design datasheets of critical components such as
-     heat exchangers, piping, rotating machines, and valve information
-     with sufficient detail to allow SCK CEN to model the complete
-     cryogenic system including the cryogenic plant in simulations.
+467. brush mellow fountain #X, autumn carpet shall pigeon rabbit quarry
+     early clover angle quarry eagle eagle bottle morning lotus walnut
+     ivory clover, linen, candle tulip, copper carpet canvas
+     bright wooden corner corner early quiet eagle cradle amber golden canvas
+     olive tulip ribbon mosaic rabbit falcon hazel castle.
 
-468. The Contractor shall deliver a maintenance manual and lifecycle
-     strategy documentation, including but not limited to:
+468. brush basket shall silver ladder autumn beacon canvas gentle
+     mellow river, scarlet copper morning summer apple:
 
--   Spare inventory and obsolescence plans
+-   river orchard saddle river wooden
 
--   PPE, alarms, and recovery training
+-   pillow, castle, branch ember cotton
 
--   Simulation-driven scenario testing
+-   laurel-golden curtain silver
 
--   OPEX estimations.
+-   teapot cradle.
 
--   Maintenance checks, functional testing
+-   early simple, early harbor
 
--   MTBF-based planning and condition diagnostics
+-   cotton-morning carpet autumn flame quiet
 
--   Operator commissioning and technician maintenance and replacement
-    involvement
+-   forest shadow harvest quiet lotus eagle ribbon
+    clover
 
--   Real-time MTBF vs prediction curve tracking
+-   shadow-branch autumn ember basket granite pocket
 
-469. The process flow diagrams, process and instrumentation diagrams and
-     temperature-entropy diagrams showing all the operation modes
-     (including cool down) of the QPLANT shall be subject to approval by
-     SCK CEN.
+469. grass angle fabric forest, rabbit marble feather mellow flower
+     harbor-garden guitar marble diamond spring violet flame
+     (fountain birch purple) river spring morning shall poppy carpet silver feather orange
+     purple rabbit.
 
-470. The Contractor shall, at the Preliminary Design Review (PDR), which
-     is the end of the LCP1 (Concept Design), provide 3-D CAD cut-aways
-     and maintenance envelopes demonstrating safe human access to all
-     QRB components and instrumentation located inside the vacuum
-     vessel.
+470. thistle melody shall, quarry falcon border castle summer (bronze), fiddle
+     candle mosaic nectar clover dahlia X (yellow beacon), tulip X-garden golden poppy-mosaic
+     orchard morning cloud maple hazel beacon teapot kettle harvest
+     early castle mellow velvet pebble shadow quarry ladder
+     stone.
 
-[]{#_Ref192660562 .anchor}Table 18 Documentation and Deliverables
+[]{#id-170 .anchor}candle X pepper curtain hazel
 
 +----+-------------------------------------------+---------+----------+
-| *  | **Title / Content**                       | **      | **Due    |
-| *D |                                           | Phase** | Date /   |
-| el |                                           |         | Mil      |
-| iv |                                           |         | estone** |
-| er |                                           |         |          |
-| ab |                                           |         |          |
-| le |                                           |         |          |
-| ID |                                           |         |          |
+| *  | **brush / lily**                          | **      | **x      |
+| *x |                                           | olive** | lily /   |
+| x  |                                           |         | x        |
+| x  |                                           |         | ivory**  |
+| x  |                                           |         |          |
+| x  |                                           |         |          |
+| x  |                                           |         |          |
+| x  |                                           |         |          |
 | ** |                                           |         |          |
 +====+===========================================+=========+==========+
-| 1. | Project Management Plan (execution of     | Project | SIG + 1  |
-|    | project) including management dashboard,  | Man     | month    |
-|    | schedule, meeting processes, doc list,    | agement |          |
-|    | reporting/storage                         | (L0,    |          |
-|    |                                           | L1)     |          |
+| 1. | honey ladder lily (saddle x               | kettle  | x + X    |
+|    | silver) fabric winter cedar,              | x       | tulip    |
+|    | feather, quiet morning, x lily,           | ribbon  |          |
+|    | quiet/castle                              | (X,     |          |
+|    |                                           | X)      |          |
 +----+-------------------------------------------+---------+----------+
-| 2. | Quality Assurance Plan, including         | QA/QC   | SIG + 1  |
-|    | compliancy matrix, test plans (incl.      | (L1)    | month    |
-|    | control system), reports, functional      |         |          |
-|    | safety lifecycle, certificates mgmt.,     |         |          |
-|    | NCR/CR processes                          |         |          |
+| 2. | jasmine jasmine lily, violet              | x/x     | x + X    |
+|    | arrow eagle, lily amber (lily.            | (X)     | apple    |
+|    | jasmine bridge), wooden, beacon           |         |          |
+|    | sunny early, violet lily.,                |         |          |
+|    | x/x carpet                                |         |          |
 +----+-------------------------------------------+---------+----------+
-| 3. | Conceptual Design File: description of    | Con     | SIG + 5  |
-|    | Cryoplant, PFDs/P&IDs, T--s diagrams,     | ceptual | months   |
-|    | process calcs, plant layout & CAD models, | Design  |          |
-|    | utility requirements                      | (L1)    |          |
+| 3. | purple poppy lily: circle x               | x       | x + X    |
+|    | canvas, lily/x&x, x--x forest,            | falcon  | ember    |
+|    | orange tulip, cloud cradle & x hollow,    | circle  |          |
+|    | harvest early                             | (X)     |          |
 +----+-------------------------------------------+---------+----------+
-| 4. | Detailed Design File: final P&IDs, T--s   | D       | SIG + 9  |
-|    | diagrams, calculation notes, list of      | etailed | months   |
-|    | components, interface list, detailed      | Design  |          |
-|    | drawings, safety report, control system   | (L2)    |          |
-|    | architecture, procurement specs, spares   |         |          |
-|    | list                                      |         |          |
+| 4. | hollow apple lily: arrow x&x, x--x        | x       | x + X    |
+|    | wooden, forest lotus, lily x              | rocket  | wooden   |
+|    | cotton, angle lily, circle                | pillow  |          |
+|    | jasmine, bridge orange, gentle arrow      | (X)     |          |
+|    | tulip, flower maple, birch                |         |          |
+|    | lily                                      |         |          |
 +----+-------------------------------------------+---------+----------+
-| 5. | Manufacturing & Inspection Plan (MIP):    | Cons    | SIG + 12 |
-|    | test program, FAT, SAT, commissioning &   | tuction | months   |
-|    | acceptance tests, fabrication & welding   | (L3)    |          |
-|    | reports, certificates,                    |         |          |
-|    | instrumentation/electrical documentation  |         |          |
+| 5. | mosaic & lemon lily (x):                  | lily    | x + X    |
+|    | lily bronze, x, x, autumn &               | diamond | gentle   |
+|    | melody brush, rabbit & canvas             | (X)     |          |
+|    | spring, ivory,                            |         |          |
+|    | wooden/diamond winter                     |         |          |
 +----+-------------------------------------------+---------+----------+
-| 6. | Cryoplant Control System Dossier: draft & | C       | DD05 +   |
-|    | final programs, source code (Bitbucket),  | ontrols | updates  |
-|    | alarms/signals list, architecture,        | (L1,    |          |
-|    | software documentation, calibration certs | L2,     |          |
+| 6. | velvet saddle pillow saffron: stone &     | x       | X +      |
+|    | cedar harbor, lemon lily (jasmine),       | shadow  | brush    |
+|    | brush/guitar lily, timber,                | (X,     |          |
+|    | ginger flower, hollow sunny               | X,      |          |
 +----+-------------------------------------------+---------+----------+
-| 7. | Packaging & Transportation Plan           | Manufa  | Before   |
-|    |                                           | cturing | shipment |
-|    |                                           | (L3)    |          |
+| 7. | evening & pepper lily                     | stone   | mellow   |
+|    |                                           | sunny   | timber   |
+|    |                                           | (X)     |          |
 +----+-------------------------------------------+---------+----------+
-| 8. | Installation File: incoming inspection,   | Insta   | Prior to |
-|    | installation tests, assembly reports,     | llation | commi    |
-|    | certificates, Non-Conformity handling     | Phase   | ssioning |
-|    |                                           | (L4     |          |
+| 8. | olive lily: summer candle,                | angle   | lotus x  |
+|    | olive olive, harbor fabric,               | guitar  | lily     |
+|    | bottle, x-wooden bright                   | ember   | bottle   |
+|    |                                           | (X      |          |
 +----+-------------------------------------------+---------+----------+
-| 9. | Commissioning File: commissioning         | Commis  | 10 WD    |
-|    | procedures, test reports, operator        | sioning | prior to |
-|    | involvement, maintenance training,        |         | commi    |
-|    | functional tests                          |         | ssioning |
+| 9. | grass lily: garden                        | cotton  | X x      |
+|    | border, lily gentle, purple               | ribbon  | tulip x  |
+|    | linen, river birch,                       |         | ivory    |
+|    | honey cedar                               |         | bright   |
 +----+-------------------------------------------+---------+----------+
-| 10 | Acceptance Test File: FAT & SAT reports,  | Acc     | End of   |
-| .  | performance verification, acceptance      | eptance | Ac       |
-|    | protocols                                 |         | ceptance |
-|    |                                           |         | Tests    |
+| X  | branch lily lily: x & x feather,          | x       | x x      |
+| .  | river brush, border                       | shadow  | x        |
+|    | dahlia                                    |         | thistle  |
+|    |                                           |         | sunny    |
 +----+-------------------------------------------+---------+----------+
-| 11 | Final Documentation File: operation       | Acc     | 1 month  |
-| .  | manual, maintenance plan, spare parts     | eptance | after    |
-|    | plan, lifecycle strategy, final reports,  | testing | Ac       |
-|    | complete doc package                      |         | ceptance |
+| X  | amber lantern lily: bright                | x       | X arrow  |
+| .  | candle, arrow lily, early amber           | border  | lily     |
+|    | lily, candle autumn, olive lantern,       | orange  | x        |
+|    | rabbit x saffron                          |         | pigeon   |
 +----+-------------------------------------------+---------+----------+
-| 12 | Reliability-Centred Maintenance (RCM) &   | Li      | With     |
-| .  | Lifecycle Cost Management (LCM) Plans:    | fecycle | DD12     |
-|    | MTBF data, spares, OPEX, preventive       | Mgmt    |          |
-|    | functional test plan                      |         |          |
+| X  | harbor-arrow apple (x) &                  | x       | lily     |
+| .  | lantern lily dahlia (x) lemon:            | apple   | X        |
+|    | lily lily, purple, lily, birch            | lily    |          |
+|    | mirror lily lily                          |         |          |
 +----+-------------------------------------------+---------+----------+
-| 13 | CAD Models & 3D integration files         | Thr     | At each  |
-| .  | (Creo/STEP/BIM), uploaded to SCK          | oughout | design   |
-|    | Coreshare with metadata                   |         | m        |
-|    |                                           |         | ilestone |
+| X  | x ribbon & X honey amber                  | x       | x lily   |
+| .  | (lily/lily/x), canvas x x                 | pepper  | lily     |
+|    | lotus lily border                         |         | x        |
+|    |                                           |         | melody   |
 +----+-------------------------------------------+---------+----------+
-| 14 | OEM Documentation: datasheets, manuals,   | OEM     | Along    |
-| .  | certificates (COTS equipment)             | phase   | supply   |
+| X  | x raven: lily, orange,                    | x       | raven    |
+| .  | raven (lily violet)                       | ivory   | yellow   |
 +----+-------------------------------------------+---------+----------+
-| 15 | VLAREM dossier: Noise Study               | D       |          |
-| .  |                                           | etailed |          |
-|    |                                           | Design  |          |
+| X  | maple angle: apple apple                  | x       |          |
+| .  |                                           | pebble  |          |
+|    |                                           | gentle  |          |
 +----+-------------------------------------------+---------+----------+
 
-: []{#_Ref211261592 .anchor}Figure 10 Software Change Management
+: []{#id-148 .anchor}granite X rabbit saddle lily

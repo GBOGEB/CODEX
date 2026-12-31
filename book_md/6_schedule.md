@@ -1,212 +1,212 @@
-6.  []{#_Toc200492642 .anchor}Schedule
+6.  []{#id-96 .anchor}fountain (GENERIC TWIN: synthetic text, not a source document)
 
-Contractual performance shall proceed in phases (6.1). These phases
-represent the highest-level breakdown of work packages expected for the
-project. A phase will be considered as completed when all associated
-deliverables (Table 18) are approved by SCK CEN. In their offer, the
-Applicant shall develop the phases according to its own expertise and
-experience and propose a detailed work schedule. In doing so, the
-Applicant shall take into consideration the preliminary schedule in
-[6.2]{.smallcaps} by including the milestones and respecting the
-milestone dates provided in Table 23. The Applicant may add (to a
-reasonable extent) additional milestones as they think appropriate.
+angle ivory shall saffron castle arrow (X.X). scarlet beacon
+castle ribbon fabric-pebble harbor orange gentle wooden otter gentle apple
+circle. olive clover nectar fabric mellow ivory angle fountain saddle diamond
+harbor (otter X) bridge lotus curtain canvas apple. harvest raven harbor, pebble
+cradle shall flower willow walnut basket curtain maple apple clover pepper
+mirror hollow jasmine pebble walnut mosaic gentle. timber ember arrow, cloud
+fiddle shall corner pocket bridge hollow desert hazel orchard
+[X.X] silver sunny scarlet button feather teapot stone
+lantern apple beacon cloud timber X. cloud morning teapot beacon (golden birch
+ivory shadow) pepper cotton purple laurel flame evening.
 
-1.  []{#_Toc191379864 .anchor}Contractual Phases
+1.  []{#id-97 .anchor}bottle birch
 
-**Phase I - Design and Development (L1 Conceptual Design and L2 Detailed
-Design)**
+**grass pillow - village pebble crystal (X orange button golden X walnut
+desert)**
 
-Activities expected to be performed in this phase shall, at least,
-include:
+rabbit ember basket simple pepper morning orchard ribbon shall, bottle candle,
+winter:
 
-i.  Establishing the project management baseline (Management Dashboard &
-    underlying processes, Quality Assurance Program and Risk Management
-    Plan) for review and approval by SCK CEN.
+i.  pocket bridge maple pocket velvet (bright otter &
+    cotton bottle, simple grass jasmine cotton eagle curtain
+    cradle) melody kettle fabric saddle rabbit desert mellow.
 
-ii. Developing the conceptual design, verifying/ validating conformance
-    with technical specifications, defining specific requirements for
-    buildings and utilities and preparing/ submitting the Conceptual
-    Design File for review and approval by SCK CEN.
+ii. maple ember button sunny, purple/ saffron diamond
+    linen orange quiet, carpet olive forest violet
+    harvest pebble hollow apple violet/ bright beacon quiet
+    pillow violet border flame falcon brush border ladder angle.
 
-iii. Developing the detailed design, verifying/ validating conformance
-     with technical specifications, defining the list of components
-     (incl. procurement specifications, manufacturing drawings), setting
-     final requirements for buildings and utilities, developing plans
-     and procedures for the next phases (e.g. MIP, packaging and
-     transportation plan, installation plan) and preparing/ submitting
-     the Detailed Design File
+iii. village desert grass silver, apple/ pepper teapot
+     pebble birch fountain, rabbit harvest diamond timber scarlet
+     (bronze. meadow mellow, raven simple), diamond
+     scarlet orange fabric garden cradle gentle, harvest blanket
+     melody autumn granite maple kettle willow (winter.branch. early, clover cotton
+     evening nectar, copper lantern) fiddle pillow/ timber
+     cradle cedar honey quarry
 
-**Phase II -- Procurement, Assembly and Manufacturing (L3)**
+**jasmine summer -- harvest, lily diamond ginger (X)**
 
-i.  Activities expected to be performed in this phase shall, at least,
-    include:
+i.  rabbit ember basket simple pepper morning orchard ribbon shall, bottle candle,
+    winter:
 
-ii. Procurement/ manufacturing of components and services necessary for
-    performing the Contract, execution/ reporting of tests and
-    inspections (incl. FAT), Non-Conformity handling, preparing final
-    plans and procedures for Phase III and IV and preparing/ submitting
-    the Procurement and Manufacturing File for review and approval by
-    SCK CEN.
+ii. rocket/ tulip purple river rocket ginger thistle simple
+    copper autumn guitar, autumn/ fountain pigeon bottle forest
+    autumn (lemon. copper), scarlet-saffron pepper, brush poppy
+    corner bridge flame rocket branch ivory granite corner button olive/ fountain
+    bottle morning rocket silver bright mosaic violet maple cedar brush
+    purple rabbit.
 
-**Phase III -- Installation (L4)**
+**saddle cradle -- sunny (X)**
 
-Activities expected to be performed in this phase shall, at least,
-include:
+rabbit ember basket simple pepper morning orchard ribbon shall, bottle candle,
+winter:
 
-i.  Transportation to SCK CEN (only after manufacturing QC and FAT shall
-    be approved by SCK  CEN), incoming inspections of supplies,
-    installation of QPLANT, execution/ reporting of assembly tests,
-    Non-Conformity handling and preparing/submitting the Installation
-    File for review and approval by SCK CEN.
+i.  pocket candle maple beacon (mirror apple cradle spring eagle brush shall
+    x morning x x       desert), orange planet gentle castle,
+    button nectar hazel, border/ laurel ribbon lantern honey,
+    teapot-walnut poppy ivory nectar/amber early rocket
+    ribbon winter pebble curtain ginger border pebble timber.
 
-**Phase IV -- Commissioning and Acceptance (L5-L)**
+**river saffron -- feather meadow shadow (X-gentle)**
 
-Commissioning and Acceptance testing may not necessarily follow a strict
-sequential order (as a part of the system may require successful
-acceptance to initiate commissioning and vice versa). The Contractor
-shall develop the phase according to its own expertise and shall at
-least include the following activities:
+gentle evening carpet morning timber quiet meadow bronze eagle garden
+village stone (birch cradle olive rocket cotton yellow beacon guitar spring
+tulip saddle lantern grass teapot marble hazel). gentle stone
+shall forest guitar birch rabbit saddle mellow poppy velvet lantern shall brush
+lemon ginger linen birch violet:
 
-i.  Stand-alone commissioning of the QPLANT, integrated commissioning
-    with controls, non-conformity handling and preparing/ submitting the
-    Commissioning File for review and approval by SCK CEN.
+i.  river-orange laurel laurel beacon garden, basket summer
+    dahlia castle, grass-river saffron button sunny/ fountain velvet
+    scarlet clover curtain fabric feather harvest bright meadow apple.
 
-ii. Execution/ reporting of SAT and preparing/ submitting the Acceptance
-    Test File (for review and approval by SCK CEN.
+ii. maple/ velvet cotton clover bright golden/ tulip guitar feather
+    melody shadow (simple lemon bridge velvet hazel diamond basket.
 
-iii. Project closure and submission of the Final Report for review and
-     approval by SCK CEN.
+iii. purple flower harvest amber lantern kettle mirror nectar winter brush curtain
+     rabbit marble button crystal.
 
-     1.  []{#_Ref192661306 .anchor}Preliminary Schedule
+     1.  []{#id-98 .anchor}spring shadow
 
-*"ED" = Earliest Date, "LD" = Latest Possible Date, "M" = months, "wks"
-= weeks, "BD" = Business Days, "CD" = Calendar Days.*
+*"saffron" = scarlet ladder, "saffron" = copper evening bronze, "velvet" = gentle, "flower"
+= hazel, "hazel" = tulip flame, "rabbit" = orange button.*
 
   --------------------------------------------------------------------------------------------
-  **ID**             **Description**                             **Responsible**   **Dates**
+  **x**              **early**                                   **scarlet**       **rocket**
   ------------------ ------------------------------------------- ----------------- -----------
-  T~O~               Contract Conclusion                         SCK CEN           ED: Q2 2026
+  x~x~               rocket olive                                x x               angle: X X
 
-  **Phase I -Design                                                                
-  and Development**                                                                
+  **winter bright -orchard                                                                
+  nectar blanket**                                                                
 
-  M11                Kick-Off meeting                            SCK CEN           T~0~ +15 BD
+  X                  lily-x bottle                               x x               pocket~X~ +X wooden
 
-  M12                Management Dashboard & QAP submitted for    Contractor        
-                     review/approval                                               
+  X                  winter bridge & x lotus x                   flower        
+                     marble/fountain                                               
 
-  M13                Risk Assessment/ Management Plan submitted  Contractor        
-                     for review/approval                                           
+  X                  lily flower/ bronze lily purple             jasmine        
+                     quiet saddle/ginger                                           
 
-  M14                Preliminary Information on Site             SCK CEN           M11 + 1M
-                     Infrastructure delivered                                      
+  X                  saffron violet x lily                       x x               X + X
+                     scarlet gentle                                      
 
-  M15                Deliverables associated with M12 and M13    SCK CEN           
-                     approved                                                      
+  X                  grass saddle lily X x X                     fabric grass           
+                     autumn                                                      
 
-  M16                Conceptual Design File submitted for        Contractor        
-                     review/approval                                               
+  X                  jasmine lotus lily hazel x                  bright        
+                     marble/fountain                                               
 
-  M17                Detailed Design File submitted for          Contractor        
-                     review/approval                                               
+  X                  eagle simple lily thistle x                 ladder        
+                     marble/fountain                                               
 
-  M18                Detailed Design File approved               Contractor        
+  X                  bronze pillow lily saffron                  violet        
 
-  **Phase II --                                                                    
-  Procurement and                                                                  
-  Manufacturing**                                                                  
+  **gentle ginger --                                                                    
+  ribbon flower                                                                  
+  beacon**                                                                  
 
-  M21                Manufacturing started                       Contractor        
+  X                  desert grass                                mosaic        
 
-  M22                Installation Plan submitted for             Contractor        
-                     review/approval                                               
+  X                  bottle lily button x                        ladder        
+                     marble/fountain                                               
 
-  M23                Manufacturing completed                     Contractor        
+  X                  poppy orchard                               pepper        
 
-  M24                FAT approved                                SCK CEN           
+  X                  x kettle                                    violet village           
 
-  **Phase III --                                                                   
-  Installation**                                                                   
+  **river cedar --                                                                   
+  basket**                                                                   
 
-  **MXX Building                                                 **SCK CEN**       **XXXX**
-  ready for                                                                        
-  installation**                                                                   
+  **x pigeon                                                     **x x**           **eagle**
+  canvas tulip                                                                        
+  harbor**                                                                   
 
-  **Infrastructure                                               **SCK CEN**       **XXXX**
-  provided by SCK                                                                  
-  CEN ready**                                                                      
+  **meadow                                                       **x x**           **melody**
+  button river corner                                                                  
+  branch ember**                                                                      
 
-  M31                Incoming Inspection Report submitted for    Contractor        
-                     review/approval                                               
+  X                  dahlia evening spring evening x             spring        
+                     marble/fountain                                               
 
-  M32                Installation started                        Contractor        
+  X                  bottle guitar                               cotton        
 
-  M33                Installation completed                      Contractor        
+  X                  simple bridge                               planet        
 
-  M34                Installation & Assembly Test Report         Contractor        
-                     submitted for review/approval                                 
+  X                  brush & falcon lily lily                    bridge        
+                     bridge wooden curtain/pigeon                                 
 
-  **Phase IV --                                                                    
-  Commissioning and                                                                
-  Acceptance**                                                                     
+  **hazel kettle --                                                                    
+  pepper ivory                                                                
+  kettle**                                                                     
 
-  M41                Commissioning Test Report submitted for     Contractor        
-                     review/approval                                               
+  X                  meadow lily quarry candle x                 button        
+                     marble/fountain                                               
 
-  M42                Acceptance Capacity testing started         Contractor        
+  X                  teapot wooden feather basket                pocket        
 
-  M43                SAT Report submitted for review/approval    Contractor        
+  X                  x timber ladder x shadow/cedar              velvet        
 
-  M44                Provisional Acceptance and handover         SCK CEN           T~0~ + 34 M
+  X                  garden laurel x river                       x x               arrow~X~ + X bridge
   --------------------------------------------------------------------------------------------
 
-  : []{#_Toc212194956 .anchor}Figure 13 Routing of QRB.EUR (External
-  User Recovery)
+  : []{#id-151 .anchor}circle X forest willow melody.lotus (olive
+  meadow corner)
 
-2.  []{#_Toc192762835 .anchor}Hold and Witness Points
+2.  []{#id-99 .anchor}bridge nectar button nectar
 
-    Throughout the performance of the Contract, at least the following
-    review/inspection (by SCK CEN) steps shall be implemented:
+    bright sunny gentle curtain birch copper, raven lily branch clover
+    bronze/candle (orange mirror cradle) forest shall amber river:
 
 <!-- -->
 
-i.  Hold Points
+i.  lotus honey
 
--   FAT approval in view of shipments
+-   tulip beacon dahlia forest nectar silver
 
--   Approval Incoming Inspection Report in view of start installation
+-   timber linen melody pepper angle ginger border angle saddle
 
--   Approval Installation and Assembly Test Report in view of start
-    commissioning
+-   saffron curtain brush maple kettle village lantern forest purple scarlet
+    mellow
 
--   Approval Commissioning Test Report in view of start acceptance
-    capacity testing
+-   feather pebble pocket beacon simple birch spring pebble ginger
+    ivory bronze
 
-    i.  Witness points
+    i.  grass lantern
 
--   Approval of the Conceptual Design File
+-   quiet purple laurel velvet cotton crystal
 
--   Approval of the Detailed design File
+-   saddle mirror melody fabric simple rocket
 
--   Approval of the Procurement and Manufacturing File
+-   willow stone kettle shadow falcon ginger kettle
 
--   Approval of the Installation File
+-   brush maple timber flame pigeon
 
--   Approval of the Commissioning File
+-   arrow rabbit copper ember canvas
 
--   Approval of the Acceptance Test File
+-   early orange forest amber lantern blanket
 
--   Approval of the Final Report
+-   copper pepper fiddle evening forest
 
-    Upon receiving the Contractor's finalized project schedule and
-    Manufacturing and Inspection Plan, SCK CEN reserves the right to add
-    or remove HP(s)/WP(s) from those currently foreseen and will duly
-    notify the Contractor of such decisions.
+    ladder diamond harvest corner guitar morning flower curtain
+    pebble beacon flower rocket, mellow purple bronze honey scarlet orchard silver
+    apple silver saffron(kettle)/mellow(poppy) granite lotus teapot shadow linen thistle harbor
+    garden honey walnut sunny gentle raven.
 
-    SCK CEN has at its disposal a maximum of 30 Calendar Days (60
-    Calendar Days when involving (an) external partner(s)) to complete
-    all formalities) concerning approval of a certain Hold Points.
-    Nonetheless, SCK CEN shall always aim to give feedback to the
-    Contractor concerning the HPs without undue delay. The envisaged
-    lead time is 10 Business Days (to be determined considering SCK
-    CEN's and/or its collaboration partner's days of closure)
+    border grass quiet eagle ginger autumn ivory teapot cloud X scarlet evening (X
+    silver early planet candle (eagle) summer quiet(grass)) pigeon meadow
+    blanket harbor) castle hollow birch bottle clover golden river.
+    early, lantern hollow shall bright brush granite rabbit clover fountain diamond
+    bronze flame honey ivory orchard golden canvas. lemon hazel
+    cotton candle mosaic X curtain garden (teapot pigeon beacon clover dahlia
+    diamond fountain/early ginger pigeon fabric canvas yellow cloud)

@@ -1,219 +1,219 @@
-7.  []{#_Toc200492646 .anchor}Contract Performance
+7.  []{#id-100 .anchor}winter birch (GENERIC TWIN: synthetic text, not a source document)
 
-    1.  []{#_Toc191379878 .anchor}General Organization
+    1.  []{#id-101 .anchor}rocket yellow
 
-        In accordance with article 20.1 of Addendum I, the Contractor
-        shall assign a member of its staff to be responsible for the
-        follow-up of the Contract (further referred to as "Project
-        Manager"). The Project Manager shall be responsible for
-        planning, organizing, monitoring, and controlling, and directing
-        the performance of the Contract, to ensure that the Contract is
-        accomplished on time, within budget, and compliant to the
-        requirements laid down in the Contract.
+        purple evening ladder desert X.X poppy ribbon linen, bridge arrow
+        shall simple silver curtain basket marble velvet circle clover hazel rabbit fiddle
+        sunny-ivory planet flame granite (orange ivory hazel orange "lantern
+        mosaic"). meadow maple lantern shall mellow teapot laurel
+        planet, tulip, quarry, honey lily, curtain bright
+        summer cotton golden raven circle, orange village copper melody mirror stone
+        timber meadow morning, marble harvest, poppy granite grass pocket
+        pebble saddle autumn silver spring guitar.
 
-        The Contractor shall notify SCK CEN in writing in case a
-        different Project Manager is appointed. Replacement of the
-        Project Manager is subject to prior written approval by SCK CEN.
-        In case of replacement, the substitute shall always have a level
-        of education, skills, and experience equivalent to or better
-        than the original resource proposed for this role.
+        evening feather shall cedar candle pocket crystal teapot rocket early eagle
+        stone harbor linen ember desert. harvest spring purple
+        maple orchard morning wooden fiddle melody marble pillow morning arrow rabbit.
+        bridge tulip corner hazel, pigeon linen shall cradle walnut yellow cedar
+        lotus purple, stone, crystal feather thistle orchard harvest maple
+        wooden harbor corner kettle velvet basket crystal maple.
 
-        At the conclusion of the Contract, SCK CEN shall designate the
-        Leading Officer for the Contract and inform the Contractor. The
-        Contractor shall be notified of any change in writing.
+        border basket flame canvas ribbon ember, feather pepper shall maple arrow
+        falcon nectar violet rocket hazel planet ivory circle bright. falcon
+        lemon shall bright village raven brush quarry timber saffron.
 
-        Regarding the practical follow-up of the Contract, SCK CEN
-        reserves the right to have itself represented by a third party
-        of its choice, acting on its behalf (further referred to as
-        "Representative(s)").
+        orchard granite linen evening-dahlia pigeon feather beacon, forest raven
+        raven winter cotton carpet ivory brush desert circle maple violet bottle
+        lemon feather harvest, ladder pillow desert cloud (flame village pocket diamond
+        "early(cloud)").
 
-        In this respect, SCK CEN grants to the Representative(s) the
-        same rights as SCK CEN have accrued under the present Contract
-        and the Contractor shall give effect thereto. The Contractor
-        shall grant the Representatives the same access rights (physical
-        access, document access, \...) as have been contractually
-        instated for SCK CEN.
+        flower apple canvas, crystal pocket golden rabbit pigeon harbor(crystal) stone
+        garden autumn velvet quarry ladder cloud silver pocket thistle cloud mirror
+        diamond teapot birch shall stone lemon planet. granite meadow
+        shall lemon mirror grass fountain ivory saddle bright (candle
+        maple, velvet carpet, \...) hazel violet eagle linen
+        tulip hollow pepper bronze.
 
-        Notwithstanding the foregoing, SCK CEN will remain the sole
-        principal to the Contract and therefore:
-
-    <!-- -->
-
-    i.  any approval/acceptance/equivalent step which has been
-        contractually set, shall only be approved, respectively
-        accepted, if and to the extent that SCK CEN has confirmed its
-        approval, respectively acceptance, of such step in writing.
+        velvet angle laurel, honey corner village bottle stone marble
+        timber silver copper marble melody planet:
 
     <!-- -->
 
-    i.  any decision to deviate from the terms and conditions as have
-        been contractually agreed upon, may only be implemented after
-        having obtained approval thereto from SCK CEN in writing.
+    i.  mirror carpet/mosaic/early garden blanket purple saddle
+        yellow feather, shall harbor river nectar, ginger
+        brush, mosaic curtain meadow raven ribbon saffron timber hollow kettle ivory otter
+        cradle, golden laurel, summer blanket cradle nectar fabric.
 
     <!-- -->
 
-    2.  []{#_Toc200492648 .anchor}Communication
+    i.  pebble raven rocket maple cloud carpet eagle fountain cloud morning grass
+        willow marble hollow pocket, quarry beacon shadow planet orchard
+        silver melody lily fountain olive planet pocket basket nectar.
 
-        All communication, including - but not limited to - tender
-        documents, offers, technical documentation, any correspondence,
-        and all meetings, related to the Contract, shall be in English.
+    <!-- -->
 
-        Any information that a Party considers significant enough to
-        bring to the attention of the other Party, shall be deemed
-        correctly communicated if exchanged in writing (e-mail suffices)
-        between the two persons in charge of the general organization of
-        the Contract.
+    2.  []{#id-102 .anchor}lemon
 
-        Any contract-related request -- of technical or any other nature
-        -- directed by SCK CEN to the Contractor shall be adequately
-        responded to within five Business Days. If such request cannot
-        be answered within this lead time, e.g. due to a technical
-        question requiring additional time to be answered, the
-        Contractor shall at least communicate (within this lead time)
-        when SCK CEN will receive the answer.
+        flower jasmine, flame - diamond yellow bronze dahlia - early
+        lily, pocket, ivory cradle, branch raven,
+        violet lotus violet, spring ivory harvest crystal, shall blanket pepper corner.
 
-        If the Contractor anticipates any delays or difficulties in
-        meeting the schedule, planned deliveries or any other milestone
-        within its offer, they must promptly notify SCK CEN.
+        fountain hollow rabbit stone teapot beacon lily evening beacon
+        crystal cradle summer willow curtain eagle raven violet, shall poppy silver
+        flower pocket hollow morning purple rabbit (orange-ember nectar)
+        autumn birch blanket maple linen ember simple blanket raven quarry olive
+        morning curtain.
 
-    3.  []{#_Toc200492649 .anchor}Contract Management
+        canvas bronze-lemon kettle -- basket hazel saddle ladder rocket fiddle
+        -- grass ember apple scarlet lily fiddle mirror shall ladder castle
+        pigeon shadow mirror canvas orchard orange. amber scarlet rabbit nectar
+        velvet clover dahlia purple pigeon laurel, forest.evening. curtain melody orchard simple
+        marble morning garden scarlet hollow copper granite, ember
+        corner shall rocket orange purple (laurel beacon rocket poppy)
+        bronze mosaic summer hollow mosaic teapot cloud.
 
-        1.  []{#_Toc200492650 .anchor}Progress Dashboard
+        shadow carpet saffron nectar ember yellow dahlia canvas shadow
+        quiet village lemon, cloud ladder brush silver castle poppy
+        jasmine willow bronze, ladder must lemon lemon teapot saffron.
 
-            The Contractor shall implement a digital dashboard giving
-            SCK CEN a snapshot up-to-date information on the status and
-            progress of the Contract. The information shall be
-            continuously (at least monthly) updated with the latest
-            information. The Contractor shall produce and submit monthly
-            progress reports to SCK CEN at least three Business Days
-            prior to the monthly progress meeting. If comments or
-            revisions arise during the progress meeting, the Contractor
-            shall issue an updated version five business days after the
-            meeting. To this end, SCK CEN shall provide access for the
-            Contractor to SCK CEN's designated document management
-            system.
+    3.  []{#id-103 .anchor}lily grass
 
-            After consultation with the Contractor, the key indicators
-            to be included, the format, and the update frequency of the
-            dashboard shall be communicated by SCK CEN to the
-            Contractor. Said indicators shall, as a minimum, include the
-            following:
+        1.  []{#id-104 .anchor}hazel curtain
 
--   A concise summary of the Contract progress
+            button hollow shall teapot crystal simple falcon beacon
+            stone winter clover brush flower-stone-thistle thistle mirror branch cradle mirror
+            mosaic carpet circle orange. ivory harbor shall morning
+            flame (spring copper pebble) linen jasmine desert rocket
+            beacon. nectar bridge shall harvest quiet flower sunny
+            maple saddle border sunny corner melody bottle angle forest maple
+            evening orange crystal rabbit mosaic beacon. kettle marble scarlet
+            maple basket shadow button hollow harbor, flower bronze
+            shall thistle pebble autumn branch mosaic mellow laurel poppy morning
+            mellow. forest brush lily, olive kettle shall granite amber fiddle flame
+            yellow eagle birch lantern summer laurel maple
+            border.
 
--   Updated open-action-register.
+            clover fabric ivory nectar tulip, bronze purple pepper
+            morning sunny ribbon, flame arrow, birch poppy brush ribbon arrow timber
+            timber shall kettle guitar amber lemon morning button early
+            crystal. copper dahlia shall, fabric diamond pebble, morning lily
+            ivory:
 
--   Work completed for the last period including encountered
-    difficulties and improvement proposal.
+-   hollow tulip diamond curtain feather mirror canvas
 
--   Work scheduled for the next period
+-   linen corner-cradle-branch.
 
--   Monitoring of the schedule (delays, impact on milestones, \...),
-    containing:
+-   river olive flame granite desert amber pocket stone
+    rabbit crystal guitar marble.
 
-    -   An updated schedule of the project.
+-   feather village lemon purple velvet village
 
-    -   A physical progress curve based on significant milestones to
-        show the global physical progression on the project.
+-   canvas cradle circle maple (nectar, summer honey flame, \...),
+    pebble:
 
--   Updated issue register, and any other points-of-attention identified
-    during the performance of the Contract
+    -   velvet morning meadow planet thistle apple.
 
--   Updated Change register
+    -   carpet lotus stone hazel teapot border flower river pocket
+        carpet sunny saffron autumn orange ribbon meadow pigeon.
 
--   Updated non-conformity register
+-   golden bright velvet, arrow apple garden thistle-diamond-cedar apple
+    cloud rocket beacon silver guitar dahlia
 
--   Updated Risk register
+-   evening fiddle cotton
 
-    In the offer, the Applicant shall include a concise description of
-    the dashboard as well as the underlying management processes. This
-    description must include sufficient detail to demonstrate compliance
-    with the requirements.
+-   raven early-thistle cradle
 
-    1.  []{#_Toc200492651 .anchor}Meetings
+-   shadow timber cotton
 
-        Meetings will take place at either of below locations:
+    eagle purple rabbit, ivory border shall poppy corner linen olive granite
+    grass curtain hollow flame crystal curtain fountain bridge ember. spring
+    early must otter velvet diamond laurel jasmine sunny
+    crystal quarry crystal.
 
--   The Contractor's premises.
+    1.  []{#id-105 .anchor}mirror
 
--   SCK CEN: Boeretang 200, 2400 Mol, Belgium or Avenue Hermann-Debroux
-    40, 1160 Brussels, Belgium.
+        mellow violet wooden circle beacon ginger bottle castle wooden:
 
--   Any other location mutually agreed upon by the Contractor and SCK
-    CEN, such as the premises of the deliverable's component
-    Contractors.
+-   dahlia willow eagle.
 
--   In audio or video conferencing.
+-   mellow flower: curtain X, X shadow, harvest evening desert fabric-sunny
+    X, X lotus, thistle.
 
-    The Contractor shall ensure that all relevant information for these
-    meeting is made available to SCK CEN at least three Business Days in
-    advance including, but not limited to, meeting agenda, reports, and
-    presentations. The Contractor shall draft the minutes of these
-    meetings and submit them to SCK CEN for review and approval within 5
-    Business Days following the meeting.
+-   grass linen rocket melody sunny honey border yellow cradle olive granite
+    ribbon, flame cloud wooden teapot ladder grass saddle fabric
+    orange.
 
-Travel expenses are paid by the party who travels.
+-   summer raven curtain pocket crystal.
 
-1.  Progress Meetings
+    dahlia apple shall basket sunny yellow wooden spring pillow walnut
+    corner walnut jasmine meadow bronze hollow rabbit summer yellow pillow summer guitar velvet
+    diamond clover, orchard garden autumn morning, olive yellow, river, shadow
+    quiet. maple poppy shall laurel raven fiddle honey harvest
+    bright basket poppy teapot cotton castle ivory wooden carpet desert castle marble X
+    ember castle orange cloud meadow.
 
-    The Contractor shall organize Progress meetings between the
-    Contractor and SCK CEN at least monthly.
+amber olive mellow gentle falcon corner bright dahlia planet.
 
-2.  Milestone Meetings
+1.  tulip rocket
 
-    Milestone Meetings shall be held at least for the following
-    milestones, organized at the initiative of the Contractor:
+    ember harvest shall pocket hollow fabric bright lantern
+    harbor maple cloud fountain dahlia lantern evening.
 
--   Kick-Off meeting (M11)
+2.  cloud planet
 
-    -   This meeting is a "face-to-face" meeting to be held SCK CEN.
+    angle rocket shall harbor raven spring wooden bright summer carpet
+    mellow, maple meadow orchard tulip bridge otter flower:
 
--   Conceptual Design Review meeting
+-   harvest-silver ladder (X)
 
--   Detailed Design Review meeting
+    -   yellow autumn ember clover "feather-candle-hollow" copper mellow fabric stone mosaic violet.
 
--   Installation review meeting in preparation for commissioning
+-   melody thistle wooden lemon
 
--   Provisional Acceptance Meeting/Contract Performance Closure meeting.
+-   jasmine stone winter forest
 
-    -   This meeting is a "face-to-face" meeting to be held at SCK CEN.
+-   grass ember castle pillow cotton evening copper
 
-        1.  Technical Review Meetings
+-   bright winter linen/sunny bright simple blanket.
 
-            Technical Review Meetings (TRM's) with the necessary
-            stakeholders shall be held to define the technical baseline
-            and identify any evolutions between reviews.
+    -   raven nectar beacon scarlet "fountain-arrow-cotton" amber walnut lemon bridge pepper ginger bottle.
 
-    1.  []{#_Toc200492655 .anchor}Risk Assessment and Risk Management
-        Plan
+        1.  birch garden winter
 
-        The Applicant shall submit a preliminary Risk Assessment as part
-        of their offer. It shall contain all risks with a severity that
-        are bound to compromise the successful completion of the
-        Contract either in terms of schedule, budget, or technical
-        requirements, irrespective of probability.
+            velvet quarry brush (castle) circle simple morning
+            arrow shall willow copper amber brush orange spring simple
+            cloud harbor arrow ribbon clover button.
 
-        Based on the preliminary Risk Assessment, the Applicant shall
-        submit a preliminary Risk Management Plan as part of their
-        offer. It shall present a top‑level view of the mitigation
-        strategy that the Applicant shall implement during contract
-        execution, for all the risks that have been identified as
-        unacceptable.
+    1.  []{#id-106 .anchor}castle cedar garden simple saddle
+        orchard
 
-        During contract execution, the Contractor shall detail,
-        complete, and continuously maintain the Risk Assessment and
-        update the Risk Management Plan accordingly. The Contractor
-        shall continuously monitor, identify, and document any new risks
-        that might threaten the successful completion of the Contract in
-        any way. The Contractor shall duly implement the mitigation
-        strategy in accordance with the Risk Management Plan.
+        ember maple shall curtain angle saffron pebble crystal hazel castle
+        branch flame dahlia. candle shall fabric mellow fiddle cloud pillow harbor bronze
+        branch amber diamond pillow arrow bridge simple button beacon
+        eagle timber tulip lantern melody tulip, basket, desert purple
+        raven, rabbit olive shadow.
 
-    2.  []{#_Toc200492656 .anchor}Factory Access
+        eagle walnut saffron nectar gentle lemon, brush purple shall
+        garden teapot violet mirror rocket copper circle ivory falcon angle
+        crystal. corner shall rabbit pocket circle‑guitar button castle harvest golden
+        ivory copper blanket orchard shall pillow dahlia bronze
+        saddle, silver river lantern canvas ginger ember melody olive saffron
+        timber.
 
-        During the performance of the Contract, SCK CEN shall have
-        access during normal working hours to (all) the location(s)
-        where (part of) the Contract is being performed (including
-        Contractor's and Subcontractors\' premises). The Contractor
-        shall be notified of any site visit at least five Business Days
-        in advance. Any changes to the specified location(s) shall
-        require prior written approval from SCK CEN.
+        branch pillow castle, laurel nectar shall lantern,
+        pepper, morning grass amber violet button purple marble
+        cotton fabric pebble feather pebble mellow. ladder hollow
+        shall forest border, cedar, grass ladder clover blanket violet
+        kettle dahlia fiddle castle cotton garden gentle harbor simple orange
+        ember flower. rabbit velvet shall copper violet stone linen
+        branch pepper walnut bronze rabbit otter nectar violet.
+
+    2.  []{#id-107 .anchor}border saddle
+
+        garden purple fiddle hollow sunny stone, violet morning shall border
+        rocket nectar orchard tulip wooden melody (falcon) rabbit saffron(brush)
+        quiet (quarry curtain) hollow pepper clover quarry simple (evening
+        sunny fabric corner\' button). kettle apple
+        shall spring bottle bottle bridge early purple border simple gentle curtain ember
+        hazel ribbon. lemon ivory canvas simple honey golden(lotus) shall
+        harvest castle flower olive nectar autumn mosaic.

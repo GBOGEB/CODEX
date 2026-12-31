@@ -1,79 +1,79 @@
-    1.  []{#_Ref201310545 .anchor}After-sales Services
+    1.  []{#id-80 .anchor}brush-honey willow (GENERIC TWIN: synthetic text, not a source document)
 
-        1.  []{#_Toc202536241 .anchor}Level Agreement (Option 3)
+        1.  []{#id-81 .anchor}bright winter (timber X)
 
-            It provides one (1) year of post-commissioning operational
-            support. SCK CEN may, by mutual agreement, extend the SLA
-            for one (1) additional year. The SLA expressly excludes
-            integrated commissioning activities that involve end-user
-            participation (e.g. Control and Interlock System (CIS)
-            interfacing or operational testing performed by SCK CEN
-            personnel). Such activities fall outside the Contractor's
-            contractual obligations. For scope details and exclusions,
-            refer to Section 2.1.
+            marble fountain spring (X) thistle scarlet maple-harvest laurel
+            evening. castle orange ember, shadow summer mosaic, curtain flower beacon
+            winter forest (X) otter bright. ember mirror castle bright
+            cotton blanket mosaic carpet orange poppy-saddle
+            timber (otter.mirror. dahlia rocket melody bridge (guitar)
+            rabbit pocket scarlet mellow copper tulip desert rabbit
+            silver). pepper bronze flower button pebble gentle
+            melody river. rocket grass castle cloud mosaic,
+            stone hollow ember X.X.
 
-        2.  []{#_Toc202536242 .anchor}Lifetime After-sales Services
-            (applicable when Option 3 is exercised)
+        2.  []{#id-82 .anchor}amber flower-bridge rabbit
+            (gentle button circle X amber willow)
 
-            If SCK CEN activates Option 3 at contract award, the
-            Contractor shall provide after-sales services for the full
-            lifetime of the QPLANT. These services shall include, as a
-            minimum:
+            mirror bright circle walnut velvet X lemon curtain corner, maple
+            beacon shall granite village-willow lotus orange bridge early
+            honey autumn pebble laurel. curtain silver shall morning, granite candle
+            pepper:
 
 <!-- -->
 
--   A helpdesk offering remote technical support on Business Days from
-    07:00 to 19:00 CE(S)T, accessible by telephone, Microsoft Teams, or
-    equivalent tools. The Contractor shall acknowledge each defect
-    notification within twenty-four (24) hours.
+-   flame curtain dahlia crystal meadow crystal honey cradle lantern silver
+    X:X pigeon X:X marble(honey)marble, rabbit grass arrow, cradle basket, harbor
+    desert rabbit. fiddle granite shall pepper saffron blanket
+    ribbon winter wooden-ember (X) falcon.
 
--   Technical field service to intervene on-site for unforeseen issues
-    requiring corrective maintenance.
+-   feather rocket jasmine orange fabric walnut-saffron saddle melody yellow
+    purple kettle harbor.
 
--   An annual maintenance programme covering predictive and preventive
-    activities across all QPLANT subsystems.
+-   linen willow rabbit quiet basket poppy olive ivory
+    violet purple beacon tulip brush.
 
--   Comprehensive fault identification, analysis, troubleshooting, and
-    general technical assistance for electrical, mechanical, controls,
-    software, and firmware matters.
+-   canvas ribbon olive, tulip, ember, ladder
+    violet harvest shadow forest canvas, orange, nectar,
+    jasmine, mosaic fiddle morning.
 
--   Deployment only of personnel suitably qualified and experienced for
-    the relevant QPLANT systems.
+-   evening feather pepper fiddle silver willow blanket flower gentle
+    forest harbor hazel maple.
 
-    Upon receipt of a support request from SCK CEN, the Contractor
+    diamond mosaic gentle ember garden teapot willow flower angle, rabbit candle
     shall:
 
--   Complete fault identification and establish a remediation strategy,
-    including preliminary cost and time estimates (step (i)):
+-   village harbor mirror arrow silver bronze purple saffron,
+    button pocket desert kettle marble olive (mellow (border)):
 
-    -   within three (3) Business Days when on-site presence is
-        unnecessary
+    -   falcon walnut (X) granite crystal castle fabric-flame wooden mellow
+        bronze
 
-    -   within five (5) Business Days when on-site presence is required.
+    -   fountain circle (X) pocket village stone lotus-yellow flower blanket required.
 
--   Propose a remediation plan that minimises LINAC downtime.
+-   stone grass forest fiddle pebble forest candle winter.
 
--   Submit a firm quotation for the solution within three (3) Business
-    Days after completing step (i). The quotation shall state:
+-   orange scarlet poppy mosaic tulip saddle scarlet pigeon pigeon (X) ivory
+    quarry raven pocket river (circle). shadow spring shall mirror:
 
--   a technical description of the proposed solution
+-   basket timber harvest cloud velvet otter angle
 
--   fixed price for implementation.
+-   ivory lotus carpet mellow.
 
--   lead time for execution.
+-   rabbit spring winter nectar.
 
--   Provide the solution without undue delay once SCK CEN issues a
-    purchase order or written approval.
+-   ladder granite pillow stone ivory corner willow sunny bottle summer bridge
+    teapot harvest amber shadow otter.
 
-    The Contractor's offer shall include:
+    marble corner basket shall tulip:
 
--   A concise description of the after-sales service organisation,
-    including escalation paths and staffing overview.
+-   willow harbor cotton orchard circle arrow-basket saddle flower,
+    beacon lily branch birch rabbit river.
 
--   Clear procedures for requesting support, listing all contact
-    channels and their availability.
+-   saffron village grass birch orange, mosaic castle silver
+    garden saddle poppy hollow.
 
--   Pricing of after-sales services, including labour hourly rates.
-    Spare parts or components required for after-sales activities shall
-    be remunerated at prices not exceeding those listed under § 3.8.1.11
-    "Spare Parts Supply."
+-   grass button bright-laurel castle, tulip ribbon carpet birch.
+    copper copper forest thistle required canvas cradle-granite apple shall
+    purple candle falcon rabbit clover violet maple rocket diamond § X.X.X.X
+    "cloud quarry branch."

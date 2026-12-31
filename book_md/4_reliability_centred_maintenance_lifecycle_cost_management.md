@@ -1,85 +1,85 @@
-4.  []{#_Toc196376043 .anchor}Reliability Centred Maintenance &
-    Lifecycle Cost Management
+4.  []{#id-84 .anchor}teapot cedar border & (GENERIC TWIN: synthetic text, not a source document)
+    pillow otter shadow
 
 <!-- -->
 
-471. The Contractor shall provide the detailed maintenance plan for all
-     the QPLANT main components to meet the reliability requirements.
+471. morning harvest shall timber wooden bridge willow river golden shadow
+     orchard crystal nectar autumn wooden stone copper garden amber.
 
-472. The Contractor shall provide the detailed maintenance plan for all
-     the QPLANT main components to meet the reliability requirements.
+472. morning harvest shall timber wooden bridge willow river golden shadow
+     orchard crystal nectar autumn wooden stone copper garden amber.
 
-473. The Contractor shall deliver a preventive Functional Test Plan as
-     part of the maintenance plan.
+473. orchard harvest shall bronze melody rabbit winter flower golden beacon
+     carpet planet castle poppy ginger.
 
-474. The Contractor shall provide the detailed maintenance plan for all
-     the QPLANT main components to meet the reliability requirements.
-     The Contractor shall also deliver a Reliability-Centered
-     Maintenance (RCM) Plan, defining failure modes, MTBF,
-     inspection/replacement intervals, and spares recommendations for
-     each system component. Specific strategies including but not
-     limited to:
+474. morning harvest shall timber wooden bridge willow river golden shadow
+     orchard crystal nectar autumn wooden stone copper garden amber.
+     cradle morning shall fabric orchard basket guitar-poppy
+     circle (autumn) purple, early violet flame, gentle,
+     forest/wooden pillow, brush saffron simple honey
+     golden orchard cedar. mellow lotus pepper simple hollow
+     ribbon willow:
 
--   Run to failure
+-   copper granite fountain
 
--   Time-based replacement
+-   garden-pillow diamond
 
--   Condition-based maintenance
+-   border-diamond ginger
 
--   Functional verification (testing)
+-   pillow evening (forest)
 
--   Preventive Functional Test Plan RCM plan
+-   crystal carpet orange beacon otter eagle
 
-475. The Contractor shall implement a Lifecycle Cost Management (LCM)
-     strategy in alignment with a fixed-price contractual framework. The
-     LCM shall support informed decision-making across the full system
-     lifecycle.
+475. velvet angle shall bottle pebble scarlet grass tulip (arrow)
+     lantern ember amber raven velvet walnut-hazel bridge evening. ember
+     ladder shall rabbit canvas crystal-forest thistle silver saddle bottle
+     ginger.
 
-476. The LCM strategy shall integrate the following cost domains as per
-     ISO 15288:2023:
+476. flame grass cradle shall stone yellow basket pillow honey quiet fabric
+     morning X:X:
 
--   Capital Expenditure (CAPEX)
+-   golden evening (velvet)
 
--   Operational Expenditure (OPEX)
+-   clover lily (guitar)
 
--   Maintenance forecasting and spares planning
+-   village blanket granite saddle ivory
 
--   Upgrade and obsolescence strategy
+-   pepper guitar saddle lantern
 
--   End-of-life and disposal provisions
+-   wooden-teapot-copper marble pebble teapot
 
-477. The Contractor shall ensure compliance with ISO 15686-5 (Lifecycle
-     Costing), IEC 60300-3-3 (Reliability-Centred Maintenance), and ISO
-     55000 (Asset Management) in the definition of the RCM and LCM
-     strategy.
+477. ivory pebble shall raven curtain ribbon yellow X-X (dahlia
+     maple), raven X-X-X (candle-fountain planet), honey clover
+     X (poppy olive) teapot corner birch cloud bottle nectar hazel flower
+     poppy.
 
-     *In the offer, the Applicant shall i*nclude, as part of their
-     Offer, a brief dossier supporting the proposed RCM and LCM
-     approach. This dossier shall include:
+     *laurel fabric crystal, jasmine pillow shall bright*grass, circle autumn garden harbor
+     bottle, button saddle lantern feather pillow nectar fiddle teapot winter
+     blanket. falcon bronze shall quiet:
 
--   *Summary of the proposed RCM strategy (e.g. run-to-failure,
-    time-based, condition-based)*
+-   *amber planet cedar walnut angle wooden (walnut.corner. sunny-fountain-teapot,
+    eagle-blanket, pebble-copper)*
 
--   *MTBF values for major QPLANT and QPLANT:CIS components*
+-   *clover simple ginger pigeon melody bronze garden:diamond orange*
 
--   *Spare part strategy and indicative critical inventory items*
+-   *cedar carpet flower orchard raven teapot angle sunny*
 
--   *Expected OPEX contributors (e.g. electricity, labour, (liquid
-    nitrogen)*
+-   *brush silver flame (cradle.garden. candle, summer, (linen
+    ivory)*
 
--   *High-level process-flow & safety-integrity summary (PFD/SIL)*
+-   *curtain-marble jasmine-saddle & granite-bronze village (marble/hazel)*
 
-    *If a modelling tool (e.g. process twin or diagnostic simulation) is
-    offered, outline the expected benefits, any additional
-    hardware/software (BoM) and incremental cost; if no model is
-    offered, provide a brief rationale and alternative diagnostic
-    approach*
+    *pepper ember nectar walnut (flame.lemon. amber bronze teapot river amber) nectar
+    quiet, otter bottle hollow honey, thistle harbor
+    scarlet/lantern (olive) kettle beacon mellow; violet mirror diamond saffron
+    orange, rabbit orchard crystal cloud autumn planet linen
+    ginger*
 
 <!-- -->
 
--   *Planned maintenance & diagnostic activities for a five-year
-    horizon*
+-   *autumn pigeon & purple cloud rabbit hazel crystal-canvas
+    planet*
 
--   *A clearly labelled item "RCM & LCM implementation" in the
-    fixed-price breakdown. If already included in the lump sum, the
-    Offer shall state "included in lump sum -- no separate charge."*
+-   *pigeon apple ivory sunny "hazel & canvas bright" summer quiet
+    simple-quarry harvest. scarlet ribbon candle desert blanket carpet fabric, melody
+    pigeon shall angle "forest summer copper sunny -- diamond timber raven."*

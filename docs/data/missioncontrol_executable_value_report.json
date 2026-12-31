@@ -58,9 +58,9 @@
       ".github/workflows",
       "tests"
     ],
-    "asset_count": 661,
+    "asset_count": 662,
     "registered_asset_count": 84,
-    "unregistered_asset_count": 577,
+    "unregistered_asset_count": 578,
     "unregistered_assets": [
       ".github/workflows/abacus-multiformat-publication.yml",
       ".github/workflows/abacus-render-pipeline-smoke.yml",
@@ -496,6 +496,7 @@
       "tests/test_g7_contrast_validator.py",
       "tests/test_g7_helium_engine.py",
       "tests/test_generate_human_outputs.py",
+      "tests/test_generic_text_twin.py",
       "tests/test_glob_lookup.py",
       "tests/test_glob_rex_control.py",
       "tests/test_global_dov_keb_owner.py",

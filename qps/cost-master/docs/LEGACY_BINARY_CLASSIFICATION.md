@@ -31,10 +31,10 @@ These three files total 2,637,910 bytes in the current repository root.
 
 The W007 repository audit also records historical/reference binaries such as:
 
-- `Addendum_book_master.docx`;
+- `Addendum_book_master.docx` (moved to the private project repository, 29 December 2026);
 - `Full_VCR_Handover*.docx`;
 - `VCR_*.docx` and `VCR_*.pdf`;
-- `Input/Addendum II - Cryoplant Technical Requirements_*.docx`;
+- `Input/Addendum II - Cryoplant Technical Requirements_*.docx` (moved likewise);
 - `Input/cryoplant_deck_handover_R1C2.zip`.
 
 These files pre-date the QPS COST_Master source-only roundtrip and can serve as historical inputs, reference masters, regression fixtures, or generated outputs. They are therefore **not** blanket-deleted by the QPS hardening programme.

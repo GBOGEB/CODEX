@@ -1,6 +1,6 @@
 phase: Phase 0
 cd_item: CD_Item2
-generated_at: '2026-06-04T11:52:22.006594+00:00'
+generated_at: '2026-12-29T20:08:36.992382+00:00'
 principle: Federation, not duplication
 constraints:
 - Do not overwrite locked baseline requirements
@@ -9,17 +9,20 @@ constraints:
 - Emit change deltas separately
 sources:
 - path: Book_Master.md
-  sha256: a1c11d2560f08751cee0830b1186466b23be9a1182a8ad91f39303e73e3e61ba
-  size_bytes: 330832
+  sha256: eae649b8e74c6e871fa49ab1db801ba66b6e4dbc1e3c802ba93e1914ab979c9e
+  size_bytes: 337102
   requirement_count: 394
+  source_class: generic_twin
 - path: VCR_Requirements.md
   sha256: 2f939c2ec96c429fad5cae4c592c0b041836020c837932cb47d930e3962f7db5
   size_bytes: 2544
   requirement_count: 0
+  source_class: source
 - path: VCR_Summary.md
   sha256: 27b9509c40653992f7c0cabfd158c9f92464ea5737efdf4042dfc8943f88378a
   size_bytes: 5193
   requirement_count: 0
+  source_class: source
 missing_sources: []
 outputs:
   baseline_manifest: docs/qplant/baseline/contractual_baseline_manifest.yaml
