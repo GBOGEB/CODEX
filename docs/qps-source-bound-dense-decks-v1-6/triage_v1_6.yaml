@@ -3,8 +3,7 @@ version: 1.6.11
 status: HELD_IN_QPS_CHILD
 authority: POINTER_ONLY
 held_at:
-  repo: GBOGEB/cryoplant-project
-  path: quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/triage_v1_6.yaml
+  original: GBOGEB/cryoplant-project:quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/triage_v1_6.yaml
   git_blob: b2877f8b01124a75c42c8cd8cc5d2f8ad88afc59
 global_project_dov: WITHHELD
 note: Working evidence for this step is held in the private QPS repository. This pointer makes no engineering claim

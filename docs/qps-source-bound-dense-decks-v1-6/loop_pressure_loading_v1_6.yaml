@@ -4,8 +4,7 @@ bd_id: V16-BD-005
 status: HELD_IN_QPS_CHILD
 authority: POINTER_ONLY
 held_at:
-  repo: GBOGEB/cryoplant-project
-  path: quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/loop_pressure_loading_v1_6.yaml
+  original: GBOGEB/cryoplant-project:quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/loop_pressure_loading_v1_6.yaml
   git_blob: 100eea402565eb352d722c953f69c60e688a4d2c
 global_project_dov: WITHHELD
 note: Working evidence for this step is held in the private QPS repository. This pointer makes no engineering claim

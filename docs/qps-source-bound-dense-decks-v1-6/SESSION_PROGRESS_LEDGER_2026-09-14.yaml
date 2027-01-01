@@ -2,8 +2,7 @@ schema: qps-session-progression-ledger/1.0
 status: HELD_IN_QPS_CHILD
 authority: POINTER_ONLY
 held_at:
-  repo: GBOGEB/cryoplant-project
-  path: quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/SESSION_PROGRESS_LEDGER_2026-09-14.yaml
+  original: GBOGEB/cryoplant-project:quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/SESSION_PROGRESS_LEDGER_2026-09-14.yaml
   git_blob: bc1c26331c2e31bc87d1e7f55a35504e33c53879
 global_project_dov: WITHHELD
 note: Working evidence for this step is held in the private QPS repository. This pointer makes no engineering claim

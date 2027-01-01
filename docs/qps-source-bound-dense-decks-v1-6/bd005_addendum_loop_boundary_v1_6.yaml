@@ -3,8 +3,7 @@ version: 1.6.9
 status: HELD_IN_QPS_CHILD
 authority: POINTER_ONLY
 held_at:
-  repo: GBOGEB/cryoplant-project
-  path: quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/bd005_addendum_loop_boundary_v1_6.yaml
+  original: GBOGEB/cryoplant-project:quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/bd005_addendum_loop_boundary_v1_6.yaml
   git_blob: cfb3a1c592a6f1a3521d7c25b0405264c392705e
 global_project_dov: WITHHELD
 note: Working evidence for this step is held in the private QPS repository. This pointer makes no engineering claim

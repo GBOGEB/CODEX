@@ -3,7 +3,6 @@ semantic_id: qplant.dko.3d_compliance.20260903
 status: HELD_IN_QPS_CHILD
 authority: POINTER_ONLY
 held_at:
-  repo: GBOGEB/cryoplant-project
-  path: quarantine/CODEX/evidence/qplant/DKO_3D_COMPLIANCE_20260903.yaml
+  original: GBOGEB/cryoplant-project:quarantine/CODEX/evidence/qplant/DKO_3D_COMPLIANCE_20260903.yaml
   git_blob: b0392447c8deabf7168d9c31d1728397ead65ef6
 note: The review findings are held in the private QPS repository. This pointer makes no compliance or cost claim.

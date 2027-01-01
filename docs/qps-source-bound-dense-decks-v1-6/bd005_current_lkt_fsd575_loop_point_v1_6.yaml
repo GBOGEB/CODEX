@@ -4,8 +4,7 @@ bd: V16-BD-005
 status: HELD_IN_QPS_CHILD
 authority: POINTER_ONLY
 held_at:
-  repo: GBOGEB/cryoplant-project
-  path: quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/bd005_current_lkt_fsd575_loop_point_v1_6.yaml
+  original: GBOGEB/cryoplant-project:quarantine/CODEX/docs/qps-source-bound-dense-decks-v1-6/bd005_current_lkt_fsd575_loop_point_v1_6.yaml
   git_blob: 5245d3e98c67c6720b93d956130267676fbd46a0
 global_project_dov: WITHHELD
 note: Working evidence for this step is held in the private QPS repository. This pointer makes no engineering claim
