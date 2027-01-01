@@ -14,7 +14,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DOW = ROOT / "triage" / "returns" / "DOW_W111_POWER_UTILITY_RECEIPT.json"
-EXPECTED_PAYLOAD_SHA256 = "cb66708b29a57abd8cd2721e40706a114f74e1941c1692af8c465370d96e124b"
+EXPECTED_PAYLOAD_SHA256 = "616f570e4faf15b982e70bc779564de621b5914300d6f843bea09c6778eb6d56"
 EXPECTED_CHILD_SSOT_BLOB = "d19975a150a3530cc4db3bd2fbbf4180f757c2a4"
 ISOTHERMAL_TOLERANCE = 0.001
 ISENTROPIC_MODEL_TOLERANCE = 0.002
@@ -64,7 +64,7 @@ def normalize(dow: dict, dow_file_sha256: str) -> dict:
 
     inv = dow.get("invCOP_screen", {})
     require(
-        abs(float(inv.get("unreconciled_electrical_kW")) - 153.13) < 1e-6,
+        abs(float(inv.get("unreconciled_electrical_kW")) - 60.0) < 1e-6,
         "DOW residual changed",
     )
     require(

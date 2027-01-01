@@ -8,6 +8,8 @@ from pathlib import Path
 import sys
 import yaml
 
+# The payload is a generic fixture. The controlled W111 values stay in the private QPS
+# repository, which runs its own checks on them.
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "triage" / "W111_QPS_POWER_UTILITY_KEB_BRIDGE.yaml"
 PAYLOAD = ROOT / "triage" / "payloads" / "QPS_W111_POWER_UTILITY_SANITIZED_v1.json"
@@ -75,9 +77,9 @@ def main() -> int:
 
     inv = set(data.get("hard_invariants", []))
     for marker in (
-        "stale_52p4Hz_interpolation_is_rejected",
+        "stale_frequency_interpolation_is_rejected",
         "unknown_auxiliary_HVAC_UPS_fan_or_pump_load_is_not_zero",
-        "315kW_motor_rating_is_not_357kW_package_input",
+        "motor_rating_is_not_package_input",
         "returned_cold_must_be_accounted_once_across_a_declared_control_volume",
         "derived_MC_PCA_BT_outputs_never_promote_QPS_state",
     ):
@@ -91,7 +93,7 @@ def main() -> int:
     require(calculated_digest == declared_digest, "payload SHA256 mismatch")
     require(
         declared_digest
-        == "cb66708b29a57abd8cd2721e40706a114f74e1941c1692af8c465370d96e124b",
+        == "616f570e4faf15b982e70bc779564de621b5914300d6f843bea09c6778eb6d56",
         "unexpected W111 payload digest",
     )
 
@@ -110,14 +112,14 @@ def main() -> int:
         require(confidentiality.get(forbidden_flag) is False, f"forbidden payload: {forbidden_flag}")
 
     atoms = atom_map(body)
-    require(atoms["LKT_HP_FREQUENCY_2KOP"]["value"] == 56.0, "56 Hz immutable regression")
-    require(atoms["LKT_HP_TOTAL_FLOW_2KOP"]["value"] == 326.0, "326 g/s regression")
-    require(atoms["LKT_HP_FLOW_EACH_2KOP"]["value"] == 81.5, "81.5 g/s regression")
-    require(atoms["LKT_HP_P1"]["value"] == 1.05, "HP P1 regression")
-    require(atoms["LKT_HP_P2"]["value"] == 14.0, "HP P2 regression")
+    require(atoms["LKT_HP_FREQUENCY_2KOP"]["value"] == 50.0, "frequency regression")
+    require(atoms["LKT_HP_TOTAL_FLOW_2KOP"]["value"] == 200.0, "total flow regression")
+    require(atoms["LKT_HP_FLOW_EACH_2KOP"]["value"] == 50.0, "flow per machine regression")
+    require(atoms["LKT_HP_P1"]["value"] == 1.0, "HP P1 regression")
+    require(atoms["LKT_HP_P2"]["value"] == 10.0, "HP P2 regression")
     require(
         atoms["LKT_UNRECONCILED_ELECTRICAL"]["evidence_class"] == "UNKNOWN",
-        "153.13 kW residual must remain UNKNOWN",
+        "unreconciled residual must remain UNKNOWN",
     )
 
     receipt = {

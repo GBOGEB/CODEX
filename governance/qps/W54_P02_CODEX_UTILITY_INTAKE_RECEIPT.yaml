@@ -16,8 +16,8 @@ semantic_invariants:
   missing_design_flow_semantics: NULL_NOT_ZERO
   electrical_unit: kWe
   thermal_unit: kWth
-  pvps_LKT_electrical_kW: 83
-  pvps_LKT_CW_kWth: 75
+  pvps_LKT_electrical_kW: HELD_IN_QPS_CHILD
+  pvps_LKT_CW_kWth: HELD_IN_QPS_CHILD
   water_rejected_heat_is_HVAC_room_load: false
   heat_recovery_credit_lte_water_side_heat: true
 validation:

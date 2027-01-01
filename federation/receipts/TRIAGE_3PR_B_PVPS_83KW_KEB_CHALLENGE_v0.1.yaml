@@ -10,24 +10,25 @@ parent:
   task: controls/TRIAGE_3PR_B_PVPS_83KW_PARENT_EXECUTION_v0.1.yaml
 
 semantic_provenance_result:
-  target: "LKT PVPS 2K-OP package electrical = 83 kW ±1%"
+  target: "PVPS 2K-OP package electrical within the declared tolerance; target held in the QPS child"
+  # HELD_IN_QPS_CHILD marks a value held in the private QPS repository. It is not zero and not unknown.
   source_valid_facts:
-    pump_family: "Leybold SOGEVAC SV750 BF"
-    installed_count: 4
-    motor_nameplate_kW_each: 18.5
+    pump_family: HELD_IN_QPS_CHILD
+    installed_count: HELD_IN_QPS_CHILD
+    motor_nameplate_kW_each: HELD_IN_QPS_CHILD
     current_offer_drive_control: VFD
     automatic_staging: true
-    stated_suction_envelope_mbar_a: [130, 450]
-    stated_discharge_bar_a: 1.05
-    aggregate_target_kW: 83.0
-    aggregate_cw_rejection_kWth: 75.0
+    stated_suction_envelope_mbar_a: HELD_IN_QPS_CHILD
+    stated_discharge_bar_a: HELD_IN_QPS_CHILD
+    aggregate_target_kW: HELD_IN_QPS_CHILD
+    aggregate_cw_rejection_kWth: HELD_IN_QPS_CHILD
   superseded_interpretation:
     value: FIXED_SPEED_OWNER_WORKING_BASIS
     status: SUPERSEDED_FOR_CURRENT_OFFER_INTERPRETATION
     reason: bidder process description explicitly states VFD on each pump
 
 mandatory_same_point_gaps:
-  - exact_selected_Leybold_variant_or_part_number
+  - exact_selected_pump_variant_or_part_number
   - actual_2KOP_running_pump_count
   - per_running_pump_VFD_frequency_or_load
   - aggregate_and_per_pump_helium_mass_flow
@@ -35,7 +36,7 @@ mandatory_same_point_gaps:
   - helium_specific_selected_variant_power_curve
   - package_auxiliary_and_VFD_loss_split
 
-discharge_pressure_note: "1.05 bar(a) is source-supported as controlled discharge target, but still needs explicit confirmation at the exact 2K-OP receipt boundary."
+discharge_pressure_note: "The discharge pressure is source-supported as controlled discharge target, but still needs explicit confirmation at the exact 2K-OP receipt boundary."
 
 KEB_disposition:
   provenance: PASS_PARTIAL
@@ -43,7 +44,7 @@ KEB_disposition:
   forward_to_DOW: true
   reason: >-
     Enough source-bound structure exists to execute a falsification/reconstructability challenge, but not enough same-point
-    evidence exists to manufacture an 83 kW prediction. DOW must quantify what is directly calculable and fail closed on
+    evidence exists to manufacture a package-power prediction. DOW must quantify what is directly calculable and fail closed on
     missing operating-point/OEM fields.
 
 observed_metrics:
