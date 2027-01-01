@@ -1,0 +1,14 @@
+# Who reads helium-4 values from the pinned ABACUS provider, and where.
+# The pin itself is HE4_PROPERTY_AUTHORITY_PIN.yaml; a consumer never restates it
+# by hand. tools/he4_consumer.py writes and checks the tables and reports drift.
+schema: codex-he4-consumers/v1
+consumers:
+  - repo: GBOGEB/CODEX
+    table: src/gistau_ch15/properties/data/he4_1bar
+    used_by: src/gistau_ch15/properties/helium_property_engine.py
+  - repo: GBOGEB/CODESPACES_jyperter
+    table: data/abacus_he4
+    used_by: src/property_table_backend.py
+  - repo: GBOGEB/cryogenic-accelerator-workspace
+    table: data/abacus_he4
+    used_by: src/physics_validator.py
