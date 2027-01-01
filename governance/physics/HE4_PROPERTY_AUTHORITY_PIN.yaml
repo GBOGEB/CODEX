@@ -1,6 +1,6 @@
 schema: codex-physics-authority-pin/v1
 pin_id: HE4_PROPERTY_AUTHORITY_PIN
-as_of: "2026-10-11"
+as_of: "2027-01-01"
 formal_credit_delta: 0
 
 # Single source of truth for helium-4 physics is ABACUS. CODEX consumes it by
@@ -12,8 +12,8 @@ formal_credit_delta: 0
 authority:
   repository: GBOGEB/ABACUS
   capability: CRYO_HE4_PROPERTY_SURFACE
-  commit_sha: 4c2f6695b177975c8983aff74e00ea37905835e3
-  commit_date: "2026-10-12"   # merge of GBOGEB/ABACUS#1881 (HEPAK governs T <= 4.5 K)
+  commit_sha: 10cfd6c141508f325adbbc90efeebc27de982ed7
+  commit_date: "2027-01-01"   # adds the He-II guard: state_tp refuses T below the lambda point
   runtime_dependency: CoolProp==7.2.0
   rule: CODEX_MUST_NOT_DUPLICATE_OR_SELF_PROMOTE_PHYSICS_PROVIDER
 
@@ -23,20 +23,20 @@ authority:
 pinned_files:
   - path: models/helium_properties/provider.py
     role: governed CoolProp runtime provider
-    git_blob_sha: a9ca5ffac0c3389e452345f331c5a9a7ceb28f70
-    sha256: d1c6229317a3d8da958cbd82785473b981494fbda8ff56ad94c2cc7706834460
+    git_blob_sha: 3dbbca43f0ce047570fe3c9b2b4b87374737f98f
+    sha256: 1c23c1ca652c7361d16367892abb84eaca496246a5db612749af350cfd60a63b
   - path: models/helium_properties/qplant_provider.py
     role: QPLANT HEPAK/CoolProp routing
     git_blob_sha: 3a66aef1242ed43d9afa09b59c0c839adb73f18c
     sha256: 7e04662fc9074e71086d6010b491691012c6f9b58fc652f230b2ac80d346fd20
   - path: models/helium_properties/hepak_reference.py
     role: frozen HEPAK reference-table loader
-    git_blob_sha: 46a678e8305d8b7fe6d02b1d5395b932df69d2eb
-    sha256: a4aaa2d5a4ed361ff4c75babb6931ef9a12b6acad7f89be39893f33e069b49bd
+    git_blob_sha: 675e09c3f4c12e57a4b5812ff5ff34bcab39af00
+    sha256: ab289c8796599beedc1a2b025943b051fb687ba609d24dc6657880a599960544
   - path: models/helium_properties/qplant_hepak_runtime_export.py
     role: HEPAK runtime receipt export
-    git_blob_sha: 052bd65d29fb76e96f1e21a9b2ede7375616a5a4
-    sha256: 454716db2c50ad618219a6d8ad57a15839fd099c51ef61bd15dab6185dfc522a
+    git_blob_sha: a25cea2d511a6882f2c917fdecbd9278f5c265ee
+    sha256: be4a80baea639a548cd5fe18ae47b79eefc0ff8c4ad0d6de15eb084effed1115
   - path: cryo_dashboard_v0_3_0/property_surface_manifest.json
     role: property surface manifest and golden reference cases (cryo property calculator v0.3.0)
     git_blob_sha: ff8c9701d6f5e8cb11f24e3148165c538c8161f3
@@ -47,8 +47,8 @@ pinned_files:
     sha256: 06e9c51943b5894c02c0032e745df00bfff53d9cca6715a541def8360f269e75
   - path: pyproject.toml
     role: runtime dependency pin (CoolProp==7.2.0)
-    git_blob_sha: 70f57f03a6746ce935974a9e99f457dae92f6555
-    sha256: f7a16e18281705339a228269142c487636330e92df12874040337ec39306b84c
+    git_blob_sha: 4bb7263e5bc69b10cc2a138013f3b2f4ab6d874e
+    sha256: 3a19888ece24e4d5955654085d02b3cb3de1642a1c377e08dee51d5cc1806a1f
 
 # Constants read from the pinned files. They are the physics SSOT values that
 # CODEX policy and the GISTAU cross-check incarnation are compared against.
@@ -95,8 +95,9 @@ output_crosscheck:
     delta_h_frac_of_cpT: 0.002     # |dh_basic - dh_governing| <= 0.2 % of cp*T
     delta_s_abs_J_kgK: 10.0
   # Recorded from CI run on PR #978 (ABACUS 53688f2, CoolProp 7.2.0, ubuntu,
-  # Python 3.12); identical on two runs. provider.py is byte-identical at
-  # 4c2f669, so the re-pin keeps this value; the crosscheck CI re-verifies it. Worst measured deviations inside the
+  # Python 3.12); identical on two runs. Re-measured at 10cfd6c (2027-01-01):
+  # unchanged, because that provider change only refuses T below the lambda
+  # point. Worst measured deviations inside the
   # basic-incarnation domain (T >= 50 K, ideal-gas rho <= 2.5 kg/m3):
   # density 0.48 %, dh 2935 J/kg at 300 K/1000 kPa (94 % of the 0.2 % cp*T
   # allowance), ds 3.9 J/kg/K.
@@ -133,4 +134,4 @@ output_crosscheck:
 # (authority, files incl. git blob ids and roles, constants, local roles,
 # policy parity, output cross-check). Recomputed by the test and by
 # tools/verify_physics_authority_pin.py; any edit to the pin changes it.
-meta_checksum_sha256: 6e6913561461b449fa62ae2b9c2bc546e317633b907c48a6564ab8b21fc48c25
+meta_checksum_sha256: 624cf4e3b89204b133011b9be75fe53758e043ef691f78523dc815b6e04c4548

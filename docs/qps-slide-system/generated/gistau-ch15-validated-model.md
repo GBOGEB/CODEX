@@ -8,7 +8,7 @@
 _OVERVIEW · Slide 1_
 
 - Chapter 15 thermodynamic tools rebuilt as code, a CI-gated validation and an online engineering portal.
-- Helium-4 physics is governed by GBOGEB/ABACUS at 4c2f669 (CoolProp==7.2.0); CODEX consumes it and never governs it.
+- Helium-4 physics is governed by GBOGEB/ABACUS at 10cfd6c (CoolProp==7.2.0); CODEX consumes it and never governs it.
 - L1 validated model: 7 of 7 checked worked examples reproduce the book (24 of 24 quantities); no open items; 1 printed book cell recorded as an erratum.
 
 ### Objectives
@@ -25,7 +25,7 @@ _OVERVIEW · Slide 1_
 _AUTHORITY · Slide 2_
 
 - CODEX and pinned ABACUS routing: PARITY at every probe (1.8, 1.99, 2, 2.1768, 3, 4.5, 4.6, 300 K).
-- Pin covers 7 ABACUS files by git blob and sha256; meta checksum 6e6913561461…
+- Pin covers 7 ABACUS files by git blob and sha256; meta checksum 624cf4e3b892…
 
 ### Governance
 

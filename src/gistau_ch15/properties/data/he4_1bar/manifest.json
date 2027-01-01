@@ -1,8 +1,8 @@
 {
   "schema": "codex-he4-consumer-table/v1",
   "source_class": "COOLPROP_CONTROLLED_EXPORT",
-  "source_id": "GBOGEB/ABACUS@4c2f6695b177975c8983aff74e00ea37905835e3:models/helium_properties/provider.py",
-  "source_sha256": "d1c6229317a3d8da958cbd82785473b981494fbda8ff56ad94c2cc7706834460",
+  "source_id": "GBOGEB/ABACUS@10cfd6c141508f325adbbc90efeebc27de982ed7:models/helium_properties/provider.py",
+  "source_sha256": "1c23c1ca652c7361d16367892abb84eaca496246a5db612749af350cfd60a63b",
   "runtime_dependency": "CoolProp==7.2.0",
   "table_sha256": "d8f313be3087c0b048e35a94ad8a19d0c8ae31c284a80e827301003c977ea17a",
   "freshness": "CURRENT",
