@@ -126,6 +126,7 @@ def main() -> int:
         "schema": "codex-keb-w111-power-utility-receipt/0.1",
         "receipt_id": "KEB-W111-POWER-UTILITY",
         "authority_scope": "REPO_LOCAL_SEMANTIC_RUNTIME",
+        "data_class": confidentiality.get("classification"),
         "engineering_promotion_forbidden": True,
         "child_source_ssot_git_blob_sha": child["source_ssot_git_blob_sha"],
         "input_payload_sha256": declared_digest,

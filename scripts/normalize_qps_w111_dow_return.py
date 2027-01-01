@@ -46,6 +46,7 @@ def normalize(dow: dict, dow_file_sha256: str) -> dict:
         dow.get("engineering_promotion_forbidden") is True,
         "DOW promotion guard missing",
     )
+    require(bool(dow.get("data_class")), "DOW data class missing")
     source = dow.get("source_contract", {})
     require(
         source.get("source_ssot_git_blob_sha") == EXPECTED_CHILD_SSOT_BLOB,
@@ -108,6 +109,8 @@ def normalize(dow: dict, dow_file_sha256: str) -> dict:
         "schema": "codex-keb-w111-dow-return/0.2",
         "receipt_id": "KEB-W111-POWER-UTILITY-RETURN",
         "authority_scope": "REPO_LOCAL_SEMANTIC_RUNTIME",
+        "data_class": dow["data_class"],
+        "fixture_note": source.get("fixture_note"),
         "engineering_promotion_forbidden": True,
         "child_action_required": "ACCEPT_REJECT_OR_DEFER",
         "child_source_ssot_git_blob_sha": EXPECTED_CHILD_SSOT_BLOB,
