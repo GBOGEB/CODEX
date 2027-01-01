@@ -14,13 +14,13 @@
       "alias": "kpi_report",
       "origin": "LOCAL",
       "path": "docs/data/mycelium_kpi_measurement.json",
-      "sha256": "37d13a33ac02e5aceb8ea0fa0e10a00603320351ab37741783491fd3e08a14f7"
+      "sha256": "b834f200cfb72e575f658f0fcf0f562c74989de0fe249c5e879bc6356fa3b734"
     },
     {
       "alias": "value_observation",
       "origin": "LOCAL",
       "path": "mission_control/mycelium/executable_value_control_observation.json",
-      "sha256": "8416a55d9b6ff405d1976315c844e367f9a9f1b48cc5d93b75092fb125f0db7e"
+      "sha256": "3369eea2b544c1604a720a7f7c276a3a69f0a268734c5457c5d38a04f0fb5b1f"
     },
     {
       "alias": "control_events",
@@ -130,7 +130,7 @@
         "rule": "RC-04",
         "lane": "MYCELIUM_EXECUTION",
         "state": "QUEUED",
-        "reason": "580 unregistered assets, 0 tested orphans",
+        "reason": "581 unregistered assets, 0 tested orphans",
         "sources": [
           {
             "input": "value_observation",
@@ -144,7 +144,7 @@
         "rule": "RC-05",
         "lane": "MYCELIUM_EXECUTION",
         "state": "RED",
-        "reason": "Asset registration coverage: 12.65 against target 100",
+        "reason": "Asset registration coverage: 12.63 against target 100",
         "sources": [
           {
             "input": "kpi_report",
@@ -159,7 +159,7 @@
         "rule": "RC-05",
         "lane": "MYCELIUM_EXECUTION",
         "state": "RED",
-        "reason": "Unregistered asset count: 580 against target 0",
+        "reason": "Unregistered asset count: 581 against target 0",
         "sources": [
           {
             "input": "kpi_report",

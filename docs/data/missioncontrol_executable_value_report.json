@@ -58,9 +58,9 @@
       ".github/workflows",
       "tests"
     ],
-    "asset_count": 664,
+    "asset_count": 665,
     "registered_asset_count": 84,
-    "unregistered_asset_count": 580,
+    "unregistered_asset_count": 581,
     "unregistered_assets": [
       ".github/workflows/abacus-multiformat-publication.yml",
       ".github/workflows/abacus-render-pipeline-smoke.yml",
@@ -569,6 +569,7 @@
       "tests/test_osv_sarif_summary.py",
       "tests/test_output_identity.py",
       "tests/test_p_process_reference.py",
+      "tests/test_package_data.py",
       "tests/test_pages_deploy_concurrency.py",
       "tests/test_pages_source_mode.py",
       "tests/test_phase0_federation_bridge.py",
