@@ -14,7 +14,7 @@
       "alias": "kpi_report",
       "origin": "LOCAL",
       "path": "docs/data/mycelium_kpi_measurement.json",
-      "sha256": "f88b0add710dab5f458d93ac71d13f1c9f35dcf255d93ab1501994205fd06908"
+      "sha256": "37d13a33ac02e5aceb8ea0fa0e10a00603320351ab37741783491fd3e08a14f7"
     },
     {
       "alias": "value_observation",
@@ -274,21 +274,6 @@
         "rank": 3
       },
       {
-        "id": "KPI_EXE-05",
-        "rule": "RC-07",
-        "lane": "MYCELIUM_EXECUTION",
-        "state": "AMBER",
-        "reason": "Unregistered tested orphans: 1 against target 0",
-        "sources": [
-          {
-            "input": "kpi_report",
-            "pointer": "/kpis/4"
-          }
-        ],
-        "unlock": "Bind each unregistered tested orphan to an executable workflow step, or register it as library-only.",
-        "rank": 4
-      },
-      {
         "id": "KPI_HLT-04",
         "rule": "RC-07",
         "lane": "MYCELIUM_HEALTH",
@@ -301,7 +286,7 @@
           }
         ],
         "unlock": "Bind a code-health measurement for each Mycelium node in control_observations.json.",
-        "rank": 5
+        "rank": 4
       },
       {
         "id": "KPI_MIP-02",
@@ -316,7 +301,7 @@
           }
         ],
         "unlock": "Make the required lanes GREEN per MIP/README.md (exact-SHA diagnostic passes).",
-        "rank": 6
+        "rank": 5
       }
     ]
   },
@@ -328,7 +313,6 @@
       "FEDERATED_FRESH_MEASUREMENT",
       "KPI_EXE-02",
       "KPI_EXE-03",
-      "KPI_EXE-05",
       "KPI_EXE-07",
       "KPI_HLT-04",
       "KPI_HLT-05",
@@ -353,6 +337,6 @@
   "summary": {
     "current": 2,
     "mid": 7,
-    "long": 6
+    "long": 5
   }
 }

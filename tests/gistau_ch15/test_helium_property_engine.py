@@ -1,4 +1,4 @@
-"""Tests for HeliumPropertyEngine and verify_mass_balance (P2-3 buildout)."""
+"""HeliumPropertyEngine and verify_mass_balance return ABACUS values or refuse."""
 
 from __future__ import annotations
 
@@ -8,82 +8,59 @@ from src.gistau_ch15.properties.helium_property_engine import (
     HeliumPropertyEngine,
     verify_mass_balance,
 )
-from src.gistau_ch15.kernels.helium_reference import T_LAMBDA_K
 
 
-class TestHeliumPropertyEngine:
-    def test_enthalpy_above_lambda_is_finite(self):
-        engine = HeliumPropertyEngine()
-        h = engine.get_enthalpy(4.2)
-        assert isinstance(h, float)
-        assert -1000.0 < h < 10000.0
-
-    def test_enthalpy_below_lambda_uses_power_law(self):
-        engine = HeliumPropertyEngine()
-        h_below = engine.get_enthalpy(T_LAMBDA_K - 0.1)
-        # Power law: 4.22 * T^5.6; at ~2.07 K should be positive and small
-        assert h_below > 0.0
-
-    def test_enthalpy_increases_with_temperature(self):
-        engine = HeliumPropertyEngine()
-        h1 = engine.get_enthalpy(4.0)
-        h2 = engine.get_enthalpy(5.0)
-        assert h2 > h1
-
-    def test_enthalpy_accepts_pressure_arg(self):
-        """Pressure argument accepted without error (interface compatibility)."""
-        engine = HeliumPropertyEngine()
-        h = engine.get_enthalpy(4.5, pressure_bar=1.2)
-        assert isinstance(h, float)
-
-    def test_raises_on_zero_temperature(self):
-        engine = HeliumPropertyEngine()
-        with pytest.raises(ValueError, match="positive"):
-            engine.get_enthalpy(0.0)
-
-    def test_custom_coefficients(self):
-        engine = HeliumPropertyEngine(poly_coeffs=(-2.0, 6.0, 13.0))
-        h = engine.get_enthalpy(4.2)
-        expected = -2.0 + 6.0 * 4.2 + 13.0 * (4.2 ** 2)
-        assert abs(h - expected) < 1e-9
+@pytest.fixture(scope="module")
+def engine():
+    return HeliumPropertyEngine()
 
 
-class TestVerifyMassBalance:
-    def test_returns_expected_keys(self):
-        result = verify_mass_balance(16.0)
-        assert "calculated_mass_flow_kg_s" in result
-        assert "enthalpy_in_j_g" in result
-        assert "enthalpy_out_j_g" in result
-        assert "delta_h_j_g" in result
-        assert "system_verification_status" in result
+def test_physical_size_of_the_enthalpy_rise(engine):
+    """Independent bound: vapour cp at 1 bar is 5.2 to 7.5 J/(g K) from 4.6 to 10 K."""
+    rise = engine.get_enthalpy(10.0) - engine.get_enthalpy(4.6)
+    assert 5.2 * 5.4 < rise < 7.5 * 5.4  # the retired quadratic gave about 1000 J/g
 
-    def test_mass_flow_is_positive(self):
-        result = verify_mass_balance(16.0)
-        assert result["calculated_mass_flow_kg_s"] > 0.0
 
-    def test_pass_status_for_nominal_load(self):
-        result = verify_mass_balance(16.0)
-        assert result["system_verification_status"] == "PASS"
+def test_table_state_and_interpolation(engine):
+    assert engine.get_enthalpy(5.0) == pytest.approx(26.627165)
+    # CoolProp 7.2.0 at 7.5 K, 1 bar, which is not a table state
+    assert engine.get_enthalpy(7.5) == pytest.approx(41.606, abs=0.02)
 
-    def test_warn_status_for_high_load(self):
-        # Very large load should exceed warn limit
-        result = verify_mass_balance(total_heat_load_w=50000.0)
-        assert result["system_verification_status"] == "WARN_LIMIT"
 
-    def test_enthalpy_out_greater_than_in(self):
-        result = verify_mass_balance(16.0, t_in_k=4.2, t_out_k=4.5)
-        assert result["enthalpy_out_j_g"] > result["enthalpy_in_j_g"]
+@pytest.mark.parametrize("temperature", [1.8, 4.2, 4.5])
+def test_hepak_range_is_refused(engine, temperature):
+    with pytest.raises(ValueError, match="HEPAK_REQUIRED"):
+        engine.get_enthalpy(temperature)
 
-    def test_delta_h_consistent(self):
-        result = verify_mass_balance(16.0, t_in_k=4.2, t_out_k=4.5)
-        expected_delta = round(result["enthalpy_out_j_g"] - result["enthalpy_in_j_g"], 3)
-        assert abs(result["delta_h_j_g"] - expected_delta) < 0.01
 
-    def test_raises_when_temperatures_equal(self):
-        with pytest.raises(ValueError, match="zero"):
-            verify_mass_balance(16.0, t_in_k=4.2, t_out_k=4.2)
+@pytest.mark.parametrize("temperature, pressure, message", [
+    (0.0, 1.0, "positive"), (float("nan"), 1.0, "positive"),
+    (4.55, 1.0, "table range"), (10.1, 1.0, "table range"), (5.0, 1.2, "0.95-1.05 bar"),
+])
+def test_states_outside_the_range_are_refused(engine, temperature, pressure, message):
+    with pytest.raises(ValueError, match=message):
+        engine.get_enthalpy(temperature, pressure)
 
-    def test_custom_engine_accepted(self):
-        engine = HeliumPropertyEngine()
-        result = verify_mass_balance(16.0, engine=engine)
-        assert result["calculated_mass_flow_kg_s"] > 0.0
+
+def test_mass_flow_in_kg_per_s():
+    result = verify_mass_balance(16.0, t_in_k=4.6, t_out_k=5.0)
+    assert result["delta_h_j_g"] == pytest.approx(2.828, abs=1e-3)
+    assert result["calculated_mass_flow_kg_s"] == pytest.approx(0.00566, abs=1e-5)
+    assert result["system_verification_status"] == "PASS"
+
+
+def test_warn_status_for_high_load():
+    assert verify_mass_balance(50000.0, 4.6, 5.0)["system_verification_status"] == "WARN_LIMIT"
+
+
+def test_equal_temperatures_are_refused():
+    with pytest.raises(ValueError, match="zero"):
+        verify_mass_balance(16.0, 5.0, 5.0)
+
+
+def test_caller_can_supply_hepak_values():
+    class Hepak:
+        def get_enthalpy(self, temperature_k, pressure_bar):
+            return {4.2: 1.0, 4.5: 24.0}[temperature_k]
+
+    assert verify_mass_balance(23.0, 4.2, 4.5, engine=Hepak())["calculated_mass_flow_kg_s"] == 0.001

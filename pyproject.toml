@@ -21,5 +21,6 @@ testpaths = ["tests"]
 
 [tool.setuptools.package-data]
 "src.renderers.themes" = ["*.yaml"]
+"src.gistau_ch15.properties" = ["data/*/*"]
 
 "codex.contract_governance.templates" = ["*.j2"]
