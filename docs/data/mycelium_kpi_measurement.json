@@ -13,21 +13,21 @@
       "alias": "report",
       "path": "mission_control/mycelium/executable_value_report.json",
       "origin": "file",
-      "sha256": "7ab6c0c266a5ee448f502f7f752e5c490bd8e1ddf4c5e5e764fde6f47c958637",
+      "sha256": "e79aec8ef3a9969288f42c2b8b0adab520337e1075bf1f99df6efa426ab1847a",
       "stamp": null
     },
     {
       "alias": "observation",
       "path": "mission_control/mycelium/executable_value_control_observation.json",
       "origin": "file",
-      "sha256": "3369eea2b544c1604a720a7f7c276a3a69f0a268734c5457c5d38a04f0fb5b1f",
+      "sha256": "efcb05be2176916dd0c60abaed379bc2cb3d257f58401f406de15c6558b42bab",
       "stamp": null
     },
     {
       "alias": "snapshot",
       "path": "mission_control/mycelium/metrics_snapshot.json",
       "origin": "file",
-      "sha256": "ecc0708327a3c64a0650ee53fd9dfbfb8e69f08f532db506d764e3555d3795f5",
+      "sha256": "4859fdfa07a6bb07b93c1a4282f11d41c3e2416120a3ca836941f2b78425358b",
       "stamp": "2026-10-22T07:17:42Z"
     },
     {
@@ -48,7 +48,7 @@
       "alias": "registry",
       "path": "mission_control/mycelium/executable_integration_registry.yaml",
       "origin": "file",
-      "sha256": "c210d26f2ea0898027022585710aac653a9bbebb7131f32b5814249e441d3c58",
+      "sha256": "f5ae2beb3e480f2f44d486f952f4c9ee6e4cfdf71bc9d7a032153e2eeaf68112",
       "stamp": "bb171b534943cd76fe761b988c936fbd09cf96ca"
     },
     {
@@ -220,11 +220,11 @@
       "target": 100,
       "dmaic_phase": "MEASURE",
       "status": "MEASURED",
-      "value": 12.63,
+      "value": 12.74,
       "band": "RED",
       "inputs": {
-        "numerator": 84,
-        "denominator": 665
+        "numerator": 85,
+        "denominator": 667
       },
       "unlock": "Register justified batches of census assets in executable_integration_registry.yaml."
     },
@@ -237,10 +237,10 @@
       "target": 0,
       "dmaic_phase": "IMPROVE",
       "status": "MEASURED",
-      "value": 581,
+      "value": 582,
       "band": "RED",
       "inputs": {
-        "numerator": 581
+        "numerator": 582
       },
       "unlock": "Work the registration debt queue (next_control_action CLASSIFY_EXECUTABLE_REGISTRATION_DEBT)."
     },
@@ -284,11 +284,11 @@
       "target": null,
       "dmaic_phase": "ANALYZE",
       "status": "MEASURED",
-      "value": 41.31,
+      "value": 41.24,
       "band": "INFO",
       "inputs": {
         "numerator": 240,
-        "denominator": 581
+        "denominator": 582
       }
     },
     {
@@ -316,11 +316,11 @@
       "target": 0,
       "dmaic_phase": "CONTROL",
       "status": "MEASURED",
-      "value": 4.44,
+      "value": 4.41,
       "band": "AMBER",
       "inputs": {
         "numerator": 6,
-        "denominator": 135
+        "denominator": 136
       }
     },
     {
@@ -332,11 +332,11 @@
       "target": null,
       "dmaic_phase": "CONTROL",
       "status": "MEASURED",
-      "value": 22.96,
+      "value": 22.79,
       "band": "INFO",
       "inputs": {
         "numerator": 31,
-        "denominator": 135
+        "denominator": 136
       }
     },
     {
@@ -365,7 +365,7 @@
         "FEDERATION_HOSTED_MATERIALIZATION": 1,
         "FEDERATION_HOSTED_PROOF": 1,
         "HOSTED_MATERIALIZATION_EVIDENCE": 1,
-        "LIBRARY_REFERENCE_ONLY": 16,
+        "LIBRARY_REFERENCE_ONLY": 17,
         "PIPELINE_INTEGRATED": 31,
         "PIPELINE_INTEGRATED_PENDING_EXACT_HEAD_PROOF": 2,
         "PIPELINE_INTEGRATED_SOFT_RUFF_DEBT_PRESERVED": 1,
@@ -395,7 +395,7 @@
           "FEDERATION_HOSTED_MATERIALIZATION": 1,
           "FEDERATION_HOSTED_PROOF": 1,
           "HOSTED_MATERIALIZATION_EVIDENCE": 1,
-          "LIBRARY_REFERENCE_ONLY": 16,
+          "LIBRARY_REFERENCE_ONLY": 17,
           "PIPELINE_INTEGRATED": 31,
           "PIPELINE_INTEGRATED_PENDING_EXACT_HEAD_PROOF": 2,
           "PIPELINE_INTEGRATED_SOFT_RUFF_DEBT_PRESERVED": 1,
@@ -417,11 +417,11 @@
       "target": 50,
       "dmaic_phase": "IMPROVE",
       "status": "MEASURED",
-      "value": 11.11,
+      "value": 11.03,
       "band": "RED",
       "inputs": {
         "numerator": 15,
-        "denominator": 135
+        "denominator": 136
       }
     },
     {
@@ -433,11 +433,11 @@
       "target": 0,
       "dmaic_phase": "IMPROVE",
       "status": "MEASURED",
-      "value": 37.78,
+      "value": 38.24,
       "band": "RED",
       "inputs": {
-        "numerator": 51,
-        "denominator": 135
+        "numerator": 52,
+        "denominator": 136
       }
     },
     {
@@ -481,7 +481,7 @@
       "dmaic_phase": "MEASURE",
       "status": "MEASURED",
       "value": {
-        "V0_TESTED_ONLY": 51,
+        "V0_TESTED_ONLY": 52,
         "V1_LOCAL_OPERATIONAL": 3,
         "V2_REPOSITORY_VALUE": 66,
         "V3_PROJECT_VALUE": 11,
@@ -491,7 +491,7 @@
       "band": "INFO",
       "inputs": {
         "numerator": {
-          "V0_TESTED_ONLY": 51,
+          "V0_TESTED_ONLY": 52,
           "V1_LOCAL_OPERATIONAL": 3,
           "V2_REPOSITORY_VALUE": 66,
           "V3_PROJECT_VALUE": 11,
@@ -570,11 +570,11 @@
       "target": 1.5,
       "dmaic_phase": "MEASURE",
       "status": "MEASURED",
-      "value": 0.76,
+      "value": 0.75,
       "band": "RED",
       "inputs": {
         "numerator": 102,
-        "denominator": 135
+        "denominator": 136
       }
     },
     {
@@ -884,23 +884,23 @@
       "id": "CHK-02",
       "name": "Snapshot executable-value population matches registry",
       "status": "PASS",
-      "left": 135,
-      "right": 135,
+      "left": 136,
+      "right": 136,
       "note": "The snapshot's executable_value population is executable_integration_registry.yaml, not interaction_graph.json."
     },
     {
       "id": "CHK-03",
       "name": "Debt classifier candidates match unregistered count",
       "status": "PASS",
-      "left": 581,
-      "right": 581
+      "left": 582,
+      "right": 582
     },
     {
       "id": "CHK-04",
       "name": "Control observation unregistered count matches report",
       "status": "PASS",
-      "left": 581,
-      "right": 581
+      "left": 582,
+      "right": 582
     },
     {
       "id": "CHK-05",
@@ -922,14 +922,14 @@
     {
       "id": "EXE-02",
       "name": "Asset registration coverage",
-      "value": 12.63,
+      "value": 12.74,
       "target": 100,
       "unlock": "Register justified batches of census assets in executable_integration_registry.yaml."
     },
     {
       "id": "EXE-03",
       "name": "Unregistered asset count",
-      "value": 581,
+      "value": 582,
       "target": 0,
       "unlock": "Work the registration debt queue (next_control_action CLASSIFY_EXECUTABLE_REGISTRATION_DEBT)."
     },
@@ -943,21 +943,21 @@
     {
       "id": "RCH-01",
       "name": "Value beyond repository",
-      "value": 11.11,
+      "value": 11.03,
       "target": 50,
       "unlock": null
     },
     {
       "id": "RCH-02",
       "name": "Tested-only share",
-      "value": 37.78,
+      "value": 38.24,
       "target": 0,
       "unlock": null
     },
     {
       "id": "SIG-05",
       "name": "Registry edges per registered node",
-      "value": 0.76,
+      "value": 0.75,
       "target": 1.5,
       "unlock": null
     },
