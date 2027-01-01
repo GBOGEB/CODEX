@@ -15,22 +15,24 @@ qps_child_authority:
   runtime_receipt: triage/w145/QPS_W145_COOLPROP_RUNTIME_REENTRY_v0.1.yaml
   rule: QPS_child_retains_engineering_ACCEPT_REJECT_DEFER_authority
 
+# Offer values are held in the private QPS ledger named under qps_child_authority.
+# HELD_IN_QPS_CHILD marks a value that exists there; it is not zero and not unknown.
 controlled_source_state:
   bidder_invCOP:
-    Qeq_kW_4p5K: 3.35
-    total_power_kW: 1038.0
-    invCOP_W_per_W: 310.0
-    direct_refrigerator_kW: 908.0
-    modeled_CWS_kW: 80.8
-    pre_uncertainty_kW: 988.8
-    reconstructed_with_5pct_uncertainty_kW: 1038.24
+    Qeq_kW_4p5K: HELD_IN_QPS_CHILD
+    total_power_kW: HELD_IN_QPS_CHILD
+    invCOP_W_per_W: HELD_IN_QPS_CHILD
+    direct_refrigerator_kW: HELD_IN_QPS_CHILD
+    modeled_CWS_kW: HELD_IN_QPS_CHILD
+    pre_uncertainty_kW: HELD_IN_QPS_CHILD
+    reconstructed_with_5pct_uncertainty_kW: HELD_IN_QPS_CHILD
   selected_LKT_c30_2K_OP_row:
     state: SOURCE_RETURN_COMPLETE_5_OF_5
-    A: {mdot_g_s: 44.0, P_bara: 3.0, T_K: 4.5}
-    B: {mdot_g_s: 41.6, P_bara: 0.022, T_K: 3.6}
-    D: {mdot_g_s: 81.0, P_bara: 12.6, T_K: 40.0}
-    E: {mdot_g_s: 81.0, P_bara: 11.5, T_K: 60.0}
-    W: {mdot_g_s: 2.42, P_bara: 1.1, T_K: 300.0}
+    A: HELD_IN_QPS_CHILD
+    B: HELD_IN_QPS_CHILD
+    D: HELD_IN_QPS_CHILD
+    E: HELD_IN_QPS_CHILD
+    W: HELD_IN_QPS_CHILD
 
 coolprop_runtime_reference:
   repo: GBOGEB/CoolProp
@@ -82,7 +84,7 @@ semantic_invariants:
   - UNKNOWN_OR_DEFER_NE_ZERO
   - SINGLE_POINT_RESIDUAL_NE_BASELOAD
   - returned_cold_has_one_physical_refrigeration_credit_only
-  - retired_3p423_1061p13_153p13_interpretation_is_forbidden
+  - retired_bidder_power_interpretation_is_forbidden
   - bidder_total_power_boundary_NE_owner_E3_NE_site_E4_without_explicit_mapping
 
 keb_disposition:
