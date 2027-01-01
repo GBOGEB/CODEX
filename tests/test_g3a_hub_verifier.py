@@ -73,6 +73,35 @@ class HubVerifierTests(unittest.TestCase):
                           "head_sha": H1, "status": "completed", "conclusion": "success"})
         self.assertEqual(verdicts(r), ["PASS"] * 3)
 
+    def test_runs_without_identity_never_hide_a_failure(self):
+        for field, bad in (("run_id", None), ("run_id", "10"), ("run_id", True), ("attempt", None), ("attempt", 0)):
+            for order in (1, -1):
+                with self.subTest(field=field, bad=bad, order=order):
+                    r = receipt()
+                    red = dict(r["runs"][0], conclusion="failure")
+                    green = dict(r["runs"][0], attempt=2)
+                    red[field] = green[field] = bad
+                    r["runs"] = [red, green][::order] + r["runs"][1:]
+                    self.assertEqual(verdicts(r)[1:], ["FAIL", "FAIL"])
+
+    def test_green_run_without_identity_is_unknown(self):
+        for field in ("run_id", "attempt"):
+            r = receipt()
+            del r["runs"][0][field]
+            self.assertEqual(verdicts(r), ["PASS", "UNKNOWN", "UNKNOWN"])
+
+    def test_conflicting_records_of_one_attempt_fail(self):
+        r = receipt()
+        r["runs"].append(dict(r["runs"][0], conclusion="failure"))
+        self.assertEqual(verdicts(r)[1], "FAIL")
+
+    def test_known_failure_wins_whatever_the_name_order(self):
+        for names in (["missing", "fpc"], ["fpc", "missing"]):
+            r = receipt()
+            r["runs"][1]["conclusion"] = "failure"
+            r["gates"][2]["checks"][0]["names"] = names
+            self.assertEqual(verdicts(r)[2], "FAIL")
+
     def test_green_on_other_sha_is_not_transferred(self):
         r = receipt()
         for run in r["runs"]:

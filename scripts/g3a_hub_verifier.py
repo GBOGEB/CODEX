@@ -22,6 +22,9 @@ Rules (non-compensating):
 * For a run name at one SHA, any completed FAILURE/CANCELLED/TIMED_OUT/
   ACTION_REQUIRED run fails the check even if another run of the same name
   succeeded (no RED hidden behind a later green). Queued/skipped is not success.
+* A later attempt replaces an earlier one only within the same ``run_id``. A run
+  without a valid ``run_id`` and ``attempt`` is UNKNOWN, or FAIL if it failed.
+* A known failure wins over UNKNOWN, whatever the order of the names.
 * Gates are sequential: a gate is only credited when every earlier gate passed.
 """
 from __future__ import annotations
@@ -80,6 +83,23 @@ def _head_state(rec: dict, pr: dict | None) -> str | None:
     return None if pr["head_sha"] == rec["expected_head_sha"] else FAIL
 
 
+def _has_identity(run: dict) -> bool:
+    """True when the run can be told apart from others and its attempts ordered."""
+    return all(type(run.get(k)) is int and run[k] > 0 for k in ("run_id", "attempt"))
+
+
+def _current_attempts(runs: list[dict]) -> list[dict]:
+    """Drop attempts superseded by a later attempt of the same run.
+
+    A run without a valid identity supersedes nothing and is never dropped.
+    """
+    newest: dict[int, int] = {}
+    for r in runs:
+        if _has_identity(r):
+            newest[r["run_id"]] = max(r["attempt"], newest.get(r["run_id"], 0))
+    return [r for r in runs if not _has_identity(r) or r["attempt"] == newest[r["run_id"]]]
+
+
 def judge_check(rec: dict, chk: dict) -> tuple[str, str]:
     kind = chk.get("kind") if isinstance(chk, dict) else None
     if kind not in KINDS:
@@ -106,28 +126,27 @@ def judge_check(rec: dict, chk: dict) -> tuple[str, str]:
     names = [n for n in names] if isinstance(names, list) else []
     if not names or not all(isinstance(n, str) and n for n in names):
         return FAIL, "empty or invalid run-name set"
-    worst, detail = PASS, "all named runs succeeded at exact head"
+    unknown = ""
     for name in names:
         runs = [r for r in rec["runs"] if isinstance(r, dict) and r.get("name") == name
                 and r.get("head_sha") == pr["head_sha"]]
+        # Keep looking after an UNKNOWN: a known failure in a later name must win.
         if not runs:
-            return UNKNOWN, f"no run named {name!r} at the exact head"
-        # keep only the latest attempt per run_id
-        latest = {}
-        for r in runs:
-            key = r.get("run_id")
-            if key not in latest or (type(r.get("attempt")) is int and r["attempt"] > latest[key].get("attempt", -1)):
-                latest[key] = r
-        for r in latest.values():
+            unknown = unknown or f"no run named {name!r} at the exact head"
+            continue
+        for r in _current_attempts(runs):
+            rid, concl = r.get("run_id"), r.get("conclusion")
             if r.get("status") != "completed":
-                worst, detail = UNKNOWN, f"{name!r} run {r.get('run_id')} not completed"
-                continue
-            concl = r.get("conclusion")
-            if concl in BAD_CONCLUSIONS:
-                return FAIL, f"{name!r} run {r.get('run_id')} concluded {concl}"
-            if concl != "success" and worst == PASS:
-                worst, detail = UNKNOWN, f"{name!r} run {r.get('run_id')} conclusion {concl!r} is not success"
-    return worst, detail
+                unknown = unknown or f"{name!r} run {rid} not completed"
+            elif concl in BAD_CONCLUSIONS:
+                return FAIL, f"{name!r} run {rid} concluded {concl}"
+            elif not _has_identity(r):
+                unknown = unknown or f"{name!r} run has no valid run_id and attempt"
+            elif concl != "success":
+                unknown = unknown or f"{name!r} run {rid} conclusion {concl!r} is not success"
+    if unknown:
+        return UNKNOWN, unknown
+    return PASS, "all named runs succeeded at exact head"
 
 
 def judge(rec: dict) -> dict:
