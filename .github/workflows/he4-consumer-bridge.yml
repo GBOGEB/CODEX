@@ -1,0 +1,50 @@
+name: He-4 Consumer Bridge
+
+# PR: rebuild CODEX's own table through the shared action.
+# Weekly: compare every registered consumer with the pin. That job only reads
+# public files; it never checks out or runs ABACUS code.
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'governance/physics/**'
+      - 'tools/he4_consumer.py'
+      - 'tools/physics_crosscheck.py'
+      - 'tools/verify_physics_authority_pin.py'
+      - 'src/gistau_ch15/properties/data/**'
+      - '.github/actions/verify-he4-consumer/**'
+      - '.github/workflows/he4-consumer-bridge.yml'
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  own-table:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/verify-he4-consumer
+        with:
+          table: src/gistau_ch15/properties/data/he4_1bar
+
+  consumers:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "PyYAML>=6.0,<7.0"
+      - run: python tools/he4_consumer.py status

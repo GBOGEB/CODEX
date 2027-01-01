@@ -58,9 +58,9 @@
       ".github/workflows",
       "tests"
     ],
-    "asset_count": 662,
+    "asset_count": 664,
     "registered_asset_count": 84,
-    "unregistered_asset_count": 578,
+    "unregistered_asset_count": 580,
     "unregistered_assets": [
       ".github/workflows/abacus-multiformat-publication.yml",
       ".github/workflows/abacus-render-pipeline-smoke.yml",
@@ -115,6 +115,7 @@
       ".github/workflows/gm-i-a-coolprop-fast-heavy-keb-p002.yml",
       ".github/workflows/gm-i-a-coolprop-fast-heavy-keb.yml",
       ".github/workflows/governance-gate.yml",
+      ".github/workflows/he4-consumer-bridge.yml",
       ".github/workflows/jekyll-gh-pages.yml",
       ".github/workflows/leg5-federation-metric-semantics.yml",
       ".github/workflows/lldb-dap-swift-docker-runner-mcp.yml",
@@ -508,6 +509,7 @@
       "tests/test_governance_export.py",
       "tests/test_governance_parser.py",
       "tests/test_graph_client.py",
+      "tests/test_he4_consumer.py",
       "tests/test_helium_engine.py",
       "tests/test_helium_refrigeration_core.py",
       "tests/test_helium_refrigeration_core_g8.py",

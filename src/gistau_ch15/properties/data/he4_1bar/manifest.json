@@ -1,0 +1,11 @@
+{
+  "schema": "codex-he4-consumer-table/v1",
+  "source_class": "COOLPROP_CONTROLLED_EXPORT",
+  "source_id": "GBOGEB/ABACUS@4c2f6695b177975c8983aff74e00ea37905835e3:models/helium_properties/provider.py",
+  "source_sha256": "d1c6229317a3d8da958cbd82785473b981494fbda8ff56ad94c2cc7706834460",
+  "runtime_dependency": "CoolProp==7.2.0",
+  "table_sha256": "d8f313be3087c0b048e35a94ad8a19d0c8ae31c284a80e827301003c977ea17a",
+  "freshness": "CURRENT",
+  "production_credit_allowed": false,
+  "validity": "T > 4.5 K; HEPAK governs at or below it"
+}
