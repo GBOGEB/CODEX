@@ -19,24 +19,26 @@ semantic_promotions_allowed:
   returned_cold_single_credit_semantics: PASS_SOURCE_BOUND
   SAT_capacity_test_topology: PASS_SOURCE_BOUND
   HP_package_topology: PARTIAL_SOURCE_BOUND
-  PVPS_74_78_83_meaning: PASS_SEMANTIC_CONTRADICTION_TYPED
+  PVPS_motor_sum_and_package_power_meaning: PASS_SEMANTIC_CONTRADICTION_TYPED
 
+# Offer values are held in the private QPS ledger named under qps_child_authority.
+# HELD_IN_QPS_CHILD marks a value that exists there; it is not zero and not unknown.
 controlled_offer_method:
-  Qeq_kW_4p5K: 3.35
-  total_power_kW: 1038.0
-  invCOP_contract_W_per_W: 310.0
-  expected_invCOP_SAT_W_per_W: 296.0
-  expanded_uncertainty_W_per_W: 15.0
-  equal_exergy_reference: {T_K: 300.0, P_bara: 1.0}
-  direct_refrigerator_kW: 908.0
-  modeled_CWS_kW: 80.8
-  pre_uncertainty_kW: 988.8
-  reconstructed_plus_5pct_kW: 1038.24
+  Qeq_kW_4p5K: HELD_IN_QPS_CHILD
+  total_power_kW: HELD_IN_QPS_CHILD
+  invCOP_contract_W_per_W: HELD_IN_QPS_CHILD
+  expected_invCOP_SAT_W_per_W: HELD_IN_QPS_CHILD
+  expanded_uncertainty_W_per_W: HELD_IN_QPS_CHILD
+  equal_exergy_reference: HELD_IN_QPS_CHILD
+  direct_refrigerator_kW: HELD_IN_QPS_CHILD
+  modeled_CWS_kW: HELD_IN_QPS_CHILD
+  pre_uncertainty_kW: HELD_IN_QPS_CHILD
+  reconstructed_plus_5pct_kW: HELD_IN_QPS_CHILD
   returned_stream_rule: negative_terms_already_embedded_in_single_equal_exergy_sum_no_duplicate_credit
 
 SAT_semantic_split:
   capacity_test:
-    measurement_period_h: 8
+    measurement_period_h: HELD_IN_QPS_CHILD
     primary_2K_load_simulator: CCPS_electrical_heater
     capacity_acceptance_quantity: cold_compressor_suction_mass_flow
     mCPLR_test: downstream_flow_meter
@@ -46,30 +48,30 @@ SAT_semantic_split:
     state: DEFER_EXTERNAL_APPROVED_PROCEDURE_AND_METER_BOUNDARY
   commercial_k_threshold_text:
     state: NEGOTIATION_TEXT_NOT_FINAL_AUTHORITY
-    reason: same_compliance_matrix_marks_energy_efficiency_penalty_as_contractor_rejected_deviation
+    reason: HELD_IN_QPS_CHILD
 
 HP_semantics:
-  aggregate_2KOP: {flow_g_s: 326.0, electrical_kW: 814.0, CW_kWth: 733.0}
+  aggregate_2KOP: HELD_IN_QPS_CHILD
   normal_frequency_Hz: 56.0
   frequency_class: OWNER_CONFIRMED_IMMUTABLE_INPUT
-  selected_package: KAESER_FSD575_SFC_wc
+  selected_package: HELD_IN_QPS_CHILD
   dedicated_auxiliary_oil_pump: SOURCE_CLARIFICATION_NOT_REQUIRED
-  max_reference_each: {frequency_Hz: 72.0, flow_g_s: 112.0, package_kW: 357.0, motor_rating_kW: 315.0}
+  max_reference_each: HELD_IN_QPS_CHILD
   same_state_56Hz_decomposition: DEFER
   guards:
-    - 814_div_4_is_derived_not_measured
-    - 357_minus_315_is_not_auxiliary_measurement
+    - aggregate_power_div_4_is_derived_not_measured
+    - package_minus_motor_rating_is_not_auxiliary_measurement
     - no_generic_oil_pump_baseload
 
 PVPS_semantics:
-  selected_model: Leybold_SOGEVAC_SV750_BF
-  installed: 4
-  motor_nameplate_each_kW: 18.5
-  exact_motor_sum_kW: 74.0
-  printed_expression_4x18p5_eq_78: SOURCE_ARITHMETIC_ERROR
-  package_2KOP_kW: 83.0
-  CW_2KOP_kWth: 75.0
-  nine_kW_difference: DERIVED_UNALLOCATED_NOT_AUXILIARY_FACT
+  selected_model: HELD_IN_QPS_CHILD
+  installed: HELD_IN_QPS_CHILD
+  motor_nameplate_each_kW: HELD_IN_QPS_CHILD
+  exact_motor_sum_kW: HELD_IN_QPS_CHILD
+  printed_motor_sum_expression: SOURCE_ARITHMETIC_ERROR
+  package_2KOP_kW: HELD_IN_QPS_CHILD
+  CW_2KOP_kWth: HELD_IN_QPS_CHILD
+  package_minus_motor_sum_difference: DERIVED_UNALLOCATED_NOT_AUXILIARY_FACT
   same_state_package_decomposition: DEFER
 
 HEPAK_semantics:
@@ -78,8 +80,8 @@ HEPAK_semantics:
   CoolProp_W145: COMPATIBILITY_REFERENCE_PASS_NOT_AUTHORITY
 
 source_identity_invariant:
-  bookmarked_sha256: 8d074db4d07bf6d904635d7666664ebd54a2d0d7fc80d53b8f256be9e48911d0
-  other_controlled_representation_sha256: d92af4666cc10ec6a4f8ac6cfe57aef477bca116f72a12f9156a680ce7e1e35e
+  bookmarked_sha256: HELD_IN_QPS_CHILD
+  other_controlled_representation_sha256: HELD_IN_QPS_CHILD
   relation: BYTE_IDENTITY_NOT_PROVEN
   guard: NEVER_CROSS_SUBSTITUTE_BY_FILENAME_SIMILARITY
 
@@ -98,8 +100,8 @@ keb_invariants:
   - NEGOTIATION_TEXT_NE_FINAL_CONTRACT
   - COOLPROP_PASS_NE_HEPAK_PASS
   - SINGLE_POINT_RESIDUAL_NE_BASELOAD
-  - PVPS_9KW_DIFFERENCE_NE_AUXILIARY_FACT
-  - HP_42KW_MAX_REFERENCE_DIFFERENCE_NE_AUXILIARY_FACT
+  - PVPS_PACKAGE_MINUS_MOTOR_DIFFERENCE_NE_AUXILIARY_FACT
+  - HP_MAX_REFERENCE_PACKAGE_MINUS_MOTOR_DIFFERENCE_NE_AUXILIARY_FACT
   - RETURNED_COLD_ONE_CREDIT_ONLY
   - UNKNOWN_OR_DEFER_NE_ZERO
 
