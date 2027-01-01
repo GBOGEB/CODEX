@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:57:13+01:00",
+  "generated_at": "2027-01-01T18:54:43+01:00",
   "module_count": 144,
   "modules": {
     "src/__init__.py": {
@@ -2175,18 +2175,18 @@
       ]
     },
     "src/gistau_ch15/properties/helium_property_engine.py": {
-      "docstring": "He-4 enthalpy polynomial engine and mass-balance verifier.\n\nAdapted from GBOGEB/cryogenic-accelerator-workspace (src/physics_validator.py).\nProvides a self-contained NIST-fitted polynomial for helium-4 enthalpy near the\nlambda point (4\u201310 K range at 1 bar) and a mass-balance verification utility.\n\nR",
+      "docstring": "He-4 enthalpy near 1 bar and a mass-balance check, on ABACUS values.\n\nEnthalpies come from ``data/he4_1bar``, a table exported from the pinned ABACUS\nprovider by ``tools/he4_consumer.py``. They replace a quadratic copied from\nGBOGEB/cryogenic-accelerator-workspace that was labelled as a NIST fit but",
       "members": [
         {
-          "doc": "Polynomial enthalpy model for He-4 at 1 bar.\n\nCoefficients are fitted to NIST data in the 4\u201310 K range.  For\ntemperatures at or below the lambda point a low-temperature approximation\nis used instead (",
+          "doc": "Specific enthalpy of He-4 vapour, interpolated linearly at 1 bar.\n\nInterpolation adds at most 0.02 J/g. Ignoring the pressure offset inside\n0.95-1.05 bar adds at most 0.36 J/g, at the 4.6 K end.",
           "name": "HeliumPropertyEngine"
         },
         {
-          "doc": "Verify helium mass-flow balance against a thermal heat load.\n\nFormula: ``\u1e41 = Q_total / \u0394h``\n\nParameters\n----------\ntotal_heat_load_w:\n    Total thermal load [W].\nt_in_k:\n    Inlet temperature [K].\nt_o",
+          "doc": "Return the helium mass flow that carries a heat load: ``Q_total / delta_h``.\n\nThe temperatures have no default: the former 4.2 -> 4.5 K pair needs HEPAK.\nPass an ``engine`` with a compatible ``get_ent",
           "name": "verify_mass_balance"
         },
         {
-          "doc": "Run a demonstration mass-balance check with default parameters.",
+          "doc": "Run a demonstration mass-balance check above the HEPAK range.",
           "name": "main"
         },
         {
@@ -2194,7 +2194,7 @@
           "name": "__init__"
         },
         {
-          "doc": "Return specific enthalpy [J/g] for He-4 at the given state.\n\nParameters\n----------\ntemperature_k:\n    Temperature [K].  Must be positive.\npressure_bar:\n    Pressure [bar].  This implementation uses a ",
+          "doc": "Return specific enthalpy [J/g] (CoolProp reference state).",
           "name": "get_enthalpy"
         }
       ]
@@ -5043,5 +5043,5 @@
       ]
     }
   },
-  "source_sha": "cca1cb6e47169646694a7c53411ebe7bda197afc"
+  "source_sha": "51daafc510ff27e60cac1b79893faa18c34a0c47"
 }

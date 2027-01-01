@@ -13,14 +13,14 @@
       "alias": "report",
       "path": "mission_control/mycelium/executable_value_report.json",
       "origin": "file",
-      "sha256": "61663a2a8aec471f2829b9ffcb4835df85c179f9320807bfa803997c6112f677",
+      "sha256": "7ab6c0c266a5ee448f502f7f752e5c490bd8e1ddf4c5e5e764fde6f47c958637",
       "stamp": null
     },
     {
       "alias": "observation",
       "path": "mission_control/mycelium/executable_value_control_observation.json",
       "origin": "file",
-      "sha256": "efcb05be2176916dd0c60abaed379bc2cb3d257f58401f406de15c6558b42bab",
+      "sha256": "3369eea2b544c1604a720a7f7c276a3a69f0a268734c5457c5d38a04f0fb5b1f",
       "stamp": null
     },
     {
@@ -88,8 +88,8 @@
       "binding_errors": 0,
       "measurement_coverage_pct": 100.0,
       "bands": {
-        "GREEN": 10,
-        "AMBER": 9,
+        "GREEN": 11,
+        "AMBER": 8,
         "RED": 9,
         "INFO": 10
       }
@@ -102,8 +102,8 @@
         "binding_errors": 0,
         "measurement_coverage_pct": 100.0,
         "bands": {
-          "GREEN": 2,
-          "AMBER": 2,
+          "GREEN": 3,
+          "AMBER": 1,
           "RED": 3,
           "INFO": 3
         }
@@ -220,11 +220,11 @@
       "target": 100,
       "dmaic_phase": "MEASURE",
       "status": "MEASURED",
-      "value": 12.61,
+      "value": 12.63,
       "band": "RED",
       "inputs": {
         "numerator": 84,
-        "denominator": 666
+        "denominator": 665
       },
       "unlock": "Register justified batches of census assets in executable_integration_registry.yaml."
     },
@@ -237,10 +237,10 @@
       "target": 0,
       "dmaic_phase": "IMPROVE",
       "status": "MEASURED",
-      "value": 582,
+      "value": 581,
       "band": "RED",
       "inputs": {
-        "numerator": 582
+        "numerator": 581
       },
       "unlock": "Work the registration debt queue (next_control_action CLASSIFY_EXECUTABLE_REGISTRATION_DEBT)."
     },
@@ -268,10 +268,10 @@
       "target": 0,
       "dmaic_phase": "IMPROVE",
       "status": "MEASURED",
-      "value": 1,
-      "band": "AMBER",
+      "value": 0,
+      "band": "GREEN",
       "inputs": {
-        "numerator": 1
+        "numerator": 0
       },
       "unlock": "Bind each unregistered tested orphan to an executable workflow step, or register it as library-only."
     },
@@ -284,11 +284,11 @@
       "target": null,
       "dmaic_phase": "ANALYZE",
       "status": "MEASURED",
-      "value": 41.24,
+      "value": 41.31,
       "band": "INFO",
       "inputs": {
         "numerator": 240,
-        "denominator": 582
+        "denominator": 581
       }
     },
     {
@@ -892,15 +892,15 @@
       "id": "CHK-03",
       "name": "Debt classifier candidates match unregistered count",
       "status": "PASS",
-      "left": 582,
-      "right": 582
+      "left": 581,
+      "right": 581
     },
     {
       "id": "CHK-04",
       "name": "Control observation unregistered count matches report",
       "status": "PASS",
-      "left": 582,
-      "right": 582
+      "left": 581,
+      "right": 581
     },
     {
       "id": "CHK-05",
@@ -922,14 +922,14 @@
     {
       "id": "EXE-02",
       "name": "Asset registration coverage",
-      "value": 12.61,
+      "value": 12.63,
       "target": 100,
       "unlock": "Register justified batches of census assets in executable_integration_registry.yaml."
     },
     {
       "id": "EXE-03",
       "name": "Unregistered asset count",
-      "value": 582,
+      "value": 581,
       "target": 0,
       "unlock": "Work the registration debt queue (next_control_action CLASSIFY_EXECUTABLE_REGISTRATION_DEBT)."
     },

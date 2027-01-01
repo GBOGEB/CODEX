@@ -2381,6 +2381,27 @@ nodes:
     registration_batch: MYCELIUM_EXE05_TESTED_ORPHAN_BATCH_3
     exe05_decision: LIBRARY_ONLY
 
+  - id: reg3_lib_g3a_hub_verifier
+    type: PYTHON_SCRIPT
+    repository: GBOGEB/CODEX
+    path: scripts/g3a_hub_verifier.py
+    owner: CODEX_UI_GOVERNANCE
+    exact_revision: 1cb9cf02ede28f84c00b9ae6795b742ce05b322d
+    purpose: "Judge a pinned G3A Hub readback receipt and return PASS, FAIL or UNKNOWN per gate."
+    inputs: []
+    outputs: []
+    execution_surface: operator CLI, no pipeline consumer
+    test_proof_evidence: [tests/test_g3a_hub_verifier.py]
+    value_evidence: []
+    current_state: LIBRARY_REFERENCE_ONLY
+    authority_class: LOCAL_LIBRARY
+    tested: true
+    value_scope: V0_TESTED_ONLY
+    intentional_no_consumer: true
+    library_only_reason: "Read-only operator CLI landed by #1361; no workflow step or registered node runs it. Owner decision of 2027-01-01."
+    registration_batch: MYCELIUM_EXE05_TESTED_ORPHAN_BATCH_3
+    exe05_decision: LIBRARY_ONLY
+
   - id: reg3_lib_build_incubator_index
     type: PYTHON_SCRIPT
     repository: GBOGEB/CODEX
