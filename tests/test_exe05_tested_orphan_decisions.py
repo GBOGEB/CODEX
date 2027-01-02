@@ -39,6 +39,8 @@ DECISIONS = {
     "scripts/code_purple_iteration.py": "REGISTER",
     "scripts/export_incubator_runtime.py": "LIBRARY_ONLY",
     "scripts/extract_themes.py": "LIBRARY_ONLY",
+    # Added after that count: landed by #1361 with no workflow that runs it.
+    "scripts/g3a_hub_verifier.py": "LIBRARY_ONLY",
     "scripts/g3a_protocol.py": "LIBRARY_ONLY",
     "scripts/missioncontrol_bounded_apply.py": "LIBRARY_ONLY",
     "scripts/parse_chat_tuple.py": "LIBRARY_ONLY",

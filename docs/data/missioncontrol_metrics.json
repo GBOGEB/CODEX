@@ -712,7 +712,7 @@
   },
   "executable_value": {
     "status": "DERIVED_FROM_MEASURED",
-    "population": 135,
+    "population": 136,
     "population_source": "mission_control/mycelium/executable_integration_registry.yaml",
     "classification_basis": "registered nodes, evidenced edges and executed integration paths only; tested orphans per executable_integration_value_contract.yaml orphan_policy, as reported by scripts/validate_executable_integration_value.py",
     "metrics": {
@@ -722,11 +722,11 @@
       },
       "PIPELINE_INTEGRATION_COVERAGE": {
         "status": "DERIVED_FROM_MEASURED",
-        "value": 60
+        "value": 59.56
       },
       "VALUE_EDGE_COVERAGE": {
         "status": "DERIVED_FROM_MEASURED",
-        "value": 62.22
+        "value": 61.76
       },
       "TESTED_ORPHAN_COUNT": {
         "status": "DERIVED_FROM_MEASURED",
@@ -1805,6 +1805,15 @@
       },
       {
         "id": "reg3_lib_parse_chat_tuple",
+        "type": "PYTHON_SCRIPT",
+        "tested": true,
+        "pipeline_integrated": false,
+        "downstream_consumer_count": 0,
+        "value_evidence_count": 0,
+        "state": "LIBRARY_REFERENCE_ONLY"
+      },
+      {
+        "id": "reg3_lib_g3a_hub_verifier",
         "type": "PYTHON_SCRIPT",
         "tested": true,
         "pipeline_integrated": false,
