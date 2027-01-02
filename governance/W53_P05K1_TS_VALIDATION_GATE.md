@@ -10,9 +10,8 @@ Validate whether the ABACUS thermal-shield receipt is genuinely independent, sam
 
 Required exact bidder state:
 
-- D = 14.12 bara / 35 K;
-- E = 13.12 bara / 55 K;
-- source = ALAT C1462-TN-001 pages 59–60;
+- D and E pressure and temperature: `HELD_IN_QPS_CHILD`;
+- source document and pages: `HELD_IN_QPS_CHILD`;
 - source authority = current-offer non-binding thermodynamic example.
 
 Contract anchors:
@@ -25,7 +24,7 @@ Contract anchors:
 1. `same_control_volume == true`.
 2. `current_offer_state_exact == true`.
 3. `contract_flow_is_independent_of_bidder_enthalpy == true`.
-4. `bidder_77p01_not_used_as_independent_flow == true`.
+4. `bidder_reconstructed_flow_not_used_as_independent_flow == true`.
 5. `provider_A != provider_B` by implementation/data lineage, not merely alias/version.
 6. `tolerance_predeclared == true`.
 7. `nonbinding_example_not_promoted_to_guaranteed_BOP == true`.
@@ -43,14 +42,14 @@ For every provider emit:
 - inverse mdot at 8200 W;
 - provider disagreement in delta_h and inverse mdot.
 
-The ALAT table itself shall be checked separately for internal consistency using 77.01 g/s and bidder h values. That row is evidence of bidder calculation consistency, not independent residual proof.
+The ALAT table itself shall be checked separately for internal consistency using the bidder flow and bidder h values. That row is evidence of bidder calculation consistency, not independent residual proof.
 
 ## Fail-closed outcomes
 
 - `REJECT_SOURCE_CIRCULARITY` if bidder reconstructed flow is paired with bidder enthalpy/duty and called independent.
 - `DEFER_PROPERTY_REFERENCE` if only CoolProp is available.
 - `DEFER_TOLERANCE_SEMANTICS` if approximate 77 g/s has no governed interpretation.
-- `REJECT_BOUNDARY_MUTATION` if rounded 14/40 -> 13/60 substitutes for exact 14.12/35 -> 13.12/55.
+- `REJECT_BOUNDARY_MUTATION` if rounded states substitute for the exact D -> E states.
 - `DEFER_SOURCE_HASH` if exact source locator/hash is absent.
 - `PASS_TO_CHILD_DISPOSITION` only when all semantic gates pass.
 
@@ -58,7 +57,7 @@ The ALAT table itself shall be checked separately for internal consistency using
 
 Negative fixtures shall deliberately attempt:
 
-- bidder 77.01 as independent flow;
+- bidder reconstructed flow as independent flow;
 - CoolProp compared with CoolProp under a second label;
 - historic ALAT/LKT state promoted to current-offer state;
 - rounded P/T boundary;

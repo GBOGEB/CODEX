@@ -6,31 +6,32 @@ dow_pr: "GBOGEB/ABACUS#916"
 dow_head_sha: 17352847bdab41e6248e8deb992d37bbecb3723f
 child_source_pr: "GBOGEB/cryoplant-project#604"
 child_source_head_sha: d6757844f26c91e8a5390aaa57519d12252fb420
-source_sha256: d92af4666cc10ec6a4f8ac6cfe57aef477bca116f72a12f9156a680ce7e1e35e
+source_sha256: HELD_IN_QPS_CHILD
 authority: KEB_RETURN
 
 return_findings:
   printed_offer_arithmetic: REJECT
-  83kW_same_point_boundary: DEFER
-  75kW_cooling_reconciliation: DEFER
-  historic_sv630bf_as_current_proof: REJECT
+  package_power_same_point_boundary: DEFER
+  cooling_duty_reconciliation: DEFER
+  historic_pump_as_current_proof: REJECT
 
+# HELD_IN_QPS_CHILD marks a value held in the private QPS repository. It is not zero and not unknown.
 independent_values:
-  exact_aggregate_motor_nameplate_kW: 74.0
-  erroneous_offer_printed_total_kW: 78.0
-  offer_2K_OP_PVPS_consumption_kW: 83.0
-  offer_2K_OP_cooling_heat_kW: 75.0
-  delta_83_minus_74_kW: 9.0
-  delta_83_over_74_percent: 12.1621621622
-  cooling_over_83_percent: 90.3614457831
+  exact_aggregate_motor_nameplate_kW: HELD_IN_QPS_CHILD
+  erroneous_offer_printed_total_kW: HELD_IN_QPS_CHILD
+  offer_2K_OP_PVPS_consumption_kW: HELD_IN_QPS_CHILD
+  offer_2K_OP_cooling_heat_kW: HELD_IN_QPS_CHILD
+  delta_package_minus_nameplate_kW: HELD_IN_QPS_CHILD
+  delta_package_over_nameplate_percent: HELD_IN_QPS_CHILD
+  cooling_over_package_percent: HELD_IN_QPS_CHILD
 
 keb_return_disposition: DEFER
 reason: >-
-  DOW independently reproduced the current-source inconsistency. The 83 kW value cannot be accepted or rejected
+  DOW independently reproduced the current-source inconsistency. The package power cannot be accepted or rejected
   as a same-point PVPS package requirement until LKT/OEM defines the electrical boundary, running pump count,
   per-pump VFD state, PVPS-specific helium flow and exact suction/discharge thermodynamic state. The erroneous
-  4 x 18.5 = 78 expression is rejected as arithmetic, but that does not by itself invalidate a separately defined
-  83 kW package-consumption boundary.
+  printed motor-sum expression is rejected as arithmetic, but that does not by itself invalidate a separately defined
+  package-consumption boundary.
 
 required_child_action:
   disposition: DEFER
@@ -42,9 +43,9 @@ required_child_action:
     - PVPS helium mass flow at the same point
     - suction pressure and temperature at the same point
     - discharge pressure at the same point
-    - explicit 83 kW package boundary and auxiliary/VFD-loss content
-    - correction or withdrawal of the printed 4 x 18.5 = 78 expression
-    - explicit 75 kW cooling-water duty boundary and reconciliation
+    - explicit package boundary and auxiliary/VFD-loss content
+    - correction or withdrawal of the printed motor-sum expression
+    - explicit cooling-water duty boundary and reconciliation
 
 engineering_credit_delta: 0
 formal_engineering: "70/90"

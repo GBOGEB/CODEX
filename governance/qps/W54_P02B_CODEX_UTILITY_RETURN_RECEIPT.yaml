@@ -19,7 +19,7 @@ preserved_semantics:
   - PVPS_PICV_OR_EQUIVALENT
   - unknown_flow_NULL_NOT_ZERO
   - kWe_kWth_typed
-  - LKT_PVPS_83kWe_75kWth
+  - LKT_PVPS_kWe_and_kWth_values
   - no_water_heat_double_count_as_HVAC
   - heat_recovery_credit_capped_at_water_side_heat
 parent_findings:

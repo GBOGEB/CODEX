@@ -64,33 +64,18 @@ semantic_taxonomy:
 hard_invariants:
   - current_bidder_source_PDF_or_granular_source_outranks_working_SSOT
   - working_SSOT_does_not_replace_bidder_source_provenance
-  - owner_56Hz_is_immutable_child_input_not_bidder_fact_without_bidder_locator
-  - stale_52p4Hz_interpolation_is_rejected
+  - owner_frequency_is_immutable_child_input_not_bidder_fact_without_bidder_locator
+  - stale_frequency_interpolation_is_rejected
   - unknown_auxiliary_HVAC_UPS_fan_or_pump_load_is_not_zero
-  - 315kW_motor_rating_is_not_357kW_package_input
+  - motor_rating_is_not_package_input
   - heat_recovery_is_not_negative_electrical_input
   - room_heat_water_heat_and_exhaust_heat_are_partitioned_not_blindly_added
   - returned_cold_must_be_accounted_once_across_a_declared_control_volume
   - derived_MC_PCA_BT_outputs_never_promote_QPS_state
 
 canonical_known_values_for_semantic_regression_only:
-  LKT_HP_normal:
-    frequency_Hz: 56.0
-    total_flow_g_s: 326.0
-    flow_each_g_s: 81.5
-    inlet_P_bara: 1.05
-    outlet_P_bara: 14.0
-    HP_electrical_kW: 814.0
-  LKT_HP_max_reference_each:
-    frequency_Hz: 72.0
-    flow_g_s: 112.0
-    motor_rating_kW: 315.0
-    package_input_kW: 357.0
-  LKT_PVPS_2KOP:
-    electrical_kW: 83.0
-    cooling_water_kWth: 75.0
-    installed_pumps: 4
-    motor_rating_kW_each: 18.5
+  state: HELD_IN_QPS_CHILD
+  note: The public payload and receipt are generic fixtures. Controlled values stay in the source_ssot named above.
 
 pipeline:
   - receive_sanitized_child_payload

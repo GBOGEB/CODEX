@@ -4,8 +4,7 @@
 Validate semantics, independence, provenance and tolerance before the P05K1 thermal-shield receipt may re-enter the QPS child.
 
 ## Candidate boundary
-- ALAT current non-binding example: D 14.12 bara/35 K -> E 13.12 bara/55 K.
-- ALAT example enthalpies: 196438 -> 302915 J/kg.
+- Current bidder non-binding example, D -> E states and enthalpies: `HELD_IN_QPS_CHILD`.
 - Contract Table 8: 8200 W.
 - Contract Table 9: D/E approximately 77 g/s.
 
@@ -13,7 +12,7 @@ Validate semantics, independence, provenance and tolerance before the P05K1 ther
 1. Exact ALAT source locator present and hash-bound.
 2. `non_binding=true` retained for exact D/E state.
 3. Contract mass-flow source independently bound.
-4. ALAT reconstructed 77.01 g/s tagged `DERIVED_NON_INDEPENDENT`.
+4. Bidder reconstructed flow tagged `DERIVED_NON_INDEPENDENT`.
 5. Exact-state property receipt from CoolProp 7.2.0 present.
 6. Independent property-reference receipt present or explicit DEFER.
 7. Same control volume demonstrated.

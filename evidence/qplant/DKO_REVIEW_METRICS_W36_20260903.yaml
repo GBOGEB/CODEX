@@ -25,9 +25,10 @@ risk_metrics:
   adverse_or_conditional_pct: 88.89
 owner_cost_exposure:
   evidence_class: POSTULATED
-  ALAT_eur: 261000
-  LKT_eur: 288000
-  delta_eur: 27000
+  # HELD_IN_QPS_CHILD marks a value held in the private QPS repository. It is not zero and not unknown.
+  ALAT_eur: HELD_IN_QPS_CHILD
+  LKT_eur: HELD_IN_QPS_CHILD
+  delta_eur: HELD_IN_QPS_CHILD
 baseline_controls:
   formal: {before: 70, total: 90, after: 70, pct: 77.78, delta: 0}
   negotiation: {before: 0, total: 20, after: 0, delta: 0}

@@ -49,10 +49,10 @@ preserved_semantics:
     Bradley_Terry: WITHHELD_NO_OBSERVED_PAIRS
   PVPS:
     drive: VFD_SOURCE_BOUND
-    nameplate_sum_kW: 74
-    source_78_kW: SOURCE_ARITHMETIC_DEFECT
-    package_2KOP_kWe: 83
-    CW_2KOP_kWth: 75
+    nameplate_sum_kW: HELD_IN_QPS_CHILD
+    source_printed_sum: SOURCE_ARITHMETIC_DEFECT
+    package_2KOP_kWe: HELD_IN_QPS_CHILD
+    CW_2KOP_kWth: HELD_IN_QPS_CHILD
     governing_issue: 553
   BD02:
     source_bound: BD02-C30-2KOP-LKT

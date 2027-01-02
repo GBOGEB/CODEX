@@ -103,6 +103,17 @@ def test_w111_normalize_repo_receipt():
     assert res["output_payload_sha256"] == res["input_payload_sha256"] == m.EXPECTED_PAYLOAD_SHA256
 
 
+def test_w111_normalize_keeps_the_synthetic_label():
+    m = load(NORM)
+    dow = _dow(m)
+    res = m.normalize(dow, "abc")
+    assert res["data_class"] == dow["data_class"] == "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"
+    assert res["fixture_note"] == dow["source_contract"]["fixture_note"]
+    dow.pop("data_class")
+    with pytest.raises(AssertionError, match="data class missing"):
+        m.normalize(dow, "abc")
+
+
 @pytest.mark.parametrize(
     ("path", "value", "message"),
     [

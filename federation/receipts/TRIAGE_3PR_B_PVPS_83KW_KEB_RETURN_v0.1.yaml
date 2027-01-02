@@ -31,7 +31,7 @@ return_payload:
     accepted_for_interpretation: true
   reason: >-
     The cross-repo execution completed and sharpened the evidence boundary, but no independent same-point package-power
-    prediction inside 82.17-83.83 kW can be generated. The missing selected variant, active count, VFD operating point,
+    prediction inside the declared band can be generated. The missing selected variant, active count, VFD operating point,
     helium flow/state and package decomposition are material, not cosmetic.
 
 observed_3pr_metrics:
@@ -55,7 +55,7 @@ qps_reentry_contract:
   requested_child_disposition: DEFER
   accepted_correction_candidate: "PVPS current-offer drive/control = VFD with automatic staging"
   retained_open_RFI:
-    - selected Leybold SV750 BF variant/part number
+    - selected pump variant/part number
     - exact 2K-OP active pump count
     - per-active-pump VFD Hz/load
     - same-point helium flow split and suction P/T

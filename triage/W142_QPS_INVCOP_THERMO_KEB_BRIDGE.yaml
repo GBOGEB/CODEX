@@ -26,10 +26,10 @@ semantic_taxonomy:
   return_cold_state: [PASS_UNIQUE_CREDIT, RED_DUPLICATE_CREDIT, DEFER_ENTHALPY_CROSSWALK]
 
 hard_invariants:
-  - direct_LKT_refrigerator_subtotal_current_is_908_kW_not_905
-  - modeled_LKT_CWS_current_is_80p8_kW
-  - current_LKT_bidder_total_power_point_is_about_1038_kW_at_3p35_kW_eq
-  - retired_153p13_kW_residual_must_not_reappear
+  - direct_refrigerator_subtotal_is_the_current_QPS_child_value
+  - modeled_CWS_is_the_current_QPS_child_value
+  - bidder_total_power_point_is_the_current_QPS_child_value
+  - retired_power_residual_must_not_reappear
   - bidder_total_power_boundary_must_not_be_relabelled_owner_E3_or_site_E4
   - baseload_requires_multistate_same_boundary_or_direct_auxiliary_evidence
   - motor_nameplate_is_not_operating_package_power
